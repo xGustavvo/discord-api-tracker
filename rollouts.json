@@ -4296,18 +4296,20 @@
     "variants": [
       {
         "variant": 0,
-        "from": 0,
-        "to": 10,
+        "from": 10,
+        "to": 25,
         "ranges": [
-          "0 - 1000"
+          "0 - 1000",
+          "2000 - 3500"
         ]
       },
       {
         "variant": 1,
-        "from": 0,
-        "to": 10,
+        "from": 10,
+        "to": 25,
         "ranges": [
-          "1000 - 2000"
+          "1000 - 2000",
+          "3500 - 5000"
         ]
       }
     ]
@@ -5448,6 +5450,32 @@
         "to": 5,
         "ranges": [
           "500 - 1000"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-10-mobile-timestamp-updating",
+    "title": "Mobile timestamp updating",
+    "hash_key": null,
+    "platforms": [
+      "android"
+    ],
+    "variants": [
+      {
+        "variant": 0,
+        "from": 0,
+        "to": 10,
+        "ranges": [
+          "0 - 1000"
+        ]
+      },
+      {
+        "variant": 1,
+        "from": 0,
+        "to": 10,
+        "ranges": [
+          "1000 - 2000"
         ]
       }
     ]
