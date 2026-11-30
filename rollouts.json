@@ -313,21 +313,24 @@
     "title": "Custom app store overlay",
     "hash_key": null,
     "platforms": [
-      "android",
-      "desktop"
+      "android"
     ],
     "variants": [
       {
         "variant": 0,
-        "from": 50,
-        "to": 0,
-        "ranges": []
+        "from": 0,
+        "to": 5,
+        "ranges": [
+          "0 - 500"
+        ]
       },
       {
         "variant": 1,
-        "from": 50,
-        "to": 0,
-        "ranges": []
+        "from": 0,
+        "to": 5,
+        "ranges": [
+          "500 - 1000"
+        ]
       }
     ]
   },
@@ -3031,39 +3034,23 @@
     "variants": [
       {
         "variant": 0,
-        "from": 3.33,
-        "to": 10,
-        "ranges": [
-          "0 - 66",
-          "198 - 299",
-          "501 - 567",
-          "699 - 799",
-          "999 - 1666"
-        ]
+        "from": 10,
+        "to": 0,
+        "ranges": []
       },
       {
         "variant": 1,
-        "from": 3.33,
-        "to": 10,
+        "from": 10,
+        "to": 100,
         "ranges": [
-          "66 - 132",
-          "299 - 400",
-          "567 - 633",
-          "799 - 899",
-          "1666 - 2333"
+          "0 - 10000"
         ]
       },
       {
         "variant": 2,
-        "from": 3.33,
-        "to": 10,
-        "ranges": [
-          "132 - 198",
-          "400 - 501",
-          "633 - 699",
-          "899 - 999",
-          "2333 - 3000"
-        ]
+        "from": 10,
+        "to": 0,
+        "ranges": []
       }
     ]
   },
@@ -3341,8 +3328,10 @@
       {
         "variant": 1,
         "from": 20,
-        "to": 0,
-        "ranges": []
+        "to": 100,
+        "ranges": [
+          "0 - 10000"
+        ]
       }
     ]
   },
@@ -5253,18 +5242,20 @@
     "variants": [
       {
         "variant": 0,
-        "from": 0,
-        "to": 1,
+        "from": 1,
+        "to": 10,
         "ranges": [
-          "0 - 100"
+          "0 - 100",
+          "200 - 1100"
         ]
       },
       {
         "variant": 1,
-        "from": 0,
-        "to": 1,
+        "from": 1,
+        "to": 10,
         "ranges": [
-          "100 - 200"
+          "100 - 200",
+          "1100 - 2000"
         ]
       }
     ]
@@ -5368,20 +5359,95 @@
     "variants": [
       {
         "variant": 0,
-        "from": 2.5,
-        "to": 10,
+        "from": 10,
+        "to": 25,
         "ranges": [
           "0 - 250",
-          "500 - 1250"
+          "500 - 1250",
+          "2000 - 3500"
         ]
       },
       {
         "variant": 1,
-        "from": 2.5,
-        "to": 10,
+        "from": 10,
+        "to": 25,
         "ranges": [
           "250 - 500",
-          "1250 - 2000"
+          "1250 - 2000",
+          "3500 - 5000"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-11-shop-promotion-expiry-refetch",
+    "title": "Shop promotion expiry refetch",
+    "hash_key": null,
+    "platforms": [
+      "android",
+      "desktop"
+    ],
+    "variants": [
+      {
+        "variant": 1,
+        "from": 0,
+        "to": 100,
+        "ranges": [
+          "0 - 10000"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-11-quest-bar-start-quest-on-click",
+    "title": "Quest bar start quest on click",
+    "hash_key": null,
+    "platforms": [
+      "android",
+      "desktop"
+    ],
+    "variants": [
+      {
+        "variant": 0,
+        "from": 0,
+        "to": 5,
+        "ranges": [
+          "0 - 500"
+        ]
+      },
+      {
+        "variant": 1,
+        "from": 0,
+        "to": 5,
+        "ranges": [
+          "500 - 1000"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-10-badges-unread-state",
+    "title": "Badges unread state",
+    "hash_key": null,
+    "platforms": [
+      "android",
+      "desktop"
+    ],
+    "variants": [
+      {
+        "variant": 0,
+        "from": 0,
+        "to": 5,
+        "ranges": [
+          "0 - 500"
+        ]
+      },
+      {
+        "variant": 1,
+        "from": 0,
+        "to": 5,
+        "ranges": [
+          "500 - 1000"
         ]
       }
     ]
