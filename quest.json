@@ -35585,5 +35585,96 @@
       "link": "https://invokers.onelink.me/FDJR/8c28brvu",
       "button_label": "Play Now"
     }
+  },
+  {
+    "id": "1567320367650054174",
+    "config_version": 2,
+    "starts_at": "2026-12-01T16:00:00+00:00",
+    "expires_at": "2026-12-07T07:59:00+00:00",
+    "features": [
+      15
+    ],
+    "application": {
+      "link": "https://playsubnautica2ea.com/",
+      "id": "1505320535268261888",
+      "name": "Subnautica 2"
+    },
+    "assets": {
+      "hero": "quests/1567320367650054174/1573241911362322492.jpg",
+      "quest_bar_hero_blurhash": "zwUKJIYLVndrh4h5mXj5g/QeNw==",
+      "quest_bar_hero": "quests/1567320367650054174/1573241782886727750.jpg",
+      "quest_bar_hero_video": "quests/1567320367650054174/1573241812620152963_720.mp4",
+      "game_tile": "PLACEHOLDER",
+      "logotype": "PLACEHOLDER",
+      "game_tile_light": "quests/1567320367650054174/1573241612224565278.jpg",
+      "game_tile_dark": "quests/1567320367650054174/1573241612224565278.jpg",
+      "logotype_light": "quests/1567320367650054174/1573241671842533446.png",
+      "logotype_dark": "quests/1567320367650054174/1573241671842533446.png"
+    },
+    "colors": {
+      "primary": "#4752C4",
+      "secondary": "#000000"
+    },
+    "messages": {
+      "quest_name": "Subnautica 2 EA 2.0 Update: Tar Trek",
+      "game_title": "Subnautica 2 Early Access",
+      "game_publisher": "Unknown Worlds Entertainment"
+    },
+    "task_config_v2": {
+      "tasks": {
+        "PLAY_ON_DESKTOP": {
+          "type": "PLAY_ON_DESKTOP",
+          "target": 900,
+          "applications": [
+            {
+              "id": "1505320535268261888"
+            }
+          ]
+        },
+        "PLAY_ON_XBOX": {
+          "type": "PLAY_ON_XBOX",
+          "target": 900,
+          "applications": [
+            {
+              "id": "1505320535268261888"
+            }
+          ],
+          "external_ids": [
+            "2119021593"
+          ]
+        }
+      },
+      "join_operator": "or"
+    },
+    "rewards_config": {
+      "assignment_method": 1,
+      "rewards": [
+        {
+          "type": 3,
+          "sku_id": "1565385578026111137",
+          "asset": "quests/1567320367650054174/1569467476335394979.mp4",
+          "asset_video": null,
+          "messages": {
+            "name": "Waterslug Avatar Decoration",
+            "name_with_article": "a Waterslug Avatar Decoration",
+            "redemption_instructions_by_platform": {
+              "0": "PLACEHOLDER"
+            }
+          },
+          "expires_at": "2027-02-06T01:00:00+00:00",
+          "expires_at_premium": null,
+          "expiration_mode": 3
+        }
+      ],
+      "rewards_expire_at": "2027-01-06T07:59:00+00:00",
+      "platforms": [
+        0
+      ]
+    },
+    "share_policy": "shareable_everywhere",
+    "cta_config": {
+      "link": "https://playsubnautica2ea.com/",
+      "button_label": "Play Now"
+    }
   }
 ]
