@@ -5632,5 +5632,58 @@
         ]
       }
     ]
+  },
+  {
+    "id": "2026-11-voicemod-3p",
+    "title": "Voicemod 3p",
+    "hash_key": null,
+    "platforms": [
+      "desktop"
+    ],
+    "variants": [
+      {
+        "variant": 1,
+        "from": 0,
+        "to": 5,
+        "ranges": [
+          "0 - 500"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-11-profile-edit-sheet-nitro-updates",
+    "title": "Profile edit sheet nitro updates",
+    "hash_key": null,
+    "platforms": [
+      "android",
+      "desktop"
+    ],
+    "variants": [
+      {
+        "variant": 0,
+        "from": 0,
+        "to": 1,
+        "ranges": [
+          "0 - 100"
+        ]
+      },
+      {
+        "variant": 1,
+        "from": 0,
+        "to": 1,
+        "ranges": [
+          "100 - 200"
+        ]
+      },
+      {
+        "variant": 2,
+        "from": 0,
+        "to": 1,
+        "ranges": [
+          "200 - 300"
+        ]
+      }
+    ]
   }
 ]
