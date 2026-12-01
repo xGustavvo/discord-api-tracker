@@ -318,18 +318,20 @@
     "variants": [
       {
         "variant": 0,
-        "from": 0,
-        "to": 5,
+        "from": 5,
+        "to": 10,
         "ranges": [
-          "0 - 500"
+          "0 - 500",
+          "1000 - 1500"
         ]
       },
       {
         "variant": 1,
-        "from": 0,
-        "to": 5,
+        "from": 5,
+        "to": 10,
         "ranges": [
-          "500 - 1000"
+          "500 - 1000",
+          "1800 - 2300"
         ]
       }
     ]
@@ -777,16 +779,15 @@
     "title": "Quest home bounties feature gate",
     "hash_key": null,
     "platforms": [
-      "android",
-      "desktop"
+      "android"
     ],
     "variants": [
       {
         "variant": 1,
-        "from": 0,
-        "to": 1,
+        "from": 1,
+        "to": 100,
         "ranges": [
-          "0 - 100"
+          "0 - 10000"
         ]
       }
     ]
@@ -5361,24 +5362,26 @@
     "variants": [
       {
         "variant": 0,
-        "from": 25,
-        "to": 37.5,
+        "from": 37.5,
+        "to": 50,
         "ranges": [
           "0 - 250",
           "500 - 1250",
           "2000 - 3500",
-          "5000 - 6250"
+          "5000 - 6250",
+          "7500 - 8750"
         ]
       },
       {
         "variant": 1,
-        "from": 25,
-        "to": 37.5,
+        "from": 37.5,
+        "to": 50,
         "ranges": [
           "250 - 500",
           "1250 - 2000",
           "3500 - 5000",
-          "6250 - 7500"
+          "6250 - 7500",
+          "8750 - 10000"
         ]
       }
     ]
@@ -5413,18 +5416,20 @@
     "variants": [
       {
         "variant": 0,
-        "from": 0,
-        "to": 5,
+        "from": 5,
+        "to": 10,
         "ranges": [
-          "0 - 500"
+          "0 - 500",
+          "1000 - 1500"
         ]
       },
       {
         "variant": 1,
-        "from": 0,
-        "to": 5,
+        "from": 5,
+        "to": 10,
         "ranges": [
-          "500 - 1000"
+          "500 - 1000",
+          "1500 - 2000"
         ]
       }
     ]
@@ -5534,6 +5539,96 @@
         "to": 1,
         "ranges": [
           "100 - 200"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-11-voicemod-non-sub-marketing",
+    "title": "Voicemod non sub marketing",
+    "hash_key": null,
+    "platforms": [
+      "desktop"
+    ],
+    "variants": [
+      {
+        "variant": 0,
+        "from": 0,
+        "to": 5.25,
+        "ranges": [
+          "0 - 200",
+          "3000 - 3100",
+          "5000 - 5125",
+          "7500 - 7600"
+        ]
+      },
+      {
+        "variant": 1,
+        "from": 0,
+        "to": 94.75,
+        "ranges": [
+          "200 - 3000",
+          "3100 - 5000",
+          "5125 - 7500",
+          "7600 - 10000"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-11-quest-bar-expand-rate-asset-cta",
+    "title": "Quest bar expand rate asset cta",
+    "hash_key": null,
+    "platforms": [
+      "android"
+    ],
+    "variants": [
+      {
+        "variant": 0,
+        "from": 0,
+        "to": 1,
+        "ranges": [
+          "0 - 100"
+        ]
+      },
+      {
+        "variant": 1,
+        "from": 0,
+        "to": 1,
+        "ranges": [
+          "100 - 200"
+        ]
+      },
+      {
+        "variant": 2,
+        "from": 0,
+        "to": 1,
+        "ranges": [
+          "200 - 300"
+        ]
+      },
+      {
+        "variant": 3,
+        "from": 0,
+        "to": 1,
+        "ranges": [
+          "300 - 400"
+        ]
+      },
+      {
+        "variant": 4,
+        "from": 0,
+        "to": 1,
+        "ranges": [
+          "400 - 500"
+        ]
+      },
+      {
+        "variant": 5,
+        "from": 0,
+        "to": 1,
+        "ranges": [
+          "500 - 600"
         ]
       }
     ]
