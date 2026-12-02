@@ -4719,20 +4719,22 @@
     "variants": [
       {
         "variant": 1,
-        "from": 1,
-        "to": 10,
+        "from": 10,
+        "to": 25,
         "ranges": [
           "0 - 100",
-          "200 - 1100"
+          "200 - 1100",
+          "2000 - 3500"
         ]
       },
       {
         "variant": 2,
-        "from": 1,
-        "to": 10,
+        "from": 10,
+        "to": 25,
         "ranges": [
           "100 - 200",
-          "1100 - 2000"
+          "1100 - 2000",
+          "3500 - 5000"
         ]
       }
     ]
@@ -5682,6 +5684,41 @@
         "from": 10,
         "to": 0,
         "ranges": []
+      }
+    ]
+  },
+  {
+    "id": "2026-11-wishlist-countdown",
+    "title": "Wishlist countdown",
+    "hash_key": null,
+    "platforms": [
+      "android",
+      "desktop"
+    ],
+    "variants": [
+      {
+        "variant": 0,
+        "from": 0,
+        "to": 10,
+        "ranges": [
+          "0 - 1000"
+        ]
+      },
+      {
+        "variant": 1,
+        "from": 0,
+        "to": 10,
+        "ranges": [
+          "1000 - 2000"
+        ]
+      },
+      {
+        "variant": 2,
+        "from": 0,
+        "to": 10,
+        "ranges": [
+          "2000 - 3000"
+        ]
       }
     ]
   }
