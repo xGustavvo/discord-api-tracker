@@ -36051,5 +36051,131 @@
       "button_label": "Join Server",
       "subtitle": "Join The FanDuel Server"
     }
+  },
+  {
+    "id": "1563315995311870022",
+    "config_version": 2,
+    "starts_at": "2026-12-02T15:00:00+00:00",
+    "expires_at": "2026-12-09T04:59:00+00:00",
+    "features": [
+      15
+    ],
+    "application": {
+      "link": "https://spotify.app.link/?%243p=a_custom_1644366099818581260&%24canonical_url=https%3A%2F%2Fopen.spotify.com%2Fwrapped&$fallback_url=https%3A%2F%2Fwww.spotify.com%2Fwrapped%2F&utm_source=discord-united-states-awareness-na-na&utm_medium=paidsocial&utm_campaign=wrappedus-brand-launch-wrappedus-global-united-states-awareness-nam-both-2026q4&utm_content=globalbreakthroughartistpinkyup-no&~creative_name=LG~en_SZ~30S_LP~apde_FM~vquest_DV~no_CU~globalbreakthroughartistpinkyup_CT~vid-FF~wrappedus-PH~laun-CF~gl-TH~gbktart-TN~pinkyup_ID~F001C2T8&$desktop_web_only=true",
+      "id": "545364944258990091",
+      "name": "Discord"
+    },
+    "assets": {
+      "hero": "quests/1563315995311870022/1574879218796335124.jpg",
+      "hero_video": "quests/1563315995311870022/1575219037460500662_720.mp4",
+      "quest_bar_hero_blurhash": "EBgGDIL4q7ermoikmIZmJmA4AA==",
+      "quest_bar_hero": "quests/1563315995311870022/1574876446394945556.jpg",
+      "quest_bar_hero_video": "quests/1563315995311870022/1575219037460500662_720.mp4",
+      "game_tile": "PLACEHOLDER",
+      "logotype": "PLACEHOLDER",
+      "game_tile_light": "quests/1563315995311870022/1574876303901851770.png",
+      "game_tile_dark": "quests/1563315995311870022/1574876303969226843.png",
+      "logotype_light": "quests/1563315995311870022/1574876303885209681.png",
+      "logotype_dark": "quests/1563315995311870022/1574876304451313664.png"
+    },
+    "colors": {
+      "primary": "#4752C4",
+      "secondary": "#000000"
+    },
+    "messages": {
+      "quest_name": "Raise One for KATSEYE",
+      "game_title": "Raise One for KATSEYE. Global Breakthrough Artist 2026.",
+      "game_publisher": "Spotify"
+    },
+    "task_config_v2": {
+      "tasks": {
+        "WATCH_VIDEO": {
+          "type": "WATCH_VIDEO",
+          "target": 29,
+          "assets": {
+            "video": {
+              "url": "quests/1563315995311870022/1574879349486788608_1080.mp4",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1563315995311870022/1574918058080870490.jpg"
+            },
+            "video_low_res": {
+              "url": "quests/1563315995311870022/1574879349486788608_720.mp4",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1563315995311870022/1574918058080870490.jpg"
+            },
+            "video_hls": {
+              "url": "quests/1563315995311870022/1574879349486788608.m3u8",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1563315995311870022/1574918058080870490.jpg"
+            }
+          },
+          "messages": {
+            "video_title": "PLACEHOLDER"
+          }
+        },
+        "WATCH_VIDEO_ON_MOBILE": {
+          "type": "WATCH_VIDEO_ON_MOBILE",
+          "target": 29,
+          "assets": {
+            "video": {
+              "url": "quests/1563315995311870022/1574879349612740699_1080.mp4",
+              "width": 1080,
+              "height": 1920,
+              "thumbnail": "quests/1563315995311870022/1574918058080870490.jpg"
+            },
+            "video_low_res": {
+              "url": "quests/1563315995311870022/1574879349612740699_720.mp4",
+              "width": 1080,
+              "height": 1920,
+              "thumbnail": "quests/1563315995311870022/1574918058080870490.jpg"
+            },
+            "video_hls": {
+              "url": "quests/1563315995311870022/1574879349612740699.m3u8",
+              "width": 1080,
+              "height": 1920,
+              "thumbnail": "quests/1563315995311870022/1574918058080870490.jpg"
+            }
+          },
+          "messages": {
+            "video_title": "PLACEHOLDER"
+          }
+        }
+      },
+      "join_operator": "or"
+    },
+    "rewards_config": {
+      "assignment_method": 1,
+      "rewards": [
+        {
+          "type": 3,
+          "sku_id": "1569498348736487464",
+          "asset": "quests/1563315995311870022/1570900274929737778.mp4",
+          "asset_video": null,
+          "messages": {
+            "name": "KATSEYE Pinky Up Avatar Decoration",
+            "name_with_article": "a KATSEYE Pinky Up Avatar Decoration",
+            "redemption_instructions_by_platform": {
+              "0": "PLACEHOLDER"
+            }
+          },
+          "expires_at": "2026-12-28T07:59:00+00:00",
+          "expires_at_premium": null,
+          "expiration_mode": 1
+        }
+      ],
+      "rewards_expire_at": "2026-12-27T07:59:00+00:00",
+      "platforms": [
+        0
+      ]
+    },
+    "share_policy": "shareable_everywhere",
+    "cta_config": {
+      "link": "https://spotify.app.link/?%243p=a_custom_1644366099818581260&%24canonical_url=https%3A%2F%2Fopen.spotify.com%2Fwrapped&$fallback_url=https%3A%2F%2Fwww.spotify.com%2Fwrapped%2F&utm_source=discord-united-states-awareness-na-na&utm_medium=paidsocial&utm_campaign=wrappedus-brand-launch-wrappedus-global-united-states-awareness-nam-both-2026q4&utm_content=globalbreakthroughartistpinkyup-no&~creative_name=LG~en_SZ~30S_LP~apde_FM~vquest_DV~no_CU~globalbreakthroughartistpinkyup_CT~vid-FF~wrappedus-PH~laun-CF~gl-TH~gbktart-TN~pinkyup_ID~F001C2T8&$desktop_web_only=true",
+      "button_label": "View More",
+      "subtitle": "Raise One for KATSEYE. Global Breakthrough Artist 2026."
+    }
   }
 ]
