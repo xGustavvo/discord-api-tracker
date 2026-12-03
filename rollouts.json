@@ -5479,20 +5479,22 @@
     "variants": [
       {
         "variant": 0,
-        "from": 1,
-        "to": 10,
+        "from": 10,
+        "to": 25,
         "ranges": [
           "0 - 100",
-          "200 - 1100"
+          "200 - 1100",
+          "2000 - 3500"
         ]
       },
       {
         "variant": 1,
-        "from": 1,
-        "to": 10,
+        "from": 10,
+        "to": 25,
         "ranges": [
           "100 - 200",
-          "1100 - 2000"
+          "1100 - 2000",
+          "3500 - 5000"
         ]
       }
     ]
@@ -5790,6 +5792,28 @@
         "to": 1,
         "ranges": [
           "5000 - 5100"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-06-bounties-shop-carousel",
+    "title": "Bounties shop carousel",
+    "hash_key": null,
+    "platforms": [
+      "android",
+      "desktop"
+    ],
+    "variants": [
+      {
+        "variant": 3,
+        "from": 0,
+        "to": 55,
+        "ranges": [
+          "0 - 400",
+          "600 - 750",
+          "1250 - 1500",
+          "1900 - 6600"
         ]
       }
     ]
