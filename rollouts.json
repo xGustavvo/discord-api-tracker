@@ -4790,19 +4790,15 @@
     "variants": [
       {
         "variant": 0,
-        "from": 25,
-        "to": 50,
-        "ranges": [
-          "0 - 5000"
-        ]
+        "from": 50,
+        "to": 0,
+        "ranges": []
       },
       {
         "variant": 1,
-        "from": 25,
-        "to": 50,
-        "ranges": [
-          "5000 - 10000"
-        ]
+        "from": 50,
+        "to": 0,
+        "ranges": []
       }
     ]
   },
@@ -5745,10 +5741,10 @@
     "variants": [
       {
         "variant": 1,
-        "from": 10,
-        "to": 50,
+        "from": 50,
+        "to": 75,
         "ranges": [
-          "0 - 5000"
+          "0 - 7500"
         ]
       }
     ]
@@ -5768,6 +5764,32 @@
         "to": 30,
         "ranges": [
           "0 - 3000"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-10-gifted-subscriptions",
+    "title": "Gifted subscriptions",
+    "hash_key": null,
+    "platforms": [
+      "desktop"
+    ],
+    "variants": [
+      {
+        "variant": 0,
+        "from": 100,
+        "to": 1,
+        "ranges": [
+          "0 - 100"
+        ]
+      },
+      {
+        "variant": 1,
+        "from": 0,
+        "to": 1,
+        "ranges": [
+          "5000 - 5100"
         ]
       }
     ]
