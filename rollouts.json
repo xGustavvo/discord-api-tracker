@@ -6002,5 +6002,161 @@
         ]
       }
     ]
+  },
+  {
+    "id": "2026-11-super-react-upsell-brand-refresh",
+    "title": "Super react upsell brand refresh",
+    "hash_key": null,
+    "platforms": [
+      "desktop"
+    ],
+    "variants": [
+      {
+        "variant": 0,
+        "from": 0,
+        "to": 2.5,
+        "ranges": [
+          "0 - 250"
+        ]
+      },
+      {
+        "variant": 1,
+        "from": 0,
+        "to": 2.5,
+        "ranges": [
+          "250 - 500"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-11-server-cap-upsell-brand-refresh",
+    "title": "Server cap upsell brand refresh",
+    "hash_key": null,
+    "platforms": [
+      "desktop"
+    ],
+    "variants": [
+      {
+        "variant": 0,
+        "from": 0,
+        "to": 2.5,
+        "ranges": [
+          "0 - 250"
+        ]
+      },
+      {
+        "variant": 1,
+        "from": 0,
+        "to": 2.5,
+        "ranges": [
+          "250 - 500"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-11-subscription-management-settings-brand-refresh",
+    "title": "Subscription management settings brand refresh",
+    "hash_key": null,
+    "platforms": [
+      "desktop"
+    ],
+    "variants": [
+      {
+        "variant": 0,
+        "from": 0,
+        "to": 2,
+        "ranges": [
+          "0 - 200"
+        ]
+      },
+      {
+        "variant": 1,
+        "from": 0,
+        "to": 3,
+        "ranges": [
+          "200 - 500"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-11-video-background-tile-brand-refresh",
+    "title": "Video background tile brand refresh",
+    "hash_key": null,
+    "platforms": [
+      "desktop"
+    ],
+    "variants": [
+      {
+        "variant": 0,
+        "from": 0,
+        "to": 2.5,
+        "ranges": [
+          "0 - 250"
+        ]
+      },
+      {
+        "variant": 1,
+        "from": 0,
+        "to": 2.5,
+        "ranges": [
+          "250 - 500"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-11-nitro-trials-brand-refresh",
+    "title": "Nitro trials brand refresh",
+    "hash_key": null,
+    "platforms": [
+      "desktop"
+    ],
+    "variants": [
+      {
+        "variant": 0,
+        "from": 0,
+        "to": 2.5,
+        "ranges": [
+          "0 - 250"
+        ]
+      },
+      {
+        "variant": 1,
+        "from": 0,
+        "to": 2.5,
+        "ranges": [
+          "250 - 500"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-12-word-count-upsell-brand-refresh",
+    "title": "Word count upsell brand refresh",
+    "hash_key": null,
+    "platforms": [
+      "desktop"
+    ],
+    "variants": [
+      {
+        "variant": 0,
+        "from": 0,
+        "to": 2.5,
+        "ranges": [
+          "0 - 250"
+        ]
+      },
+      {
+        "variant": 1,
+        "from": 0,
+        "to": 2.5,
+        "ranges": [
+          "250 - 500"
+        ]
+      }
+    ]
   }
 ]
