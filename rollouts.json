@@ -5851,18 +5851,20 @@
     "variants": [
       {
         "variant": 0,
-        "from": 0,
-        "to": 5,
+        "from": 5,
+        "to": 10,
         "ranges": [
-          "0 - 500"
+          "0 - 500",
+          "1000 - 1500"
         ]
       },
       {
         "variant": 1,
-        "from": 0,
-        "to": 5,
+        "from": 5,
+        "to": 10,
         "ranges": [
-          "500 - 1000"
+          "500 - 1000",
+          "1500 - 2000"
         ]
       }
     ]
@@ -5947,6 +5949,25 @@
         "to": 2.5,
         "ranges": [
           "1250 - 1500"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-07-desktop-channel-tabs",
+    "title": "Desktop channel tabs",
+    "hash_key": null,
+    "platforms": [
+      "desktop"
+    ],
+    "variants": [
+      {
+        "variant": 1,
+        "from": 0,
+        "to": 30,
+        "ranges": [
+          "0 - 2000",
+          "3000 - 4000"
         ]
       }
     ]
