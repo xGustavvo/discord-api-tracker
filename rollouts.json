@@ -1139,11 +1139,9 @@
     "variants": [
       {
         "variant": 1,
-        "from": 0,
-        "to": 100,
-        "ranges": [
-          "0 - 10000"
-        ]
+        "from": 100,
+        "to": 0,
+        "ranges": []
       }
     ]
   },
