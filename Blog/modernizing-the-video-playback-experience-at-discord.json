@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "source": "blog",
+  "id": "modernizing-the-video-playback-experience-at-discord",
+  "title": "Modernizing the Video Playback Experience at Discord",
+  "url": "https://discord.com/blog/modernizing-the-video-playback-experience-at-discord",
+  "locale": "en-us",
+  "created_at": "2026-11-02T00:00:00.000Z",
+  "updated_at": "2026-11-02T00:00:00.000Z",
+  "author": null,
+  "summary": "This is the story of how we assessed and refactored two video players into one, cut the player code each product maintained by up to 94%, and swapped to the new player without disruption to any users.",
+  "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/67f4343d3897ce1dca91d04e_2024_10_DiscordBlog_Educational-2.png",
+  "body": "<p>Discord is the best way to chat and game with your friends. Part of that is ensuring that it’s a great place to share all types of media as well, such as pictures and video content. And that’s exactly what the Media Infrastructure team focuses on: making media awesome to share and watch on Discord!</p><p><strong>Today, we want to talk specifically about <em>videos</em>.</strong> With more than 90 million people using Discord every day, sharing videos with friends is a huge part of how people hang out here. Our Media Infrastructure team decided to step back and think deeply about how to make the video-watching experience even better.</p><p>We set ourselves three goals:</p><ul role=\"list\"><li><strong>Modernize the user experience</strong> by giving it a fresh coat of paint!</li><li><strong>Lay a foundation for great video playback everywhere in Discord.</strong> After all, one of our engineering mantras is “Build technology to be reusable.”</li><li><strong>Make it fast and safe to change.</strong> We’ve got a <em>lot</em> of great ideas planned, and we want any team to be able to improve the player without holding their breath!</li></ul><p>This is the story of how we assessed and refactored two video players into one, cutting the player code each product maintained by up to 94%(!!), and ultimately swapping in the first version of the new player without any users noticing.</p>",
+  "body_hash": "4ea2770bb1d23c0154a3f2a57e5f05877e3c60320cedb2fae46fb0adde237c97",
+  "fetched_at": "2026-12-06T19:54:39.731Z",
+  "slug": "modernizing-the-video-playback-experience-at-discord",
+  "published_at": "2026-11-02T00:00:00.000Z"
+}

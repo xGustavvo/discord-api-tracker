@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "supportApps",
-  "generated_at": "2026-11-01T03:37:19.657Z",
+  "generated_at": "2026-12-06T19:55:57.045Z",
   "total": 26,
   "articles": [
     {
@@ -13,7 +13,8 @@
       "updated_at": "2026-10-28T06:35:55Z",
       "published_at": null,
       "body_hash": "e11dcd22134a2015db638e89c9a3afacfdf7c051a2d34304819a449627997d07",
-      "thumbnail_url": null
+      "thumbnail_url": null,
+      "article_hash": "8fa7e8e9c5503ae3b0d279105e607d99f00d765f29c466fafb332e1b017faa80"
     },
     {
       "id": "26501767768471",
@@ -24,7 +25,8 @@
       "updated_at": "2026-09-02T08:17:51Z",
       "published_at": null,
       "body_hash": "572553390383276de4aaac0e6a05d52a57dea6109372d28f0bbe20fadb6de688",
-      "thumbnail_url": null
+      "thumbnail_url": null,
+      "article_hash": "244491d0abac06db3daae2de1656b74d27cf9a933b0db74ed29bb5f97cee97f3"
     },
     {
       "id": "26501837786775",
@@ -32,10 +34,11 @@
       "url": "https://support-apps.discord.com/hc/en-us/articles/26501837786775-Slash-Commands-FAQ",
       "locale": "en-us",
       "created_at": "2024-09-20T03:53:06Z",
-      "updated_at": "2026-10-31T09:13:31Z",
+      "updated_at": "2026-11-25T11:28:05Z",
       "published_at": null,
       "body_hash": "92ae9632bcaff154b4612cf52743fee86947d32018d2a21c72de734398f420bb",
-      "thumbnail_url": null
+      "thumbnail_url": null,
+      "article_hash": "7df4283154d2c01513242f196f66d6c65d23bb83eaa47d040b679aa2f8e6f914"
     },
     {
       "id": "26501839512855",
@@ -43,10 +46,11 @@
       "url": "https://support-apps.discord.com/hc/en-us/articles/26501839512855-Ephemeral-Messages-FAQ",
       "locale": "en-us",
       "created_at": "2024-09-20T03:54:51Z",
-      "updated_at": "2026-11-01T01:05:08Z",
+      "updated_at": "2026-12-06T18:48:38Z",
       "published_at": null,
       "body_hash": "2ecf83660f93e72af671bd16fc560ccad38449f4c7b81f963743496118f6e7c3",
-      "thumbnail_url": null
+      "thumbnail_url": null,
+      "article_hash": "725dd74904e641d8017ac05f9f80c34e80ff33a12e24445a79231acadf57fa47"
     },
     {
       "id": "26501842915607",
@@ -57,7 +61,8 @@
       "updated_at": "2026-10-28T06:37:51Z",
       "published_at": null,
       "body_hash": "50bab43613122ec6107bc271d5ac629304c9b26394d63aa03b67e16ad3cd28aa",
-      "thumbnail_url": null
+      "thumbnail_url": null,
+      "article_hash": "c03b66310bc008c2a50b484179c062978ec615e24a99ffc8e382c6a855286923"
     },
     {
       "id": "26501864012951",
@@ -65,10 +70,11 @@
       "url": "https://support-apps.discord.com/hc/en-us/articles/26501864012951-Moderating-Apps-on-Discord",
       "locale": "en-us",
       "created_at": "2024-09-20T04:00:19Z",
-      "updated_at": "2026-10-28T06:37:26Z",
+      "updated_at": "2026-12-04T07:51:57Z",
       "published_at": null,
       "body_hash": "6c32eb4e5f244ad34f2b2ae7e1e143b464ee36a778df62883f1bb2bce2daefe1",
-      "thumbnail_url": null
+      "thumbnail_url": null,
+      "article_hash": "11421c85c5626091db149fe284a9c437eb5a6c660f6995b7cd8f4a3a672a2d94"
     },
     {
       "id": "26501869403159",
@@ -79,7 +85,8 @@
       "updated_at": "2026-10-31T09:15:34Z",
       "published_at": null,
       "body_hash": "c3967b622cdee764fc7a9803b99f0e3d901a74ea70b3fa0cefb9a6fb7657306a",
-      "thumbnail_url": null
+      "thumbnail_url": null,
+      "article_hash": "83dc7326b8da93fdcb6f5d6cf5bd878658d2996a9af8a7ac72b58d8e0e010052"
     },
     {
       "id": "26501925147415",
@@ -90,7 +97,8 @@
       "updated_at": "2024-11-21T21:35:59Z",
       "published_at": null,
       "body_hash": "d5d10833ce83e888b91f1be9feb10ff762eeb13693141a06dd8fcdd086ef59f4",
-      "thumbnail_url": null
+      "thumbnail_url": null,
+      "article_hash": "800db8c1863cc0208597c118c1d7c50f6b688338103b79a44e293a24ae7eaa3f"
     },
     {
       "id": "26502010779415",
@@ -101,7 +109,8 @@
       "updated_at": "2024-11-21T21:37:21Z",
       "published_at": null,
       "body_hash": "4bc50428531b9de16ad5f7483de6992cbb50c273d0eb4d2ae1cc9209c50ab240",
-      "thumbnail_url": null
+      "thumbnail_url": null,
+      "article_hash": "739283a05398119422a43f8758b452ed7c4b5280c9ca9d766f4a6ab643bf7c60"
     },
     {
       "id": "26502013525015",
@@ -112,7 +121,8 @@
       "updated_at": "2024-11-18T20:08:34Z",
       "published_at": null,
       "body_hash": "569d5dd40f8bce3a87f757f2ad5a9d0914ffbb837d9a992f5463be4385215a20",
-      "thumbnail_url": null
+      "thumbnail_url": null,
+      "article_hash": "d192c019198ec1786a27e893b5cabf9c3500ea0ebc929dbfe93267b025ac3249"
     },
     {
       "id": "26502014771095",
@@ -123,7 +133,8 @@
       "updated_at": "2024-11-18T20:10:04Z",
       "published_at": null,
       "body_hash": "eccbea7dc647f1d8c92061f1762f66032904914e4be0652a859048b006c0780e",
-      "thumbnail_url": null
+      "thumbnail_url": null,
+      "article_hash": "efd91b1bcb47e69f6bca9b01acf328490a0e10b134adf56383584a440fa7f39a"
     },
     {
       "id": "26502048134551",
@@ -131,10 +142,11 @@
       "url": "https://support-apps.discord.com/hc/en-us/articles/26502048134551-Discord-Chess-in-the-Park-FAQ",
       "locale": "en-us",
       "created_at": "2024-09-20T04:22:08Z",
-      "updated_at": "2026-06-07T10:08:14Z",
+      "updated_at": "2026-12-05T00:35:36Z",
       "published_at": null,
       "body_hash": "5b10b58e1c0a2ea3da4d3cacf2735f243fec939e2aa8e81823444ef449e151e8",
-      "thumbnail_url": null
+      "thumbnail_url": null,
+      "article_hash": "e7c83e063b03f7fa2880783daacc07d4d12164637e58528b5109a6e7208a734b"
     },
     {
       "id": "26502085834903",
@@ -145,7 +157,8 @@
       "updated_at": "2024-10-07T19:40:06Z",
       "published_at": null,
       "body_hash": "ae4a479ad37550ffc97cf99928d382d0a5ca7a2539fd9dc9d5083da1d5d0f409",
-      "thumbnail_url": null
+      "thumbnail_url": null,
+      "article_hash": "ae04813971da51141f75af1b1f3e6f65c58f5d04a52fc565b5a6c805ed6d7b93"
     },
     {
       "id": "26502097657879",
@@ -156,7 +169,8 @@
       "updated_at": "2024-10-07T19:40:01Z",
       "published_at": null,
       "body_hash": "abefd2f9a6d67812ce5174ac09aac0832870a626a2e5ad8156fab6ef44dba3d1",
-      "thumbnail_url": null
+      "thumbnail_url": null,
+      "article_hash": "6edda7d0233c574ced6d3c8b0fb0b5d552713bd93b416dfe29060763dc7b5864"
     },
     {
       "id": "26502140292631",
@@ -167,7 +181,8 @@
       "updated_at": "2024-11-21T21:38:24Z",
       "published_at": null,
       "body_hash": "ec4ebc0a4b18468059c48ff214cf59f0270e6f02ee16aa3fc536dd5203378e09",
-      "thumbnail_url": null
+      "thumbnail_url": null,
+      "article_hash": "52ae69f79f48eceee00d90d4a90ca84fcc7dfa152b5ec163b040ea9dbaaf1f08"
     },
     {
       "id": "26502196674583",
@@ -175,10 +190,11 @@
       "url": "https://support-apps.discord.com/hc/en-us/articles/26502196674583-Letter-League-FAQ",
       "locale": "en-us",
       "created_at": "2024-09-20T04:40:14Z",
-      "updated_at": "2024-11-21T21:38:57Z",
+      "updated_at": "2026-12-01T14:39:28Z",
       "published_at": null,
       "body_hash": "f412f8cd4c4d053afc4f5e94be070f33dd8717d26964c2bb603e6891b49b5300",
-      "thumbnail_url": null
+      "thumbnail_url": null,
+      "article_hash": "091771dd34035a0e8165922978d69230108269b4fa9839ef7cf256da3dff03a3"
     },
     {
       "id": "26502210208663",
@@ -189,7 +205,8 @@
       "updated_at": "2025-10-28T17:47:01Z",
       "published_at": null,
       "body_hash": "580e640b8e118e37d9e2610f89fa41b72fb787d17cced79a6c67b61bc52201a9",
-      "thumbnail_url": null
+      "thumbnail_url": null,
+      "article_hash": "cb61bdbf194a6d85af2feb8620bdb71f73796a5137bda9a82267e9ae947ea122"
     },
     {
       "id": "26502258215703",
@@ -200,7 +217,8 @@
       "updated_at": "2026-09-29T20:57:50Z",
       "published_at": null,
       "body_hash": "1d6c934ef6a0eedcae99bdd08dfb3f0d8ff037131b9cd12db72edd65864099b7",
-      "thumbnail_url": null
+      "thumbnail_url": null,
+      "article_hash": "02940c0b4d38834609f7c154704b8fa299ed25448526f30f4a43c8359b6b7544"
     },
     {
       "id": "26502262624919",
@@ -211,7 +229,8 @@
       "updated_at": "2026-09-24T10:00:30Z",
       "published_at": null,
       "body_hash": "ce53bd8c0674204e26fb2c8764dbdca6fb50a5aa0044c1f9ef2112bb2dd21563",
-      "thumbnail_url": null
+      "thumbnail_url": null,
+      "article_hash": "6b759c6b70e8823ad2ef4997e60c110e60d6be94e23213615cfb8ae92a296fe4"
     },
     {
       "id": "26502296609943",
@@ -222,7 +241,8 @@
       "updated_at": "2024-11-21T21:40:51Z",
       "published_at": null,
       "body_hash": "db78222cc1a9b35ebee6f02f3e6b57fe5687a1601810ae9f0aa78d03c4e33fd7",
-      "thumbnail_url": null
+      "thumbnail_url": null,
+      "article_hash": "78d6ff57a0c06df6f34a9613d4669f03db436b617a06e1e694286a92f1564f64"
     },
     {
       "id": "26502500234519",
@@ -233,7 +253,8 @@
       "updated_at": "2026-10-27T15:52:38Z",
       "published_at": null,
       "body_hash": "6633136e521546cd96412336ecfe1308e3f684ed27c1c1999bb5c2e663d9b44e",
-      "thumbnail_url": null
+      "thumbnail_url": null,
+      "article_hash": "5a6424c0a57ae35229f39c810f53909ff2027afcceb65668a95dbcd4dc274b5c"
     },
     {
       "id": "26577510840087",
@@ -241,10 +262,11 @@
       "url": "https://support-apps.discord.com/hc/en-us/articles/26577510840087-What-Are-Apps",
       "locale": "en-us",
       "created_at": "2024-09-24T00:06:50Z",
-      "updated_at": "2026-10-28T06:33:42Z",
+      "updated_at": "2026-11-27T09:27:23Z",
       "published_at": null,
       "body_hash": "e3ee028ab9fe875c649bdf857c32ef4101da10c97bf8d06f6fbdcd1764f6e1c9",
-      "thumbnail_url": null
+      "thumbnail_url": null,
+      "article_hash": "255492ad2206a73b874ad197de8a41c1af21956857ca789a4f87bbed88ab303b"
     },
     {
       "id": "26592957841303",
@@ -252,10 +274,11 @@
       "url": "https://support-apps.discord.com/hc/en-us/articles/26592957841303-How-to-Discover-and-Add-Apps",
       "locale": "en-us",
       "created_at": "2024-09-24T16:52:19Z",
-      "updated_at": "2026-10-30T22:31:55Z",
+      "updated_at": "2026-12-05T13:16:07Z",
       "published_at": null,
       "body_hash": "1aa73d00ed6f6510b9c3b5bcfb8ec448232a839076c08332c33018e2dbd5f739",
-      "thumbnail_url": null
+      "thumbnail_url": null,
+      "article_hash": "976ea840c18a4c8bc3ebea418d5dde5779b2a858ee2abe02a78f1d04aa695bce"
     },
     {
       "id": "26593412574359",
@@ -263,10 +286,11 @@
       "url": "https://support-apps.discord.com/hc/en-us/articles/26593412574359-How-to-Use-Apps",
       "locale": "en-us",
       "created_at": "2024-09-24T17:04:32Z",
-      "updated_at": "2026-10-28T06:32:49Z",
+      "updated_at": "2026-11-04T15:55:30Z",
       "published_at": null,
       "body_hash": "924101a8b70f8af9d937e402e014fe00b4caccd94d5d38ac8c0dcad12b3a9efe",
-      "thumbnail_url": null
+      "thumbnail_url": null,
+      "article_hash": "e11c3a0e1d93fed4d4cc43b9758c1ef74526f489d579a55ca494addcd683f66e"
     },
     {
       "id": "27113854710679",
@@ -277,7 +301,8 @@
       "updated_at": "2026-10-28T06:30:33Z",
       "published_at": null,
       "body_hash": "f813b599948e2fb3d93ddf8abfb619574ff11bb5ce4fbe6107cb2b43223fdd1b",
-      "thumbnail_url": null
+      "thumbnail_url": null,
+      "article_hash": "2d6707931f39e8a984f612603d41678bf1f3e812d3119bbe5576e1c1fd53f1f6"
     },
     {
       "id": "31598005086359",
@@ -285,10 +310,11 @@
       "url": "https://support-apps.discord.com/hc/en-us/articles/31598005086359-Wordle-FAQ",
       "locale": "en-us",
       "created_at": "2025-04-23T00:07:45Z",
-      "updated_at": "2026-09-21T22:57:05Z",
+      "updated_at": "2026-11-22T22:26:28Z",
       "published_at": null,
       "body_hash": "4023303453c64f055bae74f245ce7c0386d27d247e97bf8307eb2b3ac940c419",
-      "thumbnail_url": null
+      "thumbnail_url": null,
+      "article_hash": "86e856a9ddb4b4034bb6c512ae1ac0cd4ff8f45beeac2adbc7d3195d351cf36e"
     }
   ]
 }
