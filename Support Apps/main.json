@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "supportApps",
-  "generated_at": "2026-12-06T19:55:57.045Z",
+  "generated_at": "2026-12-06T20:50:20.194Z",
   "total": 26,
   "articles": [
     {
@@ -14,7 +14,8 @@
       "published_at": null,
       "body_hash": "e11dcd22134a2015db638e89c9a3afacfdf7c051a2d34304819a449627997d07",
       "thumbnail_url": null,
-      "article_hash": "8fa7e8e9c5503ae3b0d279105e607d99f00d765f29c466fafb332e1b017faa80"
+      "article_hash": "1a7cfa632ca8e0d9c22e91a599a3dc4fc92bd008649f71d3108c6105da92f2e1",
+      "notification_hash": "fe991914d7fad69686c5e6e1a12ce1897ec13de50ed106409a4babb563878136"
     },
     {
       "id": "26501767768471",
@@ -26,7 +27,8 @@
       "published_at": null,
       "body_hash": "572553390383276de4aaac0e6a05d52a57dea6109372d28f0bbe20fadb6de688",
       "thumbnail_url": null,
-      "article_hash": "244491d0abac06db3daae2de1656b74d27cf9a933b0db74ed29bb5f97cee97f3"
+      "article_hash": "e9edc9e175f2fbec3a4facfd0b5c1d9f4a927619567e532a43da2c7eaac3e542",
+      "notification_hash": "4ad6485057039f6caaa5d26480bb5a9a5dec544e0925db9fde56d4ff5e4c708b"
     },
     {
       "id": "26501837786775",
@@ -38,7 +40,8 @@
       "published_at": null,
       "body_hash": "92ae9632bcaff154b4612cf52743fee86947d32018d2a21c72de734398f420bb",
       "thumbnail_url": null,
-      "article_hash": "7df4283154d2c01513242f196f66d6c65d23bb83eaa47d040b679aa2f8e6f914"
+      "article_hash": "ea652911fc032cb0b6e541c06c074f10b2ae312549bedf48c08a677c805dc996",
+      "notification_hash": "45f2aeb0a4eb536b08d70cb4b66dab4b014bcc44b18b69bba037901c1d482542"
     },
     {
       "id": "26501839512855",
@@ -50,7 +53,8 @@
       "published_at": null,
       "body_hash": "2ecf83660f93e72af671bd16fc560ccad38449f4c7b81f963743496118f6e7c3",
       "thumbnail_url": null,
-      "article_hash": "725dd74904e641d8017ac05f9f80c34e80ff33a12e24445a79231acadf57fa47"
+      "article_hash": "9fb9fcb2bfb5e8b65e5c24b030d2cb9c1827d56a9aa767a10707eb30b76570f3",
+      "notification_hash": "ffb9eebb208274aeb32688d1f33686f78628fd9415319ac50510c75d93fc5fd9"
     },
     {
       "id": "26501842915607",
@@ -62,7 +66,8 @@
       "published_at": null,
       "body_hash": "50bab43613122ec6107bc271d5ac629304c9b26394d63aa03b67e16ad3cd28aa",
       "thumbnail_url": null,
-      "article_hash": "c03b66310bc008c2a50b484179c062978ec615e24a99ffc8e382c6a855286923"
+      "article_hash": "12cacd5a742285bd0b473ee61c661a77c9c2b62138a54ef9e763cdbf83463c5e",
+      "notification_hash": "8e91ac240344634352c0e7a0837227c2b95cb78f6591d982f275b1681ceb218d"
     },
     {
       "id": "26501864012951",
@@ -74,7 +79,8 @@
       "published_at": null,
       "body_hash": "6c32eb4e5f244ad34f2b2ae7e1e143b464ee36a778df62883f1bb2bce2daefe1",
       "thumbnail_url": null,
-      "article_hash": "11421c85c5626091db149fe284a9c437eb5a6c660f6995b7cd8f4a3a672a2d94"
+      "article_hash": "e20ae8f25cbfcd17aba882acf9efac545176b6a206141de415537dea37061a46",
+      "notification_hash": "d99a39f75fc5d0a67df79d060a952002f14e050553c575b7d5e3ee32ad8e87cd"
     },
     {
       "id": "26501869403159",
@@ -86,7 +92,8 @@
       "published_at": null,
       "body_hash": "c3967b622cdee764fc7a9803b99f0e3d901a74ea70b3fa0cefb9a6fb7657306a",
       "thumbnail_url": null,
-      "article_hash": "83dc7326b8da93fdcb6f5d6cf5bd878658d2996a9af8a7ac72b58d8e0e010052"
+      "article_hash": "ccdf2b75c09d6e0adbb66350f04df014d09e849582f5edd79bd2e93814491671",
+      "notification_hash": "e79de38937176975bde28e19eb8c97e733f9c593d157f87c5dfd6b7fdfe90dfe"
     },
     {
       "id": "26501925147415",
@@ -98,7 +105,8 @@
       "published_at": null,
       "body_hash": "d5d10833ce83e888b91f1be9feb10ff762eeb13693141a06dd8fcdd086ef59f4",
       "thumbnail_url": null,
-      "article_hash": "800db8c1863cc0208597c118c1d7c50f6b688338103b79a44e293a24ae7eaa3f"
+      "article_hash": "67d87725f2a683d9b4e8c948fec7c90c04cc58d8115e77622999b1dd2140821f",
+      "notification_hash": "8551c9d2c0f3c180f896f6bfad83fca76734f5dca87f3fb5be3a80a8555cd7c6"
     },
     {
       "id": "26502010779415",
@@ -110,7 +118,8 @@
       "published_at": null,
       "body_hash": "4bc50428531b9de16ad5f7483de6992cbb50c273d0eb4d2ae1cc9209c50ab240",
       "thumbnail_url": null,
-      "article_hash": "739283a05398119422a43f8758b452ed7c4b5280c9ca9d766f4a6ab643bf7c60"
+      "article_hash": "dba909c38fe9196e5c0aed0c99da934123b781dcb8ed71a6fc855501560ae61f",
+      "notification_hash": "9542561c54aa1e6055193b52d0d7a4d20e4f598415405ee515f2ec0dcd09c5af"
     },
     {
       "id": "26502013525015",
@@ -122,7 +131,8 @@
       "published_at": null,
       "body_hash": "569d5dd40f8bce3a87f757f2ad5a9d0914ffbb837d9a992f5463be4385215a20",
       "thumbnail_url": null,
-      "article_hash": "d192c019198ec1786a27e893b5cabf9c3500ea0ebc929dbfe93267b025ac3249"
+      "article_hash": "15359344a3f1ab492e73d5e6ed64273239694494d56851fefa44b974cd8258d8",
+      "notification_hash": "b91c54656321ad4600563af09ca058a99c4fb06f0a5aa9034291b391452e605d"
     },
     {
       "id": "26502014771095",
@@ -134,7 +144,8 @@
       "published_at": null,
       "body_hash": "eccbea7dc647f1d8c92061f1762f66032904914e4be0652a859048b006c0780e",
       "thumbnail_url": null,
-      "article_hash": "efd91b1bcb47e69f6bca9b01acf328490a0e10b134adf56383584a440fa7f39a"
+      "article_hash": "90fa6ebbe20dfd737ab9f3221cafaa55de05fcb2f79e47e26882a0fde626a2f1",
+      "notification_hash": "a60292f6c515dad35572a8b59ad599095148ed16e5eae27d2160d8de32b9f805"
     },
     {
       "id": "26502048134551",
@@ -146,7 +157,8 @@
       "published_at": null,
       "body_hash": "5b10b58e1c0a2ea3da4d3cacf2735f243fec939e2aa8e81823444ef449e151e8",
       "thumbnail_url": null,
-      "article_hash": "e7c83e063b03f7fa2880783daacc07d4d12164637e58528b5109a6e7208a734b"
+      "article_hash": "b24186fd9aec88c6d44f573f6cacbb6b4002fa4aed67d8e45c19640c114d260f",
+      "notification_hash": "a7003cb6639ff61be17263a5666404836633dd6d469ad7270b997d9105a8d807"
     },
     {
       "id": "26502085834903",
@@ -158,7 +170,8 @@
       "published_at": null,
       "body_hash": "ae4a479ad37550ffc97cf99928d382d0a5ca7a2539fd9dc9d5083da1d5d0f409",
       "thumbnail_url": null,
-      "article_hash": "ae04813971da51141f75af1b1f3e6f65c58f5d04a52fc565b5a6c805ed6d7b93"
+      "article_hash": "11dc94575801d70078c4149ef87a09f012ce9c13a33625ee9a2f5098dd676100",
+      "notification_hash": "7a2127eb585b9ef3278e7117dac863b6e9afd4af17cc47e0b2713bec85d5c25e"
     },
     {
       "id": "26502097657879",
@@ -170,7 +183,8 @@
       "published_at": null,
       "body_hash": "abefd2f9a6d67812ce5174ac09aac0832870a626a2e5ad8156fab6ef44dba3d1",
       "thumbnail_url": null,
-      "article_hash": "6edda7d0233c574ced6d3c8b0fb0b5d552713bd93b416dfe29060763dc7b5864"
+      "article_hash": "8c8b2092886a4913561fb0a6b19af167f9dd9ba1e276451d0c6221b2b4240bb2",
+      "notification_hash": "7ef12c645fe1ef1688b4a9114b6e9fa883f165f73fed3482e1842f959460781c"
     },
     {
       "id": "26502140292631",
@@ -182,7 +196,8 @@
       "published_at": null,
       "body_hash": "ec4ebc0a4b18468059c48ff214cf59f0270e6f02ee16aa3fc536dd5203378e09",
       "thumbnail_url": null,
-      "article_hash": "52ae69f79f48eceee00d90d4a90ca84fcc7dfa152b5ec163b040ea9dbaaf1f08"
+      "article_hash": "90e9e9333a5574dcb397b73110dc45f2b71d3056b8261619395efd50e6498a63",
+      "notification_hash": "0a98f93770e64ab48687a7e0b01c544c6bdada4a3d52194453748f1b04e9e82a"
     },
     {
       "id": "26502196674583",
@@ -194,7 +209,8 @@
       "published_at": null,
       "body_hash": "f412f8cd4c4d053afc4f5e94be070f33dd8717d26964c2bb603e6891b49b5300",
       "thumbnail_url": null,
-      "article_hash": "091771dd34035a0e8165922978d69230108269b4fa9839ef7cf256da3dff03a3"
+      "article_hash": "10bffa68474fc4e065d29f97dc8003d03cd5777dc561eba0dc3b435c0a4e2a60",
+      "notification_hash": "9fbbd9c4365468baf99c6757e3b4ae4d51258d02fd22c43a63deeed63dbce598"
     },
     {
       "id": "26502210208663",
@@ -206,7 +222,8 @@
       "published_at": null,
       "body_hash": "580e640b8e118e37d9e2610f89fa41b72fb787d17cced79a6c67b61bc52201a9",
       "thumbnail_url": null,
-      "article_hash": "cb61bdbf194a6d85af2feb8620bdb71f73796a5137bda9a82267e9ae947ea122"
+      "article_hash": "00b6d695197f6cd2e6586b2cd1c4f596a0318ec090921b1b3f9aa87834bc20c5",
+      "notification_hash": "c77ae1a01ec118424767921da57f32c6851654eb7061479544ec52e260195b27"
     },
     {
       "id": "26502258215703",
@@ -218,7 +235,8 @@
       "published_at": null,
       "body_hash": "1d6c934ef6a0eedcae99bdd08dfb3f0d8ff037131b9cd12db72edd65864099b7",
       "thumbnail_url": null,
-      "article_hash": "02940c0b4d38834609f7c154704b8fa299ed25448526f30f4a43c8359b6b7544"
+      "article_hash": "6f9b1f32de4f51f1e2f3c9653e20fc2a7f4800eff95bfdd61ad51574a43628ad",
+      "notification_hash": "ecd94d68bf608fec72f68952ea1de92bb37ba479f6219ab854503a5bedbd7695"
     },
     {
       "id": "26502262624919",
@@ -230,7 +248,8 @@
       "published_at": null,
       "body_hash": "ce53bd8c0674204e26fb2c8764dbdca6fb50a5aa0044c1f9ef2112bb2dd21563",
       "thumbnail_url": null,
-      "article_hash": "6b759c6b70e8823ad2ef4997e60c110e60d6be94e23213615cfb8ae92a296fe4"
+      "article_hash": "e5166c2f479eea5ca53b96d7c24e3401c4996d84bed311996abc68b4aeceed19",
+      "notification_hash": "35dd7080860a9b7785bd0c8c842d161da0188da7e06f659bb4457692ccbb6d42"
     },
     {
       "id": "26502296609943",
@@ -242,7 +261,8 @@
       "published_at": null,
       "body_hash": "db78222cc1a9b35ebee6f02f3e6b57fe5687a1601810ae9f0aa78d03c4e33fd7",
       "thumbnail_url": null,
-      "article_hash": "78d6ff57a0c06df6f34a9613d4669f03db436b617a06e1e694286a92f1564f64"
+      "article_hash": "574f8528d8ec5a6ec6ffe6221c6719b118a96878279086f92b6ea3e2abbb305e",
+      "notification_hash": "51eddaca35d5bc9ba3291d7445aa785b85106148cf9096bbd8dd455811049bd5"
     },
     {
       "id": "26502500234519",
@@ -254,7 +274,8 @@
       "published_at": null,
       "body_hash": "6633136e521546cd96412336ecfe1308e3f684ed27c1c1999bb5c2e663d9b44e",
       "thumbnail_url": null,
-      "article_hash": "5a6424c0a57ae35229f39c810f53909ff2027afcceb65668a95dbcd4dc274b5c"
+      "article_hash": "a86247c6dfa6a1dc5480715045d6376ee9b8fdbc048d535965b0546dee2fcec6",
+      "notification_hash": "c3d6b509ccba355a7c29ae0b950633157dba8ae77009ea67746da3894c365ea1"
     },
     {
       "id": "26577510840087",
@@ -266,7 +287,8 @@
       "published_at": null,
       "body_hash": "e3ee028ab9fe875c649bdf857c32ef4101da10c97bf8d06f6fbdcd1764f6e1c9",
       "thumbnail_url": null,
-      "article_hash": "255492ad2206a73b874ad197de8a41c1af21956857ca789a4f87bbed88ab303b"
+      "article_hash": "acf0e4d8771dea68f5d93560c6bdc8db94342e9fb459258f2ca0182961d489bf",
+      "notification_hash": "1da411cbdd3beab7e4b530fa46269e030b070ebc28f7dbd10acf57164405f65f"
     },
     {
       "id": "26592957841303",
@@ -278,7 +300,8 @@
       "published_at": null,
       "body_hash": "1aa73d00ed6f6510b9c3b5bcfb8ec448232a839076c08332c33018e2dbd5f739",
       "thumbnail_url": null,
-      "article_hash": "976ea840c18a4c8bc3ebea418d5dde5779b2a858ee2abe02a78f1d04aa695bce"
+      "article_hash": "9d2c08711650f5a4daef688ab30d607ff36e2ba1a451962926d94460321293a4",
+      "notification_hash": "9cc7f99cc408afd186b91737650776cbc84f3c816c30fb2cbde7773341b47e1c"
     },
     {
       "id": "26593412574359",
@@ -290,7 +313,8 @@
       "published_at": null,
       "body_hash": "924101a8b70f8af9d937e402e014fe00b4caccd94d5d38ac8c0dcad12b3a9efe",
       "thumbnail_url": null,
-      "article_hash": "e11c3a0e1d93fed4d4cc43b9758c1ef74526f489d579a55ca494addcd683f66e"
+      "article_hash": "3bf669daa9dd549f40bad2d3ffae790e351669264a1414d147470aebb269832b",
+      "notification_hash": "c7b29af39131cc385ce01d929df7ae1018adbf600cd9b4d8508cce33ab68bb7f"
     },
     {
       "id": "27113854710679",
@@ -302,7 +326,8 @@
       "published_at": null,
       "body_hash": "f813b599948e2fb3d93ddf8abfb619574ff11bb5ce4fbe6107cb2b43223fdd1b",
       "thumbnail_url": null,
-      "article_hash": "2d6707931f39e8a984f612603d41678bf1f3e812d3119bbe5576e1c1fd53f1f6"
+      "article_hash": "4018b82a9e9a9bbefa9d9d4fd186820e1fa2b7ee9855ab9d9e72434c69511e37",
+      "notification_hash": "4908c601b149350aede7e04761c5bfd7da2fa92b961a21236b258a77f2f58db8"
     },
     {
       "id": "31598005086359",
@@ -314,7 +339,8 @@
       "published_at": null,
       "body_hash": "4023303453c64f055bae74f245ce7c0386d27d247e97bf8307eb2b3ac940c419",
       "thumbnail_url": null,
-      "article_hash": "86e856a9ddb4b4034bb6c512ae1ac0cd4ff8f45beeac2adbc7d3195d351cf36e"
+      "article_hash": "5f46de1d28a84d59dc2ab941c01f5a67086e3ba17c26b687c7d2395ee0ed46c2",
+      "notification_hash": "4680a323d24df47968ed49c8593330dde4ae4168c053dfbf8fc1d832a6c5722a"
     }
   ]
 }

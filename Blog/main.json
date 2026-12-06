@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "blog",
-  "generated_at": "2026-12-06T19:55:47.672Z",
+  "generated_at": "2026-12-06T20:50:19.760Z",
   "total": 110,
   "articles": [
     {
@@ -14,7 +14,8 @@
       "published_at": "2025-11-06T00:00:00.000Z",
       "body_hash": "9485e86f00bc98a15114de72742721c4d8b6e21b15bf7233beaebca42a21ef4e",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/690bd1527f131ae7862bbc5b_image11.png",
-      "article_hash": "b5de1e6bda29d51784eae57000db3ed5064a2c49bfe65716e1f49f12b1c1d591"
+      "article_hash": "b5de1e6bda29d51784eae57000db3ed5064a2c49bfe65716e1f49f12b1c1d591",
+      "notification_hash": "ec998c6dbc2423950a775b45bce50703e907cba6ba6c3cacb3114956a3b56201"
     },
     {
       "id": "a-letter-to-the-discord-community-in-brazil",
@@ -26,7 +27,8 @@
       "published_at": "2026-08-17T00:00:00.000Z",
       "body_hash": "22825c78f9df151ca1b9635a7d71a6b5ea87c5f4b459e51ec1b0a9e0960320d3",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/68090f03d6cb868fab0af03c_2024_10_DiscordBlog_CompanyAnnoucements-1.png",
-      "article_hash": "1472a78ce704cb5b967de79f21c5f9b167f1ed4f93bda6099bc06220c09ce68a"
+      "article_hash": "1472a78ce704cb5b967de79f21c5f9b167f1ed4f93bda6099bc06220c09ce68a",
+      "notification_hash": "3f32a03290967993499e1cad1f096f878fcbbc86c9c84b21ddfde82304100240"
     },
     {
       "id": "adding-the-discord-updates-you-want-to-see",
@@ -38,7 +40,8 @@
       "published_at": "2026-09-16T00:00:00.000Z",
       "body_hash": "8e6b3698a5c28ae990503cbb946cfb02a82abf203d6dd965edd59a8b9e98f556",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6aa986373f113ee272c4c1c8_image4.png",
-      "article_hash": "62b18b51f7abb37316e1f5c5e897be7d8541b2f87b513c2da512974c23b06a23"
+      "article_hash": "62b18b51f7abb37316e1f5c5e897be7d8541b2f87b513c2da512974c23b06a23",
+      "notification_hash": "7249460abd42ff855ed409d4dc2adc54e48f5ddeab3a3360f6262f05593efd50"
     },
     {
       "id": "authenticity-matters-pride-month-2025",
@@ -50,7 +53,8 @@
       "published_at": "2025-06-27T00:00:00.000Z",
       "body_hash": "c07a52a1634e7c9e87bf58b228c5e1f338f0da5d99deedc1daf1f4b798ff68ee",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/685f0d0ce3f684eb014e922e_image1.png",
-      "article_hash": "18279026f53c1e12e709705cf922381b6c689d57e6e602e663004f24991d1dc8"
+      "article_hash": "18279026f53c1e12e709705cf922381b6c689d57e6e602e663004f24991d1dc8",
+      "notification_hash": "cc6a13e30d87707af63a002f91c6b0e4278cf391d9673b7533595988eaac05cc"
     },
     {
       "id": "beginners-guide-to-custom-emojis",
@@ -62,7 +66,8 @@
       "published_at": "2025-12-12T00:00:00.000Z",
       "body_hash": "184adc1dab184a424d72decf4921e3470d059188081c619973b59c76cee911c4",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/63603f76620d3470d9bd3f1f_2022_EmojiSurvey_HEADER_2%20(1).png",
-      "article_hash": "334733ff5c97e1b95adbc97b27daa812567c70fe258d4e05d06ecf6dd5807988"
+      "article_hash": "334733ff5c97e1b95adbc97b27daa812567c70fe258d4e05d06ecf6dd5807988",
+      "notification_hash": "a781db5bcb4ef3c9852049d1bf54a87338fa62653ebd4c3ae34e3509ecb2031e"
     },
     {
       "id": "beginners-guide-to-nitro",
@@ -74,7 +79,8 @@
       "published_at": "2026-05-11T00:00:00.000Z",
       "body_hash": "35a23e1bfa20a5d9044acb04d7a3006a364892182926f9af347a8d83fb9ff796",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6a01d7c22acd73032a040029_image2.png",
-      "article_hash": "0ced41ed31134bbddb9fcf0c7757293a884849e3b80c8e6f988d8dff23ea3fb5"
+      "article_hash": "0ced41ed31134bbddb9fcf0c7757293a884849e3b80c8e6f988d8dff23ea3fb5",
+      "notification_hash": "573921f67ca5dfb2795783bec22c9d3c5ada3256a4770d733ef0a0b06317f11d"
     },
     {
       "id": "behind-the-scenes-of-the-3-25-26-voice-outage",
@@ -86,7 +92,8 @@
       "published_at": "2026-04-29T00:00:00.000Z",
       "body_hash": "6fed9186bd96543f1833326d31e3137cd4dee373e9e7393502f189ef08aaf2e9",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/69f2444973213ba625d60106_2024_10_DiscordBlog_Safety-1.png",
-      "article_hash": "473abaded89860a09dcb47b59edf1c5251c04182f0d06916f759a8248fee8866"
+      "article_hash": "473abaded89860a09dcb47b59edf1c5251c04182f0d06916f759a8248fee8866",
+      "notification_hash": "46415e17f79ab1c6fcf6ee5af28e2f3591c5a20226bd4238e6d2e28466e78d23"
     },
     {
       "id": "black-friday-2026",
@@ -98,7 +105,8 @@
       "published_at": "2026-11-24T00:00:00.000Z",
       "body_hash": "5645712c142aa1d1c6b5481cba062127df769ec354f550a7b54248d6917ac597",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6b04d1a835a37c24db0eb9d6_header2.jpg",
-      "article_hash": "e92b2c817f6db50eba47a495618e8566a7f0c7c8a43e42a20022d8d165b0df35"
+      "article_hash": "e92b2c817f6db50eba47a495618e8566a7f0c7c8a43e42a20022d8d165b0df35",
+      "notification_hash": "13ca88cfa367680d64ecadad4b2c7595b4b55ab0008f8b7a2d6293ce01f580aa"
     },
     {
       "id": "bring-your-vibe-to-discord-with-new-themes-in-nitro",
@@ -110,7 +118,8 @@
       "published_at": "2026-02-19T00:00:00.000Z",
       "body_hash": "9bd954d2395c730f18fa7689c3e7729530113899e1b4513a466dc0138ec74d96",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/64121f8765e921a28f9a2b54_Discord%20HQ%20-%202.png",
-      "article_hash": "e47ab7a874cb1d4f6fac332c22d1318030035e9c7f38af51c7e0e2d02aea224d"
+      "article_hash": "e47ab7a874cb1d4f6fac332c22d1318030035e9c7f38af51c7e0e2d02aea224d",
+      "notification_hash": "e9f22a7e659b349687069eac940cc16efa2772e447f8f5cdd56bad6bebe92266"
     },
     {
       "id": "bringing-dave-to-all-discord-platforms",
@@ -122,7 +131,8 @@
       "published_at": "2025-09-02T00:00:00.000Z",
       "body_hash": "e5dc0d6e3055ad7509aa0b8af25f5c7044047337f95df0bcc233a926d415a887",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/68b71f6521bd8cfde92d2a73_image1.png",
-      "article_hash": "aaa0cd76cb898f66bdb9f6a7e456c7d4e99300bd8372ac022bd93d3713cdab9c"
+      "article_hash": "aaa0cd76cb898f66bdb9f6a7e456c7d4e99300bd8372ac022bd93d3713cdab9c",
+      "notification_hash": "904ef8c84b54ad42b16f029cecde47abc71b1fbdd740f51783105b117029d0cd"
     },
     {
       "id": "bringing-in-game-commerce-to-discord-communities",
@@ -134,7 +144,8 @@
       "published_at": "2025-12-02T00:00:00.000Z",
       "body_hash": "28dc524e5078bc45d87621beb2c55a5fc7f62776622d2dccdee1528d14f82dbf",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/692616af8e8bab216f88af70_MarvelRivals-Shop-hero-BLOG-1800x720.png",
-      "article_hash": "84563d6d80dc56cb41c8babd62bb2f870938e14f2a514c4c17d76799a96f07a4"
+      "article_hash": "84563d6d80dc56cb41c8babd62bb2f870938e14f2a514c4c17d76799a96f07a4",
+      "notification_hash": "2a6af2105ec3b6afc357d330ac453fe40803c10827fda04a02282e23ca63c179"
     },
     {
       "id": "building-on-the-social-layer-of-games-whats-new-from-gdc-2026",
@@ -146,7 +157,8 @@
       "published_at": "2026-03-09T00:00:00.000Z",
       "body_hash": "1e8507789dccfaea5e3ac714cce5937b9aa49f255efecea56ca4aa2d1ab873b1",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/69ab2ba75deb42d5757ebfe2_MarvelRivals-AccLinking-hero-BLOG-March-1800x720.png",
-      "article_hash": "c6ca1f3fe6896128fa5ca0e60ed5fa6a8066af885b4ea082e6fecf6354775028"
+      "article_hash": "c6ca1f3fe6896128fa5ca0e60ed5fa6a8066af885b4ea082e6fecf6354775028",
+      "notification_hash": "8172f4711bd8a6859d131241b5b221130052aae08fe9c941ad2518ffbf58f716"
     },
     {
       "id": "celebrate-discords-11th-birthday-with-an-exclusive-set-of-emoji-and-wallpapers",
@@ -158,7 +170,8 @@
       "published_at": "2026-05-13T00:00:00.000Z",
       "body_hash": "940307d798d9b1060598f5b8ef2766f6026e7cf0a990beb981231522a579f329",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6a03ba0af460a93816fbc072_Birthday%20Blog%20Header.jpg",
-      "article_hash": "686ce2f95c20459f24569637eab93cb4b437efd43ad38b9947e28aa850a2b954"
+      "article_hash": "686ce2f95c20459f24569637eab93cb4b437efd43ad38b9947e28aa850a2b954",
+      "notification_hash": "2726c69e468e0ce20e38fb820e1411c41ec8d5d501a4ff15b3486eceb677c334"
     },
     {
       "id": "checkpoint-2025-discord-year-in-review",
@@ -170,7 +183,8 @@
       "published_at": "2025-12-04T00:00:00.000Z",
       "body_hash": "b0e5dfe30b1524ed55808c5402719f9039d30d00ce06720c552d76cb7eae6dad",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/692f703325021d1d0a33f1eb_BlogBanner_1800x720%20(1).png",
-      "article_hash": "97412a112279b8fe876ea37016b35d7c3339c00bd148d47ec647affe0e1c21f6"
+      "article_hash": "97412a112279b8fe876ea37016b35d7c3339c00bd148d47ec647affe0e1c21f6",
+      "notification_hash": "8ebe765aff2c2bffa8d40dd6ccab8b563de52f355f9ba80668361d341a4c74ad"
     },
     {
       "id": "checkpoint-3-leveling-up-discord-quests-with-orbs-and-advanced-measurement",
@@ -182,7 +196,8 @@
       "published_at": "2025-05-28T00:00:00.000Z",
       "body_hash": "e6945d3ceeb43bdd65ef88b3c4110e07a80e543beaf0507147be7fbb38ca4d4d",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6836445a40f40d5602990ed9_image3.png",
-      "article_hash": "d2b22732244940a7b99f3e298c2bc00df1201a51f2c5606276e1104d7450ac68"
+      "article_hash": "d2b22732244940a7b99f3e298c2bc00df1201a51f2c5606276e1104d7450ac68",
+      "notification_hash": "5b46ecc6f5646ded256a96cda88100e0dbf1d1cf63343d2e41d2838479b61ae1"
     },
     {
       "id": "claim-your-game",
@@ -194,7 +209,8 @@
       "published_at": "2026-03-12T00:00:00.000Z",
       "body_hash": "054893a46b5111f4aa9081cc13d66e72218130a49d189888c572adfd57ddcf8c",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/69b0462c05e2cfb5433031ce_game-claiming-blog-1800x720.png",
-      "article_hash": "6a98ce29f6655243388f43e9018bf40ac2f273e405d1f282c88160ee27836f24"
+      "article_hash": "6a98ce29f6655243388f43e9018bf40ac2f273e405d1f282c88160ee27836f24",
+      "notification_hash": "0a4df2fde048eb685ea3f1d677bad710cc204b7c73123a2a6a394aed586466b0"
     },
     {
       "id": "cost-attribution-in-discords-api",
@@ -206,7 +222,8 @@
       "published_at": "2026-06-30T00:00:00.000Z",
       "body_hash": "a4c1634be3fa13a4a47fbd5d390e1fb527619e1e8e14e6f769ea1264cfe06361",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/67f597ab8965032c232c7d4a_image4.png",
-      "article_hash": "a4af0c2b5ffd541847c3f0169e734ea884d1fe625048011562d5a91f200d73b2"
+      "article_hash": "a4af0c2b5ffd541847c3f0169e734ea884d1fe625048011562d5a91f200d73b2",
+      "notification_hash": "2d2e1b0aabb5ecb608bd6bc2fc923e06679ac480213ff53179f65915098344f9"
     },
     {
       "id": "discord-appoints-new-ceo-humam-sakhnini",
@@ -229,7 +246,8 @@
       "published_at": "2025-07-16T00:00:00.000Z",
       "body_hash": "9fafdbcaf540b58e3107642a047071424602ed96a0044dd2112b7d1483228890",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/681e43df7c5d54d17e51063f_image1.png",
-      "article_hash": "4df67afe80997057951ddc08df9e1200824c4db55b5c065c9e574921e99fde00"
+      "article_hash": "4df67afe80997057951ddc08df9e1200824c4db55b5c065c9e574921e99fde00",
+      "notification_hash": "f235c177df4ce19bdcc302b087c8cfb259b7e06baa80591dc19aebcd8f20b611"
     },
     {
       "id": "discord-for-business-newsletter-vol-1",
@@ -252,7 +270,8 @@
       "published_at": "2026-11-03T00:00:00.000Z",
       "body_hash": "cc9d475a008d2996355a452a7b18f398bf70ddda4aaf4f3c3536a0b58a73815e",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6ae8c8df0cb7332823f36095_image2.png",
-      "article_hash": "b909715704be3b14e0d3841ce4d7b224cb299e7bdf73665ac78f505d3c314e8e"
+      "article_hash": "b909715704be3b14e0d3841ce4d7b224cb299e7bdf73665ac78f505d3c314e8e",
+      "notification_hash": "1ab63d6d8a5c5a49451f0a6f70aa4d311c1a19f3ca63b19100f6b2ff95c5e39d"
     },
     {
       "id": "discord-is-now-on-meta-quest-reach-out-to-your-servers-while-in-vr",
@@ -264,7 +283,8 @@
       "published_at": "2026-06-30T00:00:00.000Z",
       "body_hash": "85111f7f916d167ceb4ae9caabe504db529bfdaadc2e67a3ce4e7f2ddbaa6fdb",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6a42fb78addf50b41deb42cf_image2.png",
-      "article_hash": "bd4f9e811c6256229f794b847a8d3330f49ad9d9aa2fb4479d96e5947af3ebc2"
+      "article_hash": "bd4f9e811c6256229f794b847a8d3330f49ad9d9aa2fb4479d96e5947af3ebc2",
+      "notification_hash": "1bf8592dae9664ad25b6547f9a07fb35b9a2f9956d66764f5686de7017dd68b2"
     },
     {
       "id": "discord-linux-a-year-of-upgrades",
@@ -276,7 +296,8 @@
       "published_at": "2026-11-12T00:00:00.000Z",
       "body_hash": "b5a8d964074cabcd299edf2e87292824dc78c5ce28aba892d1d6bfd659c7cc26",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6af381febeb37259618feeaf_1dl0UEDWEk25ZbOOdLwzE-drqeIfyTcPGw1538-h1041-iv1.png",
-      "article_hash": "449f4a86947beb7cd17e787bb91d16442bcdc8fb4058989fd56ca7749d549df5"
+      "article_hash": "449f4a86947beb7cd17e787bb91d16442bcdc8fb4058989fd56ca7749d549df5",
+      "notification_hash": "868ffa8d0ff249dbe45fd5f322c6bcccc9790b792ab3136145c67fb9af7aefb8"
     },
     {
       "id": "discord-orbs",
@@ -288,7 +309,8 @@
       "published_at": "2025-07-14T00:00:00.000Z",
       "body_hash": "bde8c6d82828d94d6129c24c0b127b0eb39ce779b821c88f37281f0c0a859e16",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/687185569dd0ac147ad89a64_image5.jpg",
-      "article_hash": "deea6f0f27d516ab39e5ea1d47c73f5d11901cdced3204d267952f702bee3c0f"
+      "article_hash": "deea6f0f27d516ab39e5ea1d47c73f5d11901cdced3204d267952f702bee3c0f",
+      "notification_hash": "caf411e5673cf66e6acc932bee0508fa73f907d14f657dbfb5b110f04490cc06"
     },
     {
       "id": "discord-patch-notes-april-6-2026",
@@ -300,7 +322,8 @@
       "published_at": "2026-04-06T00:00:00.000Z",
       "body_hash": "6f2e55d188fb86e7929f51102cdfcf35eabfce92c1e13c92a9e0c7ddda8be7e3",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/683a385e31ae16bd173ee8d9_image2.png",
-      "article_hash": "afb5bae9dfc24aa76374b3b896ae6777046965510458f96e8bc7693bba8a5a3e"
+      "article_hash": "afb5bae9dfc24aa76374b3b896ae6777046965510458f96e8bc7693bba8a5a3e",
+      "notification_hash": "54164b93243ea10866ad6889ef31398be8f87351a12181216fdfba4f22526d83"
     },
     {
       "id": "discord-patch-notes-august-4-2025",
@@ -312,7 +335,8 @@
       "published_at": "2025-08-04T00:00:00.000Z",
       "body_hash": "6f2e55d188fb86e7929f51102cdfcf35eabfce92c1e13c92a9e0c7ddda8be7e3",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/683a385e31ae16bd173ee8d9_image2.png",
-      "article_hash": "eb65f49c8806912a88b753d0bdb55c70d53334269ae23de90138bd55b71b4ffc"
+      "article_hash": "eb65f49c8806912a88b753d0bdb55c70d53334269ae23de90138bd55b71b4ffc",
+      "notification_hash": "e48091562b5ecebeeb069fb4e109c09ec614f65414e2ffa32bf9d181e759655d"
     },
     {
       "id": "discord-patch-notes-august-4-2026",
@@ -324,7 +348,8 @@
       "published_at": "2026-08-06T00:00:00.000Z",
       "body_hash": "cd9c9890a4bc98c6b025be6be5b6509cb957637cbd95eb02a6cf603f74951bff",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/683a385e31ae16bd173ee8d9_image2.png",
-      "article_hash": "6f62e3874c17c10438749ad97f8a2ce8963ef2fea6b5eb0fcdb84bcf339e404b"
+      "article_hash": "6f62e3874c17c10438749ad97f8a2ce8963ef2fea6b5eb0fcdb84bcf339e404b",
+      "notification_hash": "e74d33dc67f40f5f0fd638e9f72980e67dfac71b3c539bb770c6372d930c1261"
     },
     {
       "id": "discord-patch-notes-december-8-2025",
@@ -336,7 +361,8 @@
       "published_at": "2025-12-08T00:00:00.000Z",
       "body_hash": "3c576916c4f6ddf57447b334e0784da43a8ca87fd8c41039a7eb8bec8793bae2",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/683a385e31ae16bd173ee8d9_image2.png",
-      "article_hash": "bf69f628250a642358b94a0aeaba1661ddf8f2290d9efd5981a4bb4955fc678f"
+      "article_hash": "bf69f628250a642358b94a0aeaba1661ddf8f2290d9efd5981a4bb4955fc678f",
+      "notification_hash": "ebc3468c66c6c48f9bf3c73958198aa59d999c02c28f8de9c8017fbcff820eb9"
     },
     {
       "id": "discord-patch-notes-february-4-2026",
@@ -348,7 +374,8 @@
       "published_at": "2026-02-04T00:00:00.000Z",
       "body_hash": "3c576916c4f6ddf57447b334e0784da43a8ca87fd8c41039a7eb8bec8793bae2",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/683a385e31ae16bd173ee8d9_image2.png",
-      "article_hash": "b958dce8ce3d9f51a8475585d0e366e053ff47f8dc77a7c1102dcbe0f823465d"
+      "article_hash": "b958dce8ce3d9f51a8475585d0e366e053ff47f8dc77a7c1102dcbe0f823465d",
+      "notification_hash": "2decaa082794c7cf7edcc1958ca6fe1aabd93b7afb1a064726601d2d725a8b2c"
     },
     {
       "id": "discord-patch-notes-july-7-2025",
@@ -360,7 +387,8 @@
       "published_at": "2025-07-07T00:00:00.000Z",
       "body_hash": "3c576916c4f6ddf57447b334e0784da43a8ca87fd8c41039a7eb8bec8793bae2",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/683a385e31ae16bd173ee8d9_image2.png",
-      "article_hash": "6ddb88f1dd4223a501c4e71cc873fc3f3eb0d233654123cf7daa11c8c49eb2e8"
+      "article_hash": "6ddb88f1dd4223a501c4e71cc873fc3f3eb0d233654123cf7daa11c8c49eb2e8",
+      "notification_hash": "6ace92da98ed8237268c331f4b48985d9bd035b126e0d5e2e1fdbc205e17074b"
     },
     {
       "id": "discord-patch-notes-july-7-2026",
@@ -372,7 +400,8 @@
       "published_at": "2026-07-07T00:00:00.000Z",
       "body_hash": "cd9c9890a4bc98c6b025be6be5b6509cb957637cbd95eb02a6cf603f74951bff",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/683a385e31ae16bd173ee8d9_image2.png",
-      "article_hash": "ab526087c825ca0d1f49fd6e3af87b5018fcec0d25bdb64b5d8588c74d644f33"
+      "article_hash": "ab526087c825ca0d1f49fd6e3af87b5018fcec0d25bdb64b5d8588c74d644f33",
+      "notification_hash": "46bfcdc9d9d937fcbba31afaed17d0b82ee5424e965e5c09b5501a4fee433d92"
     },
     {
       "id": "discord-patch-notes-june-3-2025",
@@ -384,7 +413,8 @@
       "published_at": "2025-06-03T00:00:00.000Z",
       "body_hash": "3c576916c4f6ddf57447b334e0784da43a8ca87fd8c41039a7eb8bec8793bae2",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/683a385e31ae16bd173ee8d9_image2.png",
-      "article_hash": "8b80c0c64c1374da69fb4154a3fce3084dc901e1761b22c91150161ec4e20fdb"
+      "article_hash": "8b80c0c64c1374da69fb4154a3fce3084dc901e1761b22c91150161ec4e20fdb",
+      "notification_hash": "10aca2b2d9f55115c2a8dd621432550640858eb6e5688df1e1a9e370bcb7d631"
     },
     {
       "id": "discord-patch-notes-june-4-2026",
@@ -396,7 +426,8 @@
       "published_at": "2026-06-04T00:00:00.000Z",
       "body_hash": "e077f66a8572d8b630945b52e8b4acbd2525d5fe68a3cb58edfa970bdfae7d67",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/683a385e31ae16bd173ee8d9_image2.png",
-      "article_hash": "4004de9afb2497897b3e8790e985240760588fe97b5ac40ad0b25d10e0155ba0"
+      "article_hash": "4004de9afb2497897b3e8790e985240760588fe97b5ac40ad0b25d10e0155ba0",
+      "notification_hash": "d9739be57d01e767b570c2219e089ac005b8f206ad5772e782b05e7f43b7d13c"
     },
     {
       "id": "discord-patch-notes-march-6-2026",
@@ -408,7 +439,8 @@
       "published_at": "2026-03-06T00:00:00.000Z",
       "body_hash": "3c576916c4f6ddf57447b334e0784da43a8ca87fd8c41039a7eb8bec8793bae2",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/683a385e31ae16bd173ee8d9_image2.png",
-      "article_hash": "e03f16d5e785b5bd4fe45d7e0f90a23800ac9095e232d3f8b9aebcb8f60d7c79"
+      "article_hash": "e03f16d5e785b5bd4fe45d7e0f90a23800ac9095e232d3f8b9aebcb8f60d7c79",
+      "notification_hash": "4b857214ea7917833f86e969b8d2833916bcc5350f464baf297a325b0716c2bb"
     },
     {
       "id": "discord-patch-notes-may-1-2025",
@@ -431,7 +463,8 @@
       "published_at": "2026-05-04T00:00:00.000Z",
       "body_hash": "df98d1896b96dedc1d9bbc73dcbc7961d0968fb0cc0eab1390818d3ad3168acd",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/683a385e31ae16bd173ee8d9_image2.png",
-      "article_hash": "300ab8dc7ca417a90bfd90b0f68a049cc3c277d5ce9330916359f741cf1d22ef"
+      "article_hash": "300ab8dc7ca417a90bfd90b0f68a049cc3c277d5ce9330916359f741cf1d22ef",
+      "notification_hash": "50992f52cafe658f4188d7b498e086cc1b6f1eb1f241146f946b4ed4c8b84a0f"
     },
     {
       "id": "discord-patch-notes-november-4-2025",
@@ -443,7 +476,8 @@
       "published_at": "2025-11-04T00:00:00.000Z",
       "body_hash": "1d24275ab3243646fcd233e1af89b59d61e6b5c9ba59916566f819f1e90f1252",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/683a385e31ae16bd173ee8d9_image2.png",
-      "article_hash": "5f38a002da767b096b99a34923d7028599058a0f37d677c69200b19c57e314c3"
+      "article_hash": "5f38a002da767b096b99a34923d7028599058a0f37d677c69200b19c57e314c3",
+      "notification_hash": "9710a99f1fcbd8a1fc034c691e54ecae082b54146acafda351ed3f638c06cf7b"
     },
     {
       "id": "discord-patch-notes-november-9-2026",
@@ -455,7 +489,8 @@
       "published_at": "2026-11-09T00:00:00.000Z",
       "body_hash": "701167a838fab97a2f0170e6a06ce515e6379912acd6c7517897c7121a9da419",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/683a385e31ae16bd173ee8d9_image2.png",
-      "article_hash": "7bc613b468176c8cc538df321ee392fe98cd287d0cfc1e8afcf4e739a7e5b05b"
+      "article_hash": "7bc613b468176c8cc538df321ee392fe98cd287d0cfc1e8afcf4e739a7e5b05b",
+      "notification_hash": "4d1b6d3edb1d47ea1b659bb4ef2bd2ac08d50c0248a85228487d734309d9017e"
     },
     {
       "id": "discord-patch-notes-october-6-2026",
@@ -467,7 +502,8 @@
       "published_at": "2026-10-06T00:00:00.000Z",
       "body_hash": "701167a838fab97a2f0170e6a06ce515e6379912acd6c7517897c7121a9da419",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/683a385e31ae16bd173ee8d9_image2.png",
-      "article_hash": "d7325286a809fad2b13863cd8367d8a7ff36b764d7742f58840b68f55690fdaf"
+      "article_hash": "d7325286a809fad2b13863cd8367d8a7ff36b764d7742f58840b68f55690fdaf",
+      "notification_hash": "865128537bbfbbcd651384e49a81c41dd02e4468f8cd1013f306a6a540e5be24"
     },
     {
       "id": "discord-patch-notes-october-7-2025",
@@ -479,7 +515,8 @@
       "published_at": "2025-10-07T00:00:00.000Z",
       "body_hash": "6f2e55d188fb86e7929f51102cdfcf35eabfce92c1e13c92a9e0c7ddda8be7e3",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/683a385e31ae16bd173ee8d9_image2.png",
-      "article_hash": "26d6af28254763c64ea3bb9a69a87bbe1e95efdf7b359ae508fa411efaba5c26"
+      "article_hash": "26d6af28254763c64ea3bb9a69a87bbe1e95efdf7b359ae508fa411efaba5c26",
+      "notification_hash": "106453fb4048f8f6001584683ba17e69a5edc36b7de03b782dd722672e8509e0"
     },
     {
       "id": "discord-patch-notes-september-3-2025",
@@ -491,7 +528,8 @@
       "published_at": "2025-09-03T00:00:00.000Z",
       "body_hash": "3c576916c4f6ddf57447b334e0784da43a8ca87fd8c41039a7eb8bec8793bae2",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/683a385e31ae16bd173ee8d9_image2.png",
-      "article_hash": "c97975c474a883cea0a0a06cbfa7dffd927785ebecf62835bb6f9bce189f19d1"
+      "article_hash": "c97975c474a883cea0a0a06cbfa7dffd927785ebecf62835bb6f9bce189f19d1",
+      "notification_hash": "6c593d8d91346a1ad4d130c1a1e03e41573f687970bc6fffc948f629197acd0b"
     },
     {
       "id": "discord-patch-notes-september-8-2026",
@@ -503,7 +541,8 @@
       "published_at": "2026-09-08T00:00:00.000Z",
       "body_hash": "cd9c9890a4bc98c6b025be6be5b6509cb957637cbd95eb02a6cf603f74951bff",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/683a385e31ae16bd173ee8d9_image2.png",
-      "article_hash": "80f682a63544e06fa5d2aa074a146551a213936c68ad591fc28c11ec8f2a92c0"
+      "article_hash": "80f682a63544e06fa5d2aa074a146551a213936c68ad591fc28c11ec8f2a92c0",
+      "notification_hash": "96a4d53ffaf383b87ad411c64fa169a6b4da1420829214e3b51fe272e4737515"
     },
     {
       "id": "discord-social-sdk-updates-integrations",
@@ -515,7 +554,8 @@
       "published_at": "2025-06-05T00:00:00.000Z",
       "body_hash": "aa3da4bace4591c05b297a20980e0c4bc35cc8d57a755e5d3dc2434ea50b73c8",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/683a1be02c321cc94c5ad745_image7.png",
-      "article_hash": "5677ab9376649bbf0f9a9093a0924b781862d44d7e22da71025a9926414fbc85"
+      "article_hash": "5677ab9376649bbf0f9a9093a0924b781862d44d7e22da71025a9926414fbc85",
+      "notification_hash": "17fd23a39f2af32723d8613ce67735010bf8fc7b5fe49064639bda4349326353"
     },
     {
       "id": "discord-update-august-11-2026-changelog",
@@ -527,7 +567,8 @@
       "published_at": "2026-08-11T00:00:00.000Z",
       "body_hash": "7a8d7581ecd27cc54d3b09a965efe8eee9e980fb99bfced98ccfac9e77d9c707",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6360419dba12275999ef0eee_Summer_August.png",
-      "article_hash": "bdd11c35a98e3a58066519e17f2f6475108c4d6f78c8fd9aada07c5a56e303cd"
+      "article_hash": "bdd11c35a98e3a58066519e17f2f6475108c4d6f78c8fd9aada07c5a56e303cd",
+      "notification_hash": "7c5518378fa7e55fc3799de3d50882c5301c3726d0c96689a9208d4e7de7aebc"
     },
     {
       "id": "discord-update-june-25-2026-changelog",
@@ -539,7 +580,8 @@
       "published_at": "2026-06-25T00:00:00.000Z",
       "body_hash": "0f6368d8be4834ee356d583c81cf475a92e05ce25c9f9cd965b9daade18e08d3",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6494b1e02e40699d67a766e6_Summer_June.png",
-      "article_hash": "2515c487041d9d58dbae55568edc585410017b516e4319dec1bef9d7a0306f6a"
+      "article_hash": "2515c487041d9d58dbae55568edc585410017b516e4319dec1bef9d7a0306f6a",
+      "notification_hash": "34a660438f0d0518164cd2b4ded5a6765f300becd64fd101994b327e90d70975"
     },
     {
       "id": "discord-update-june-30-2025-changelog",
@@ -551,7 +593,8 @@
       "published_at": "2025-06-30T00:00:00.000Z",
       "body_hash": "fc56252c8caf5544759c6f5f612cf0c39b594bb2c369142f67a9602cacb50ab3",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6494b1e02e40699d67a766e6_Summer_June.png",
-      "article_hash": "40f98a50b7ab0beada21a148060ee15fe904ad60f3d05848ed2dbba2212e41b5"
+      "article_hash": "40f98a50b7ab0beada21a148060ee15fe904ad60f3d05848ed2dbba2212e41b5",
+      "notification_hash": "bf2568c4c10f68bf8226da1b9f8ef3e3aae13605ea23cc80732f1696ba535c3d"
     },
     {
       "id": "discord-update-march-24-2026-changelog",
@@ -563,7 +606,8 @@
       "published_at": "2026-03-24T00:00:00.000Z",
       "body_hash": "a9d460646fc21d4221523cc0952e3cf372ee969b87b0ccb2d9f0496cc8e87f16",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/65e0d5d41a1beac596a12aaa_March%20Changelog%20Headers.png",
-      "article_hash": "29714ea3f7885106d49a96efe970249ae1145be4e3822347fc5e1d6233f4e8ce"
+      "article_hash": "29714ea3f7885106d49a96efe970249ae1145be4e3822347fc5e1d6233f4e8ce",
+      "notification_hash": "c5b4f3f5ac3ed50ccd4fb0e0ac4d0571e928c127c171743ad9267703c5d5ab14"
     },
     {
       "id": "discord-update-november-19-2026",
@@ -575,7 +619,8 @@
       "published_at": "2026-11-19T00:00:00.000Z",
       "body_hash": "9621b0a88c70036dd12c46a82863a7e224e3e25b8f4f8e9bc067e711a5f66146",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/636042835883b97b259ef618_Fall_November.png",
-      "article_hash": "2445a583348e57060c29e1d5d4bdcb0cd44912a37af69bfc2cafb57be93c3753"
+      "article_hash": "2445a583348e57060c29e1d5d4bdcb0cd44912a37af69bfc2cafb57be93c3753",
+      "notification_hash": "888c7402b2e3daf98a25737c5fe7eac77344df4ad4bba1b8dd227f085b776937"
     },
     {
       "id": "discord-update-november-6-2025-changelog",
@@ -587,7 +632,8 @@
       "published_at": "2025-11-06T00:00:00.000Z",
       "body_hash": "72bee24bbb72f5b8ffaa86b7c46c322a489ed5e5df6ce4311e7acac85f2515ea",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/636042835883b97b259ef618_Fall_November.png",
-      "article_hash": "f53387ad5c8f37a834c9a79ec1830a69c956a14ef0c1d98b70390bab22410460"
+      "article_hash": "f53387ad5c8f37a834c9a79ec1830a69c956a14ef0c1d98b70390bab22410460",
+      "notification_hash": "f8181b709a6b24d669743ca96cbad5864db7004bb42bcc05cd7424866829f227"
     },
     {
       "id": "discord-update-october-22-2026",
@@ -599,7 +645,8 @@
       "published_at": "2026-10-22T00:00:00.000Z",
       "body_hash": "bf8f88fa969faa007bf2a0cf86300cec65656ffc898f40455356cc6562627a42",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6ad671da39208567c405c1f9_654409dbbf40922256139a9a_Fall_October.png",
-      "article_hash": "a28c0316ddf934bc0cf8d33bf1317b927c1a211beae0ce6110a28a7da3e9f969"
+      "article_hash": "a28c0316ddf934bc0cf8d33bf1317b927c1a211beae0ce6110a28a7da3e9f969",
+      "notification_hash": "2aba5e0e13ce45dbcb464c16357cf4202e61d3d770f5220ca40f6ea518f09918"
     },
     {
       "id": "discord-update-september-25-2025-changelog",
@@ -611,7 +658,8 @@
       "published_at": "2025-09-25T00:00:00.000Z",
       "body_hash": "d4a4783caf07a15b14808560301fb7a77907db9fa2236ccac1a946f37a185d55",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/66ecb1eaa5561774cf2c00d5_650233ad5dcf4b6825522e09_Fall_September.png",
-      "article_hash": "94eb813342e8b252546a20ff11bda318f5650890a06f4d0df190a28d9507785d"
+      "article_hash": "94eb813342e8b252546a20ff11bda318f5650890a06f4d0df190a28d9507785d",
+      "notification_hash": "e5d2ad638c552f16c2b5d7b435dc067f9cebb03e74a39cf57efc4e8aa2cdffeb"
     },
     {
       "id": "discord-update-september-25-2026",
@@ -623,7 +671,8 @@
       "published_at": "2026-09-25T00:00:00.000Z",
       "body_hash": "7b6473af8cc3b94484c15baa7fdc5b48198b0ab51881f7ba32e44f4b23c0d479",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/66ecb1eaa5561774cf2c00d5_650233ad5dcf4b6825522e09_Fall_September.png",
-      "article_hash": "2b690836ba212ccb5f8ff85a874d8e38a516465e13c0fe6b107c0154dbb6cc5d"
+      "article_hash": "2b690836ba212ccb5f8ff85a874d8e38a516465e13c0fe6b107c0154dbb6cc5d",
+      "notification_hash": "4458eb3982fcba1c39c684700401494af360205e842918e4525366bb0ee7f2ff"
     },
     {
       "id": "discords-powerful-cross-platform-chat-ready-for-your-game",
@@ -635,7 +684,8 @@
       "published_at": "2025-08-13T00:00:00.000Z",
       "body_hash": "aaca12905fa24d253bbe2f1173e74ad05ca759d833b10dcf430a9fd251274ce2",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/689b87a6d883afa21a7e817c_SDK_Comms_GA_Blog_Header.png",
-      "article_hash": "b785af4c73f04a716c548c8b541378f2b694060e8ddc9fae6978d313ab6e5d8d"
+      "article_hash": "b785af4c73f04a716c548c8b541378f2b694060e8ddc9fae6978d313ab6e5d8d",
+      "notification_hash": "72de643d79266ccfbcb2f57a211b47679bbc9c18218ac64d5c24ee0deca657ce"
     },
     {
       "id": "during-october-treat-a-friend-to-nitro-and-trick-out-your-profile-for-halloween",
@@ -647,7 +697,8 @@
       "published_at": "2025-10-08T00:00:00.000Z",
       "body_hash": "3d9ca60bbee95b440e51801bea93fd3d74196f4300f9a7c78682cf5bfaf6d681",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/68e5647a4ecb025af6e102f4_image1.png",
-      "article_hash": "226f3d76620f700b1cfc3994ff4e42d85410db4492605c7a0ab0882530f889b0"
+      "article_hash": "226f3d76620f700b1cfc3994ff4e42d85410db4492605c7a0ab0882530f889b0",
+      "notification_hash": "b48154d4a5936052d0526e6947d79377606c136631c92f90bc840806614af4e3"
     },
     {
       "id": "every-voice-and-video-call-on-discord-is-now-end-to-end-encrypted",
@@ -659,7 +710,8 @@
       "published_at": "2026-05-18T00:00:00.000Z",
       "body_hash": "f3c82939b64ae1788fc59b8149b781217ee3ff085879d60603bd727e18526aed",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6a025bd747acaa792ad3ddad_image1.png",
-      "article_hash": "ec57fd9140874a9a934ead66c14c6d952aba81bf710f4a1b8b80b515f6452e93"
+      "article_hash": "ec57fd9140874a9a934ead66c14c6d952aba81bf710f4a1b8b80b515f6452e93",
+      "notification_hash": "b5faa432602a42492733f38cf12997816950efe1fed6d56b346bcd8cdf1c2f40"
     },
     {
       "id": "from-single-node-to-multi-gpu-clusters-how-discord-made-distributed-compute-easy-for-ml-engineers",
@@ -671,7 +723,8 @@
       "published_at": "2025-10-09T00:00:00.000Z",
       "body_hash": "e0c6df0d9b62989136b4eec782f4a19b3fd3edf326413e1018d0a91cecd86df3",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/68e6d6dab0f1962695135365_2024_10_DiscordBlog_DevandEngineers-1.png",
-      "article_hash": "0176b1110158fc0ec086c4c2b23c7ca4e0f29ad183f47cd669dce757c51fd910"
+      "article_hash": "0176b1110158fc0ec086c4c2b23c7ca4e0f29ad183f47cd669dce757c51fd910",
+      "notification_hash": "468a942d233a348ee0cc00ae659428e6113f12cc4a67f5893b73e4ebc265f24a"
     },
     {
       "id": "game-on-discord-is-backing-the-next-generation-of-dutch-gaming-founders",
@@ -683,7 +736,8 @@
       "published_at": "2026-06-10T00:00:00.000Z",
       "body_hash": "c2b593bab60c0dde6c29917018a73381afba1ab26a14fad5aa81616ace7f8276",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6a2745e353a855b298f3162d_2024_10_DiscordBlog_UsingDiscord-3.png",
-      "article_hash": "b77599cf30f598973cfa6c4cfad378a4bd8597cfc7f6b93c05958d459df927af"
+      "article_hash": "b77599cf30f598973cfa6c4cfad378a4bd8597cfc7f6b93c05958d459df927af",
+      "notification_hash": "d5a0f37aac053c6641fed694815eaf1f48b4ccba8fa8567b4db3457578867cd0"
     },
     {
       "id": "get-more-from-your-boosts-with-new-server-perks",
@@ -695,7 +749,8 @@
       "published_at": "2025-06-16T00:00:00.000Z",
       "body_hash": "ae455e0cfea1827bf589ede075c392e2ad8c78a8ba86083f68c17f735ad97341",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/684a07a2968307ee558f19dd_image5.png",
-      "article_hash": "b05e9b09090226e108032cce2cb4d9c0f79b41111a5540f6c5be3184c9dd71f4"
+      "article_hash": "b05e9b09090226e108032cce2cb4d9c0f79b41111a5540f6c5be3184c9dd71f4",
+      "notification_hash": "33ba61276a9f6208d81690fa5733be0863215c7a9ed85ec4371dafdc9eba9f92"
     },
     {
       "id": "getting-global-age-assurance-right-what-we-got-wrong-and-whats-changing",
@@ -707,7 +762,8 @@
       "published_at": "2026-02-24T00:00:00.000Z",
       "body_hash": "d307e4aec4a0bc19b2848733f5ef1ce71dcaedcf084d32d800e259b1b18b3615",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/67d0c4e0932bb59c7f6271e5_2024_10_DiscordBlog_UsingDiscord-1.png",
-      "article_hash": "7cbf6f494e1f2d51871e4d1865a60fea2de5c4a8163840625aba75021f1db99c"
+      "article_hash": "7cbf6f494e1f2d51871e4d1865a60fea2de5c4a8163840625aba75021f1db99c",
+      "notification_hash": "11b02489d28cbe4bbaff9264e65fa4a17387df99a9fef81a18cd9db7f2c691d3"
     },
     {
       "id": "gift-ideas-for-the-discord-user",
@@ -719,7 +775,8 @@
       "published_at": "2025-12-08T00:00:00.000Z",
       "body_hash": "f6d9d968f5142c57c5cf63e84823af61246ac53f836ea06e1b7cdeed0e94798d",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/69370de739d6d3c5ec3739da_NitroHoliday_BlogHeader_Final_V2%20(1).png",
-      "article_hash": "475871db7655e65a6f51d6c28ece3c7324356d1d2f997c5d70e595d1855ecece"
+      "article_hash": "475871db7655e65a6f51d6c28ece3c7324356d1d2f997c5d70e595d1855ecece",
+      "notification_hash": "8b8de705cb6ecf27cffdc154f2c8fa2014b2093aa82d1ab9d30ba0b4bce9a221"
     },
     {
       "id": "gift-nitro-and-earn-a-flavorful-splash-for-your-avatar",
@@ -731,7 +788,8 @@
       "published_at": "2025-06-13T00:00:00.000Z",
       "body_hash": "b6124cd4e8e72a17e4273ddd63f6bd2919bb8ccc18466e045ee057f9f9552421",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/684a0b131c3be3d6f58e5fe9_image3.png",
-      "article_hash": "f2ff5bc9566796e11871c24499d2349b39159e266c7b4db05bd27c1d43013438"
+      "article_hash": "f2ff5bc9566796e11871c24499d2349b39159e266c7b4db05bd27c1d43013438",
+      "notification_hash": "55251371d657714ac338f4e1918014ebf0ea3a07a98a8b1ce2b4c152e0200e46"
     },
     {
       "id": "go-beyond-plus-ultra-with-the-my-hero-academia-collection",
@@ -754,7 +812,8 @@
       "published_at": "2026-10-01T00:00:00.000Z",
       "body_hash": "44b7a4fb2cfad59beeb91eb9635733388115c7e8ac7858f6cdd7187d8ca5ec4f",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6abd7a1923e7e893b8cecd7d_image4.png",
-      "article_hash": "1e43b69845993e7e610af0563c434589212a20a84ab43a46f1ccca93e0996a7d"
+      "article_hash": "1e43b69845993e7e610af0563c434589212a20a84ab43a46f1ccca93e0996a7d",
+      "notification_hash": "cc5bf7b87038402b2954f17a273c28397717b8c98877f40805312e963de26a7c"
     },
     {
       "id": "how-discord-automates-scylladb-clusters-at-scale",
@@ -766,7 +825,8 @@
       "published_at": "2026-05-08T00:00:00.000Z",
       "body_hash": "2d0f5ec52ce12c8a211057657c5d8f02e953bf3baf072d8446dd564580ab926b",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/69fb97b51217ebb66107035c_2024_10_DiscordBlog_DevandEngineers-5.png",
-      "article_hash": "83a5a9cde3f5c0101f5a53be0cd5fb43e1ddf9cd996f0d98cc6b8b03557d714b"
+      "article_hash": "83a5a9cde3f5c0101f5a53be0cd5fb43e1ddf9cd996f0d98cc6b8b03557d714b",
+      "notification_hash": "fa7fb6de56d6dcee47f5a733641021c1416fbd2df8530aabe2f3eaacccd77dfc"
     },
     {
       "id": "how-discord-indexes-trillions-of-messages",
@@ -789,7 +849,8 @@
       "published_at": "2026-03-16T00:00:00.000Z",
       "body_hash": "16a06eaff302c124ff5b025ec3d4b8f35dba6b87762081223d6b44d8c0838c43",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/68090f03d6cb868fab0af03c_2024_10_DiscordBlog_CompanyAnnoucements-1.png",
-      "article_hash": "24cbdfdc96af1ca4930483fe9f3b3b8a3b061e8f2c3e5340fc2789a848305994"
+      "article_hash": "24cbdfdc96af1ca4930483fe9f3b3b8a3b061e8f2c3e5340fc2789a848305994",
+      "notification_hash": "c94a252b819c89aff2ef8605bcc9ca3d080f90cca851ea1a875474d8df2c7aa3"
     },
     {
       "id": "how-to-customize-your-discord-profile",
@@ -801,7 +862,8 @@
       "published_at": "2026-02-02T00:00:00.000Z",
       "body_hash": "60f010e446ebe47c6ea0346e591a50c3c77208501a698d23c5d1f95370253b82",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/681939dfe8fd42947e36366d_2024_10_DiscordBlog_Educational-4.png",
-      "article_hash": "0600a96da00c14d3f7a90019e049a274338012ceca69ecba4aa912a06fdd5879"
+      "article_hash": "0600a96da00c14d3f7a90019e049a274338012ceca69ecba4aa912a06fdd5879",
+      "notification_hash": "5b8d30a8b5ecf5e3602e3a8a90e7f5eade420b866039264827bfef7721518c42"
     },
     {
       "id": "how-to-link-discord-to-popular-multiplayer-games",
@@ -813,7 +875,8 @@
       "published_at": "2025-11-14T00:00:00.000Z",
       "body_hash": "b5d01bc72b95ab7b92d96e39c15ef8c882f90826a85411267604fc0d8f52e492",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/691519f81bc43f40055e52e6_image4.png",
-      "article_hash": "baabbe02ba0544fb1fade4eafb1a1950dbc4bcc5be924997ca1a5b43317fdda1"
+      "article_hash": "baabbe02ba0544fb1fade4eafb1a1950dbc4bcc5be924997ca1a5b43317fdda1",
+      "notification_hash": "6fcdcc07fc2e1cfdd056d035c6e2dfd90ed9c88b611ebe2fcffe700b124a5f29"
     },
     {
       "id": "how-to-manage-your-discord-desktop-notifications",
@@ -825,7 +888,8 @@
       "published_at": "2026-06-18T00:00:00.000Z",
       "body_hash": "cf00feb12b542ad5c81a60d1a1278a9c93164cdf42463b9f69d19586d7af9e6f",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/681939dfe8fd42947e36366d_2024_10_DiscordBlog_Educational-4.png",
-      "article_hash": "71667667f6f40b3add6737077365ebc34a163ef8f6cf5395e0ab0a74ebb346a6"
+      "article_hash": "71667667f6f40b3add6737077365ebc34a163ef8f6cf5395e0ab0a74ebb346a6",
+      "notification_hash": "6d79e03e4d2ff2ab1515bed578fe1fe44bf7ae841fe987517957e8e9d4cd0bcc"
     },
     {
       "id": "how-to-set-up-your-servers-roles-for-members-mods-admins",
@@ -837,7 +901,8 @@
       "published_at": "2025-06-20T00:00:00.000Z",
       "body_hash": "16b0a4bab465df05f9a757d7b20bcd27a04e138513ad0652faaa45974fb27c22",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6853360f59d0d7fd18e594a6_image6.png",
-      "article_hash": "265377137b30dd5c07e688ae6976331d2b85f1a113e01db991ef005dee9a2176"
+      "article_hash": "265377137b30dd5c07e688ae6976331d2b85f1a113e01db991ef005dee9a2176",
+      "notification_hash": "6e8b12ee34a26b8535567cfc9677f2f45027d8c1f9fb8611c3bbb95821506127"
     },
     {
       "id": "how-to-share-what-youre-playing-listening-to-or-watching-as-your-status-on-discord",
@@ -849,7 +914,8 @@
       "published_at": "2025-11-14T00:00:00.000Z",
       "body_hash": "576a5d8041a49d9ccc2e9350aa1c4df997f45181c7c5ce9c4b4c04d076a5466e",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6903f034183efa9894483782_image10.png",
-      "article_hash": "d54f50e7ef766a3c7efccaf4a48e51c21f0d9fc4047a815ce85b5a1275f45c54"
+      "article_hash": "d54f50e7ef766a3c7efccaf4a48e51c21f0d9fc4047a815ce85b5a1275f45c54",
+      "notification_hash": "807075c9f0fdd7dbefc7c9e4c89d3c4e862ba5306f536333c29f5f2f90abe73c"
     },
     {
       "id": "how-to-use-the-discord-soundboard-add-more-sounds",
@@ -861,7 +927,8 @@
       "published_at": "2025-05-29T00:00:00.000Z",
       "body_hash": "859a44aac51008b65717f8e97be9002484d621f202525c043b68a755d59eea59",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/68379f8bfe550b60bc8abf5d_image10.png",
-      "article_hash": "b9fa249c139bcc991ada7ebc3a1877e29208cc29becba6a02212e7a13f15cfc2"
+      "article_hash": "b9fa249c139bcc991ada7ebc3a1877e29208cc29becba6a02212e7a13f15cfc2",
+      "notification_hash": "61242617cb26951c77c78ebc3db471fd51bb24b45f272aad9efbe40b018ab2d4"
     },
     {
       "id": "how-we-moved-discord-voice-to-the-edge",
@@ -873,7 +940,8 @@
       "published_at": "2026-06-09T00:00:00.000Z",
       "body_hash": "4a47f12d4565d0818da0c1ce2083a8d08a5f7ba789975f8727d88053ef18283e",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6a2840bb10082f32bf59f78a_2024_10_DiscordBlog_UsingDiscord-2.png",
-      "article_hash": "46aff5dd37ec1fdd0bd1759d2db09b6a4bf15280de2334a139a31d29c98a0467"
+      "article_hash": "46aff5dd37ec1fdd0bd1759d2db09b6a4bf15280de2334a139a31d29c98a0467",
+      "notification_hash": "57822bdbf5a0f8dd2120d58e1805c49fddc6022cc7e61b494522b1a4df6325f9"
     },
     {
       "id": "improving-mobile-with-squircles-styles-and-spacing",
@@ -885,7 +953,8 @@
       "published_at": "2026-08-04T00:00:00.000Z",
       "body_hash": "dacb0660ea6dde53a3240120b65e132051487d05fe9cbd118026a9a95e559479",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6a70ce2458ab09e58b7d5218_Blog%20Hero%20-%201800x720%20-%201x.png",
-      "article_hash": "69e9ce5d6b1d92a607479a51e919da7729822b8c996aa32ce3d2632400471ed2"
+      "article_hash": "69e9ce5d6b1d92a607479a51e919da7729822b8c996aa32ce3d2632400471ed2",
+      "notification_hash": "09c578cedfe4720c1f8f7c69b2c1264bf2424887576b9dee0caf5e41e4bacd1c"
     },
     {
       "id": "introducing-auto-clips",
@@ -897,7 +966,8 @@
       "published_at": "2026-11-23T00:00:00.000Z",
       "body_hash": "af75fe726916b2b6f699c4fa5806d8b0a04b892460887d9e6dcaf3f6e9887464",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6b04780fd7c87a99b25b8649_1800x720.png",
-      "article_hash": "acb6f57db5de5254b0f56e0ab260eb816bf0c79b21bd9ae199bd5b3fafc1f9a6"
+      "article_hash": "acb6f57db5de5254b0f56e0ab260eb816bf0c79b21bd9ae199bd5b3fafc1f9a6",
+      "notification_hash": "0a92184ddfb8e163bd87425f3292a0a5588e319c25da2d894790eb69df24125a"
     },
     {
       "id": "introducing-profile-frames-decorative-borders-to-make-your-discord-profile-museum-worthy",
@@ -909,7 +979,8 @@
       "published_at": "2026-07-29T00:00:00.000Z",
       "body_hash": "a55b9cd448598e1869d9ef5c61d974edda598f9eee0585b832096b94518ae6f9",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6a61726c3c4f3808daa86917_Blog%20Header%20-%201800x720.png",
-      "article_hash": "2bd5a9d9d9938ba4d23d8158d560fe73ddf44a1b386e3286aca522315127e53d"
+      "article_hash": "2bd5a9d9d9938ba4d23d8158d560fe73ddf44a1b386e3286aca522315127e53d",
+      "notification_hash": "0b1a04e552b316509772c2c88ac3e4497c0dee83d2eea0372ae245878312023c"
     },
     {
       "id": "introducing-the-community-server-cleanup-report-for-august-2025",
@@ -921,7 +992,8 @@
       "published_at": "2025-08-08T00:00:00.000Z",
       "body_hash": "7cd1a85ce43dae1318e9938498bbca6e2d528bf19456f1fe9e5b11d023618401",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6806ad72843df60c11e54f23_image4.png",
-      "article_hash": "c70fc09d371458eb42638a92531d98b40c6309443f62a02ed83b920e7621c568"
+      "article_hash": "c70fc09d371458eb42638a92531d98b40c6309443f62a02ed83b920e7621c568",
+      "notification_hash": "096fe1730b8dd542f7f90a5e6b853dbf12fe2aa0f2391cdb623bcc57769aea6d"
     },
     {
       "id": "keeping-discord-safe-and-sound",
@@ -933,7 +1005,8 @@
       "published_at": "2026-03-27T00:00:00.000Z",
       "body_hash": "990c193ffdb6f4f14868cc74bd556310727216444eb9d892f38c0c5b1ddbf894",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/61f2eb202125983477455f6e_Discord-2FA-Blog-Header.png",
-      "article_hash": "b336b874716d2e247704369cfa5e9f34736dfc9a740858cab031ee31ed03fa78"
+      "article_hash": "b336b874716d2e247704369cfa5e9f34736dfc9a740858cab031ee31ed03fa78",
+      "notification_hash": "b2ff6205560572a41d46c0340c751bdd55e48dc486ee34c1209e29310faecd8d"
     },
     {
       "id": "last-meadow-online-announcement",
@@ -945,7 +1018,8 @@
       "published_at": "2026-04-01T00:00:00.000Z",
       "body_hash": "fe70f31eb00cf4d6d097545e1ee4ade8eb2ab3f28b3d9a62718b48d815dc6d4a",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/69cc591b3990198abf5e3617_DIS26_WEBBANNER.png",
-      "article_hash": "165a087d8f57a6fdbe793bae0c8a5542c10ab1cf0f5101c9cb9aa52acad649ef"
+      "article_hash": "165a087d8f57a6fdbe793bae0c8a5542c10ab1cf0f5101c9cb9aa52acad649ef",
+      "notification_hash": "11f30d184161e21db79285d64894bb9d7a21e48c1b16046670ba2c462e391c6d"
     },
     {
       "id": "link-world-of-warcraft-with-discord",
@@ -957,7 +1031,8 @@
       "published_at": "2026-08-11T00:00:00.000Z",
       "body_hash": "cf1b6baaf3d225764d84dc67f1790f9f1e882532ab8a25eb594cc45d8e6fc3cf",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6a7a5b99beaeb69ba2e79997_image6.png",
-      "article_hash": "17c4e02e8b74dc1c618339b3f41b6596bccdcce93cf289f2b7dd9991338c95b4"
+      "article_hash": "17c4e02e8b74dc1c618339b3f41b6596bccdcce93cf289f2b7dd9991338c95b4",
+      "notification_hash": "d1e59d08368493e46df8835f6a4482f44006eebd813d78c05eec44743107517b"
     },
     {
       "id": "making-content-from-discoverable-servers-easier-to-discover",
@@ -969,7 +1044,8 @@
       "published_at": "2026-10-27T00:00:00.000Z",
       "body_hash": "0f21af4205ac6f56714a77e8812536770cbf481acf894d6dd36436962c5918f8",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6ad92479d769414a9fb9c916_bloghero_1800x720.png",
-      "article_hash": "737d73255e5a25d6284a99fb52233bf5873f84cf1db6898cc67155c66f45bf16"
+      "article_hash": "737d73255e5a25d6284a99fb52233bf5873f84cf1db6898cc67155c66f45bf16",
+      "notification_hash": "dca3ef5a57bd8173478445c6a7db764b2336666d3654cd08767e0894f460dca0"
     },
     {
       "id": "making-discord-on-desktop-look-just-right-display-settings-to-ease-the-eyes",
@@ -981,7 +1057,8 @@
       "published_at": "2026-04-16T00:00:00.000Z",
       "body_hash": "3e54bc2769df95ef7e95462738f15e38de54226308dd8a8975faf76a28aa74d1",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6853360f59d0d7fd18e594a6_image6.png",
-      "article_hash": "dd23e2a3fe55601d6b3647321d0bccb7aa0371180e5871ade0380e04e9eff590"
+      "article_hash": "dd23e2a3fe55601d6b3647321d0bccb7aa0371180e5871ade0380e04e9eff590",
+      "notification_hash": "506366c99f66b079bb13bd5d933957e8aa00fcde4272dcec6766e42fd9bfdc0a"
     },
     {
       "id": "making-it-easier-than-ever-to-connect-with-friends-in-league-val",
@@ -993,7 +1070,8 @@
       "published_at": "2026-05-21T00:00:00.000Z",
       "body_hash": "4425630289485ca2bbe8f91f9a71dd6b612b0d30a3b45ef6f6ae3af56c1eee35",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6a0f41117da8d7b799ea1a1b_Riot-Integration-blog-gameart-centercrop-1800x720.png",
-      "article_hash": "554931c0baa13ec538c562383402bfd69528b80de64f38f5cf4e451c66b25a03"
+      "article_hash": "554931c0baa13ec538c562383402bfd69528b80de64f38f5cf4e451c66b25a03",
+      "notification_hash": "9bc95717e7cc04fdfc673d8e3fd8ab05d96e3b2d455370d274543cbc4b8a0e21"
     },
     {
       "id": "measure-less-to-learn-more-using-fewer-higher-quality-metrics-to-capture-what-matters",
@@ -1005,7 +1083,8 @@
       "published_at": "2026-04-24T00:00:00.000Z",
       "body_hash": "c0e92781d13ed68288365d6bf508a41149f7b91c977af2a7e8e048fc3d593095",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6806ad72843df60c11e54f23_image4.png",
-      "article_hash": "cc0995c219de750ac2179fae1ffdba14624b9231396d378f5104801fdc89c1e8"
+      "article_hash": "cc0995c219de750ac2179fae1ffdba14624b9231396d378f5104801fdc89c1e8",
+      "notification_hash": "6da8c0b6a0718555c9cf9a786bab6038a3dcc8dbe42fe0053d8ed6396fc4b64d"
     },
     {
       "id": "mobile-platform-support-arrives-in-discord-social-sdk",
@@ -1017,7 +1096,8 @@
       "published_at": "2026-08-06T00:00:00.000Z",
       "body_hash": "cb0c77dc92966648cfed80a1e95d82e1c5d7f557e0044c748f3c0d52fd4bd0c1",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6a739eab90b6719a4af75a42_image1.png",
-      "article_hash": "2ba26c1d7a377bb5951b3ddca917e980b48a8b6bd68c40f0494fe9c84279d705"
+      "article_hash": "2ba26c1d7a377bb5951b3ddca917e980b48a8b6bd68c40f0494fe9c84279d705",
+      "notification_hash": "50f1414ffa290a1a83d353950eea71ed1b155a315b872f6a684d85f70f5d5fc2"
     },
     {
       "id": "modernizing-the-video-playback-experience-at-discord",
@@ -1029,7 +1109,8 @@
       "published_at": "2026-11-02T00:00:00.000Z",
       "body_hash": "4ea2770bb1d23c0154a3f2a57e5f05877e3c60320cedb2fae46fb0adde237c97",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/67f4343d3897ce1dca91d04e_2024_10_DiscordBlog_Educational-2.png",
-      "article_hash": "1f8a7310fb4d404db93553c9eb4d9818707a6ad20001014d17ad51a8724b8c0e"
+      "article_hash": "1f8a7310fb4d404db93553c9eb4d9818707a6ad20001014d17ad51a8724b8c0e",
+      "notification_hash": "a43e6884cb6a666521aebd41519842e10a8cb4f74ca1f526780a316a35a0c6da"
     },
     {
       "id": "nameplates-land-in-the-shop",
@@ -1052,7 +1133,8 @@
       "published_at": "2025-09-25T00:00:00.000Z",
       "body_hash": "e040e396b1b88d616a6315bf4a4bae1ca9a21cf72cca92877b6ec13bf190fc2c",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/68cdfa532b6b7b634417c4dd_Final%20Blog%20Banner-.png",
-      "article_hash": "d231860a364875a856452ca8e7f7fe0c66ca215480881dd43dc42cfa1457e2d2"
+      "article_hash": "d231860a364875a856452ca8e7f7fe0c66ca215480881dd43dc42cfa1457e2d2",
+      "notification_hash": "d2a6344a9e4c319434a5852e477148de4be4279532bc438c9779138da4c0137d"
     },
     {
       "id": "nitro-rewards",
@@ -1064,7 +1146,8 @@
       "published_at": "2026-05-11T00:00:00.000Z",
       "body_hash": "f5ed62473254356b04df950fce6466fbb5e01ec024d9b7ce0dde351f92a74cbd",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/69fb944c4e112d34c82f95b7_Blog_Banner.png",
-      "article_hash": "0a1d45e53d324504691c5381de588269cf934fb26b620de1093490c56817db78"
+      "article_hash": "0a1d45e53d324504691c5381de588269cf934fb26b620de1093490c56817db78",
+      "notification_hash": "c5d916897f9bfb7b18c1b8b0e7a11d629f289d2013ed29c2f29f08ad7d54b2a7"
     },
     {
       "id": "nitros-biggest-year-yet-a-look-back-at-2026",
@@ -1076,7 +1159,8 @@
       "published_at": "2026-11-05T00:00:00.000Z",
       "body_hash": "313df855854440e837fec4f2c3991dc6ae028f9a31146b7cfc3ee6671ef94736",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6aeba0dfde14699549b06e95_BlogBanner_1540x616.png",
-      "article_hash": "4358127bab89431bacd225f26d6ff58b82377aab28815763ba513c6064d21a6a"
+      "article_hash": "4358127bab89431bacd225f26d6ff58b82377aab28815763ba513c6064d21a6a",
+      "notification_hash": "62369ec13c1c7e6ee6957c53d93990ebcdadfee9397750d84891983c028f79f2"
     },
     {
       "id": "official-discord-integrations-for-steal-a-brainrot-grow-a-garden-brookhaven-rp-and-more",
@@ -1088,7 +1172,8 @@
       "published_at": "2026-05-28T00:00:00.000Z",
       "body_hash": "942afebf28c59c7951abeed0d617fa239d2958cc2ecca3343ee244677748fcea",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6a17a67a014ad9969c3caf1e_image4.png",
-      "article_hash": "89073b5c11c20b852961b9fddd282197b5854ccd1501b6628ea7aaa24a9fb11f"
+      "article_hash": "89073b5c11c20b852961b9fddd282197b5854ccd1501b6628ea7aaa24a9fb11f",
+      "notification_hash": "f999cf2ec92e5c5cae1bd3dd0d26507b2b2d4a99e9dc73e52e70ae2435bc3ea5"
     },
     {
       "id": "osprey-open-sourcing-our-rule-engine",
@@ -1100,7 +1185,8 @@
       "published_at": "2026-02-19T00:00:00.000Z",
       "body_hash": "73eaa1c6a7a396f9c2f3190e0f9f59ee949f7462b3a09adf0169cfb0ea153d30",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/68c465a0050ca83bcc5934ef_image2.png",
-      "article_hash": "337a9224a896e8ae694da990f603f678dc419dd5376390751187b6de21fbe4a6"
+      "article_hash": "337a9224a896e8ae694da990f603f678dc419dd5376390751187b6de21fbe4a6",
+      "notification_hash": "0a9c22af8d674751a9d595fec1e6b160d5950600ba87d444600cc3a2f54c524d"
     },
     {
       "id": "passing-the-torch",
@@ -1123,7 +1209,8 @@
       "published_at": "2025-07-21T00:00:00.000Z",
       "body_hash": "eb86778073dd7ab9fda20a339fdd299329f84f9e302f7b2d56ef8aeadb47d742",
       "thumbnail_url": "https://cdn.prod.website-files.com/625fe439fb70a9d901e138ab/66eb607f9b98d808c2c7cbe8_66a27f28ded55ab00cdd40bd_665643dd8c7ac752237b5cef_Discord-OG-1200x630.jpg",
-      "article_hash": "e61c865923520a76bfb7da66e16d1cecc77f547ef15d1cd8947e9ae7e253b6de"
+      "article_hash": "e61c865923520a76bfb7da66e16d1cecc77f547ef15d1cd8947e9ae7e253b6de",
+      "notification_hash": "8eb7fbf61384c489876c7425b3ba52c77fd513e8cd70d3e747794fbfafd85d87"
     },
     {
       "id": "rust-shop-on-discord-launch-sale",
@@ -1135,7 +1222,8 @@
       "published_at": "2026-05-07T00:00:00.000Z",
       "body_hash": "36c0922a2e57be757248f22cc576cda3088f9f3a6b8c4ff6991ed3c74561b7ae",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/69fb913580d2452bfe2fd43a_RUST-Shop-blog-1800x720.png",
-      "article_hash": "e61d62c5251f8984e8d4ddf22c32dee750bc8d9a5ba474e19d8ae494b299642f"
+      "article_hash": "e61d62c5251f8984e8d4ddf22c32dee750bc8d9a5ba474e19d8ae494b299642f",
+      "notification_hash": "2cce86711dc67af81e21932776fa92723482eb4cbb065987c0b2801d3aa0a5f7"
     },
     {
       "id": "safer-for-teens-same-discord-for-adults",
@@ -1147,7 +1235,8 @@
       "published_at": "2026-09-22T00:00:00.000Z",
       "body_hash": "8d25461c4133d9a36b4474a2b69390b73a870f3403831332438917f51b46ee17",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/67d0c4e0932bb59c7f6271e5_2024_10_DiscordBlog_UsingDiscord-1.png",
-      "article_hash": "4397f992e69aebeae2a54f5ce769d6ffe8909c873ae0e033df81c8949a8fdf23"
+      "article_hash": "4397f992e69aebeae2a54f5ce769d6ffe8909c873ae0e033df81c8949a8fdf23",
+      "notification_hash": "19803bd6742b0f486398fb5ecc4872579dac2dbd187dac9bfb0b360001b8d9b5"
     },
     {
       "id": "save-and-display-your-faves-add-discord-shop-marvel-rivals-items-to-your-profiles-wishlist",
@@ -1159,7 +1248,8 @@
       "published_at": "2025-12-02T00:00:00.000Z",
       "body_hash": "f336f8a4a6cd81bfbb37f2e578df2143c69adc341563d3f8ecbde886fcaf95c1",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6927808f2b033db8af5e4b59_Wishlist_Banner__MarvelRivals-Shop-1800x720.png",
-      "article_hash": "d035d0bf74d2a4bdee70b127920e54d102c821e0a8d11f5f90efb4e3c19dd0a9"
+      "article_hash": "d035d0bf74d2a4bdee70b127920e54d102c821e0a8d11f5f90efb4e3c19dd0a9",
+      "notification_hash": "20245bc3d0ad1bdb3f08b46bcf9dbecfb88d1a543ac1e79869bf58674abc1c28"
     },
     {
       "id": "staff-picks-june-2025-summer-of-showcases",
@@ -1171,7 +1261,8 @@
       "published_at": "2025-06-24T00:00:00.000Z",
       "body_hash": "6599fa3dd60f8029d974b7ff63c26e449bcce0748f76636c5e2393050d71a7f3",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6859b4b74b8e96f4b3f1abed_image3.png",
-      "article_hash": "40142d5b48d9479d7fe3d88d26d2b3918377a12f5b230789572cce1d16dadb04"
+      "article_hash": "40142d5b48d9479d7fe3d88d26d2b3918377a12f5b230789572cce1d16dadb04",
+      "notification_hash": "27f0311fe455186b6d0002ad76dca4e1c3c019fab5eec010db224f2dc8989812"
     },
     {
       "id": "staff-picks-may-2025-the-games-that-brought-us-to-discord",
@@ -1194,7 +1285,8 @@
       "published_at": "2025-09-12T00:00:00.000Z",
       "body_hash": "94b5a98148b2c41622027ce603169174c0386e76ad6719af33f0d28a70901f1f",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/68c35409737439c25faed7ec_StaffPicks%20BlogHeaderStep25.png",
-      "article_hash": "d057872603b055afc2ed39c9a9d243c942f22008ed60f8939969fa2100bc2960"
+      "article_hash": "d057872603b055afc2ed39c9a9d243c942f22008ed60f8939969fa2100bc2960",
+      "notification_hash": "a5b79cf474bfad5ea6c87c68ee017b13d21760574d56469fdd8cb2c6a1201501"
     },
     {
       "id": "star-wars-makes-its-way-to-discord",
@@ -1217,7 +1309,8 @@
       "published_at": "2025-08-27T00:00:00.000Z",
       "body_hash": "51597498a2e66d2b72817abfcfc28f7b565987f156cf6394a28d8b10ef9b7e1b",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/67db36ec52f3165e99f8a0d6_2024_10_DiscordBlog_CompanyAnnoucements-6.png",
-      "article_hash": "8d922dcb599a02f286e22d0ae033913b9e3b88f9524f25f0aa2f24649bd00d0a"
+      "article_hash": "8d922dcb599a02f286e22d0ae033913b9e3b88f9524f25f0aa2f24649bd00d0a",
+      "notification_hash": "c888f47ac8c1f3084479fb0756f11394a4b547332ce65bbfae8213a08faeda0b"
     },
     {
       "id": "summer-special-join-nitro-get-an-extra-month-on-us",
@@ -1229,7 +1322,8 @@
       "published_at": "2025-07-08T00:00:00.000Z",
       "body_hash": "36ddcdc3c685c515c67f0504a58e7b8face6bddd8ad3f6480dfd1a50ac8fa98f",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6865d2710b471e576983cf8a_image5.png",
-      "article_hash": "fb890d4f6b7510fd2197386ce64c447878f7618ef5925d6a5e12668647d70770"
+      "article_hash": "fb890d4f6b7510fd2197386ce64c447878f7618ef5925d6a5e12668647d70770",
+      "notification_hash": "b26e36f137619547fff473cb4021e4a3b3b4fd19e8bd86302c6317cb38689420"
     },
     {
       "id": "thank-you-for-ten-years",
@@ -1252,7 +1346,8 @@
       "published_at": "2026-03-04T00:00:00.000Z",
       "body_hash": "3e1ddc2a8aecf4486f2873408aeee2856d41fe457b43e6d3fb624929fc9512ab",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/69a86c2c6af0e7ddd8398c2f_2024_10_DiscordBlog_Safety-2.png",
-      "article_hash": "b7d1b430fea5a52e1c020ea182ac2fc08ca2a11963f41d20757ddfc113fac90f"
+      "article_hash": "b7d1b430fea5a52e1c020ea182ac2fc08ca2a11963f41d20757ddfc113fac90f",
+      "notification_hash": "02f4f5157ec21e27173677669f980f84b1063d10a7ab3d7ddc4b6023de661266"
     },
     {
       "id": "transforming-game-discovery-with-instant-play-experiences-on-discord",
@@ -1264,7 +1359,8 @@
       "published_at": "2025-08-18T00:00:00.000Z",
       "body_hash": "dc12773117831394efe4167aa626ccaeb5e9e46f4a232578f67c9e49fecb2600",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/689f7cdf79694c891764399a_GCDC_NvidiaLogoLockUp_Blog.png",
-      "article_hash": "b2eb23be289ed08105ab44a459feb48db1050e4a2234a486b3a93faade9180a4"
+      "article_hash": "b2eb23be289ed08105ab44a459feb48db1050e4a2234a486b3a93faade9180a4",
+      "notification_hash": "0ad05ecbec54ae8140a6285f7784b6b19f0b56c4a587c2d8de896f65a750f821"
     },
     {
       "id": "unlock-level-up-flex-discord-profile-badges-got-an-upgrade",
@@ -1276,7 +1372,8 @@
       "published_at": "2026-11-09T00:00:00.000Z",
       "body_hash": "718fbcf60e2ce376bec94ea88f52ce446e893e5ac98882d7342303fb2fb483ed",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6af1efa6b3b5b3674c076583_DiscordBadges2.0_Blog_01.png",
-      "article_hash": "9e4691b7be6b5a9f93d1b801eddbb65dfea48ce4524d06b7da44f46968a26bc2"
+      "article_hash": "9e4691b7be6b5a9f93d1b801eddbb65dfea48ce4524d06b7da44f46968a26bc2",
+      "notification_hash": "3b358e6d54b4d95783ad3286ef45a7bbeac5a9daa5087221df2f06c795392865"
     },
     {
       "id": "updated-requirements-to-how-apps-access-data-in-servers",
@@ -1288,7 +1385,8 @@
       "published_at": "2026-06-10T00:00:00.000Z",
       "body_hash": "343341b7a4ab33f69a83f27db777aa488feb9aa3a7e8758bc741fc500d548c9b",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6a288b1f807541d41908c42b_image1.png",
-      "article_hash": "f525d966c0d5667d7ba13448785c8a489331035b44f078d04dd6cf7d55409ccc"
+      "article_hash": "f525d966c0d5667d7ba13448785c8a489331035b44f078d04dd6cf7d55409ccc",
+      "notification_hash": "e228fadc8964f2c93cbd8f33b0522bfdf06bf1d50f9149ca9a6f45a925032374"
     },
     {
       "id": "vice-city-theme-available-in-discord",
@@ -1300,7 +1398,8 @@
       "published_at": "2026-11-16T00:00:00.000Z",
       "body_hash": "14280f99003b30db52a26c653e4841ccd3bfe27a41e1038781a77f908b44c958",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6afb29184f11f9480a13ccc4_image1.png",
-      "article_hash": "e4ae70b8eda94d6687f96f0f4269c4cf16418d017143029182732f12b7892623"
+      "article_hash": "e4ae70b8eda94d6687f96f0f4269c4cf16418d017143029182732f12b7892623",
+      "notification_hash": "215d00f00050644d7f861b98a6545cc2d98ba5e1b09f69e999325091f8582b35"
     },
     {
       "id": "you-bar",
@@ -1312,7 +1411,8 @@
       "published_at": "2026-06-08T00:00:00.000Z",
       "body_hash": "caed42c648e3188e1e9396c24e546a76e691588b7903067375a655e0a38252a8",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6a2332d69dbeedfe7d0cbc92_image4.jpg",
-      "article_hash": "3742ca4eaf915a68d5428a3ab2f345af81e8e45793ba9df3b13e8288d6c9c8f8"
+      "article_hash": "3742ca4eaf915a68d5428a3ab2f345af81e8e45793ba9df3b13e8288d6c9c8f8",
+      "notification_hash": "beda743c6266a0671ce630014c1737fcd60bba7e71a94980bbe1130ab5f70a27"
     }
   ]
 }
