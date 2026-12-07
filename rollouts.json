@@ -6091,18 +6091,20 @@
     "variants": [
       {
         "variant": 0,
-        "from": 0,
-        "to": 2.5,
+        "from": 2.5,
+        "to": 10,
         "ranges": [
-          "0 - 250"
+          "0 - 250",
+          "500 - 1250"
         ]
       },
       {
         "variant": 1,
-        "from": 0,
-        "to": 2.5,
+        "from": 2.5,
+        "to": 10,
         "ranges": [
-          "250 - 500"
+          "250 - 500",
+          "1250 - 2000"
         ]
       }
     ]
@@ -6145,18 +6147,20 @@
     "variants": [
       {
         "variant": 0,
-        "from": 0,
-        "to": 2.5,
+        "from": 2.5,
+        "to": 10,
         "ranges": [
-          "0 - 250"
+          "0 - 250",
+          "500 - 1250"
         ]
       },
       {
         "variant": 1,
-        "from": 0,
-        "to": 2.5,
+        "from": 2.5,
+        "to": 10,
         "ranges": [
-          "250 - 500"
+          "250 - 500",
+          "1250 - 2000"
         ]
       }
     ]
@@ -6329,6 +6333,58 @@
         "to": 0.5,
         "ranges": [
           "50 - 100"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-09-a11y-chassis-target-size",
+    "title": "A11y chassis target size",
+    "hash_key": null,
+    "platforms": [
+      "desktop"
+    ],
+    "variants": [
+      {
+        "variant": 1,
+        "from": 0,
+        "to": 100,
+        "ranges": [
+          "0 - 10000"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-12-desktop-channel-tabs",
+    "title": "Desktop channel tabs",
+    "hash_key": null,
+    "platforms": [
+      "desktop"
+    ],
+    "variants": [
+      {
+        "variant": 0,
+        "from": 10,
+        "to": 3,
+        "ranges": [
+          "0 - 300"
+        ]
+      },
+      {
+        "variant": 1,
+        "from": 0,
+        "to": 3,
+        "ranges": [
+          "300 - 600"
+        ]
+      },
+      {
+        "variant": 2,
+        "from": 0,
+        "to": 3,
+        "ranges": [
+          "600 - 900"
         ]
       }
     ]
