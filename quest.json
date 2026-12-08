@@ -38482,5 +38482,127 @@
       "button_label": "Wishlist Now",
       "subtitle": "Forge. Fly. Fight."
     }
+  },
+  {
+    "id": "1578058986450722988",
+    "config_version": 2,
+    "starts_at": "2026-12-08T00:00:00+00:00",
+    "expires_at": "2026-12-22T00:00:00+00:00",
+    "features": [
+      15
+    ],
+    "application": {
+      "link": "https://store.steampowered.com/app/3734220/Guns_of_Eschaton/?utm_source=discord&utm_medium=quest&utm_campaign=goe_video_quest_launch_dec26&utm_content=video",
+      "id": "545364944258990091",
+      "name": "Discord"
+    },
+    "assets": {
+      "hero": "quests/1578058986450722988/1578062072074469536.jpg",
+      "hero_video": "quests/1578058986450722988/1578061991455625448_720.mp4",
+      "quest_bar_hero_blurhash": "0CgKFIIJiYeJh4dyiXcMiPFyCA==",
+      "quest_bar_hero": "quests/1578058986450722988/1578061973881364633.jpg",
+      "quest_bar_hero_video": "quests/1578058986450722988/1578061991455625448_720.mp4",
+      "game_tile": "PLACEHOLDER",
+      "logotype": "PLACEHOLDER",
+      "game_tile_light": "quests/1578058986450722988/1578061589209288774.png",
+      "game_tile_dark": "quests/1578058986450722988/1578061589209288774.png",
+      "logotype_light": "quests/1578058986450722988/1578061765676372048.png",
+      "logotype_dark": "quests/1578058986450722988/1578061711183974501.png"
+    },
+    "colors": {
+      "primary": "#4752C4",
+      "secondary": "#000000"
+    },
+    "messages": {
+      "quest_name": "Gun Of Eschaton",
+      "game_title": "Gun Of Eschaton",
+      "game_publisher": "4Divinity"
+    },
+    "task_config_v2": {
+      "tasks": {
+        "WATCH_VIDEO": {
+          "type": "WATCH_VIDEO",
+          "target": 161,
+          "assets": {
+            "video": {
+              "url": "quests/1578058986450722988/1579543446061060166_1080.mp4",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1578058986450722988/1578061847527952565.png"
+            },
+            "video_low_res": {
+              "url": "quests/1578058986450722988/1579543446061060166_720.mp4",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1578058986450722988/1578061847527952565.png"
+            },
+            "video_hls": {
+              "url": "quests/1578058986450722988/1579543446061060166.m3u8",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1578058986450722988/1578061847527952565.png"
+            }
+          },
+          "messages": {
+            "video_title": "PLACEHOLDER"
+          }
+        },
+        "WATCH_VIDEO_ON_MOBILE": {
+          "type": "WATCH_VIDEO_ON_MOBILE",
+          "target": 161,
+          "assets": {
+            "video": {
+              "url": "quests/1578058986450722988/1579543446061060166_1080.mp4",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1578058986450722988/1578061847527952565.png"
+            },
+            "video_low_res": {
+              "url": "quests/1578058986450722988/1579543446061060166_720.mp4",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1578058986450722988/1578061847527952565.png"
+            },
+            "video_hls": {
+              "url": "quests/1578058986450722988/1579543446061060166.m3u8",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1578058986450722988/1578061847527952565.png"
+            }
+          },
+          "messages": {
+            "video_title": "PLACEHOLDER"
+          }
+        }
+      },
+      "join_operator": "or"
+    },
+    "rewards_config": {
+      "assignment_method": 1,
+      "rewards": [
+        {
+          "type": 4,
+          "sku_id": "1287881739531976815",
+          "messages": {
+            "name": "200 Orbs",
+            "name_with_article": "200 Orbs",
+            "redemption_instructions_by_platform": {
+              "0": "PLACEHOLDER"
+            }
+          },
+          "orb_quantity": 200,
+          "premium_orb_quantity": null
+        }
+      ],
+      "rewards_expire_at": "2027-01-21T00:00:00+00:00",
+      "platforms": [
+        0
+      ]
+    },
+    "share_policy": "shareable_everywhere",
+    "cta_config": {
+      "link": "https://store.steampowered.com/app/3734220/Guns_of_Eschaton/?utm_source=discord&utm_medium=quest&utm_campaign=goe_video_quest_launch_dec26&utm_content=video",
+      "button_label": "Buy Now"
+    }
   }
 ]
