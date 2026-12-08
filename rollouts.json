@@ -2244,11 +2244,9 @@
     "variants": [
       {
         "variant": 1,
-        "from": 76.5,
-        "to": 100,
-        "ranges": [
-          "0 - 10000"
-        ]
+        "from": 100,
+        "to": 0,
+        "ranges": []
       },
       {
         "variant": 0,
@@ -4918,13 +4916,23 @@
     ],
     "variants": [
       {
-        "variant": 0,
-        "from": 0.01,
-        "to": 0,
-        "ranges": []
+        "variant": 1,
+        "from": 0,
+        "to": 1,
+        "ranges": [
+          "0 - 100"
+        ]
       },
       {
-        "variant": 1,
+        "variant": 2,
+        "from": 0,
+        "to": 1,
+        "ranges": [
+          "100 - 200"
+        ]
+      },
+      {
+        "variant": 0,
         "from": 0.01,
         "to": 0,
         "ranges": []
