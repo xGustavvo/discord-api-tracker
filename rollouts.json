@@ -6393,5 +6393,23 @@
         ]
       }
     ]
+  },
+  {
+    "id": "2026-11-phoenix-app-access",
+    "title": "Phoenix app access",
+    "hash_key": null,
+    "platforms": [
+      "android or ios"
+    ],
+    "variants": [
+      {
+        "variant": 1,
+        "from": 0,
+        "to": 2,
+        "ranges": [
+          "0 - 200"
+        ]
+      }
+    ]
   }
 ]
