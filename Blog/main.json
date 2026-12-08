@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "blog",
-  "generated_at": "2026-12-06T20:50:19.760Z",
-  "total": 110,
+  "generated_at": "2026-12-08T17:50:00.743Z",
+  "total": 111,
   "articles": [
     {
       "id": "a-cornucopia-of-updates-make-discord-on-desktop-fresher-than-a-crisp-fall-breeze",
@@ -185,6 +185,19 @@
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/692f703325021d1d0a33f1eb_BlogBanner_1800x720%20(1).png",
       "article_hash": "97412a112279b8fe876ea37016b35d7c3339c00bd148d47ec647affe0e1c21f6",
       "notification_hash": "8ebe765aff2c2bffa8d40dd6ccab8b563de52f355f9ba80668361d341a4c74ad"
+    },
+    {
+      "id": "checkpoint-2026-discover-your-stats-cook-up-a-unique-character",
+      "title": "Discover the Checkpoint Lab: Discover Your 2026 Stats & Cook Up a Unique Character",
+      "url": "https://discord.com/blog/checkpoint-2026-discover-your-stats-cook-up-a-unique-character",
+      "locale": "en-us",
+      "created_at": "2026-12-08T00:00:00.000Z",
+      "updated_at": "2026-12-08T00:00:00.000Z",
+      "published_at": "2026-12-08T00:00:00.000Z",
+      "body_hash": "e1aea4c805c7904523536401c2d67709a73c3ac874db5ec1e4f8bf14b4810e13",
+      "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6b131d54ab06dfb2cb42aafd_image3.png",
+      "article_hash": "0d54a62059454c73e704370c39b56fd18b89d1f3631d572d18bb207e612a31db",
+      "notification_hash": "dfa0daf5c2c2063a71e6c4fe221a03d7e9fb591d4cede430db92731df2a42767"
     },
     {
       "id": "checkpoint-3-leveling-up-discord-quests-with-orbs-and-advanced-measurement",
