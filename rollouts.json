@@ -1493,20 +1493,16 @@
     "variants": [
       {
         "variant": 0,
-        "from": 1,
-        "to": 5,
-        "ranges": [
-          "0 - 100",
-          "200 - 600"
-        ]
+        "from": 5,
+        "to": 0,
+        "ranges": []
       },
       {
         "variant": 1,
-        "from": 1,
-        "to": 5,
+        "from": 5,
+        "to": 79,
         "ranges": [
-          "100 - 200",
-          "600 - 1000"
+          "100 - 8000"
         ]
       }
     ]
@@ -5003,22 +4999,19 @@
     "variants": [
       {
         "variant": 0,
-        "from": 1,
+        "from": 2,
         "to": 2,
         "ranges": [
-          "0 - 50",
-          "100 - 150",
-          "1000 - 1100"
+          "1000 - 1100",
+          "3000 - 3100"
         ]
       },
       {
         "variant": 2,
-        "from": 9,
-        "to": 28,
+        "from": 28,
+        "to": 48,
         "ranges": [
-          "50 - 100",
-          "150 - 1000",
-          "1100 - 3000"
+          "3100 - 5000"
         ]
       }
     ]
@@ -6039,20 +6032,22 @@
     "variants": [
       {
         "variant": 0,
-        "from": 2.5,
-        "to": 10,
+        "from": 10,
+        "to": 25,
         "ranges": [
           "0 - 250",
-          "500 - 1250"
+          "500 - 1250",
+          "2000 - 3500"
         ]
       },
       {
         "variant": 1,
-        "from": 2.5,
-        "to": 10,
+        "from": 10,
+        "to": 25,
         "ranges": [
           "250 - 500",
-          "1250 - 2000"
+          "1250 - 2000",
+          "3500 - 5000"
         ]
       }
     ]
@@ -6067,20 +6062,22 @@
     "variants": [
       {
         "variant": 0,
-        "from": 2,
-        "to": 9.5,
+        "from": 9.5,
+        "to": 25,
         "ranges": [
-          "0 - 200",
-          "500 - 1250"
+          "0 - 250",
+          "500 - 1250",
+          "2000 - 3500"
         ]
       },
       {
         "variant": 1,
-        "from": 3,
-        "to": 10.5,
+        "from": 10.5,
+        "to": 25,
         "ranges": [
-          "200 - 500",
-          "1250 - 2000"
+          "250 - 500",
+          "1250 - 2000",
+          "3500 - 5000"
         ]
       }
     ]
@@ -6123,20 +6120,22 @@
     "variants": [
       {
         "variant": 0,
-        "from": 2.5,
-        "to": 10,
+        "from": 10,
+        "to": 25,
         "ranges": [
           "0 - 250",
-          "500 - 1250"
+          "500 - 1250",
+          "2000 - 3500"
         ]
       },
       {
         "variant": 1,
-        "from": 2.5,
-        "to": 10,
+        "from": 10,
+        "to": 25,
         "ranges": [
           "250 - 500",
-          "1250 - 2000"
+          "1250 - 2000",
+          "3500 - 5000"
         ]
       }
     ]
@@ -6447,6 +6446,131 @@
         "to": 20,
         "ranges": [
           "0 - 2000"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-09-declarative-notification-settings-redesign",
+    "title": "Declarative notification settings redesign",
+    "hash_key": null,
+    "platforms": [
+      "android"
+    ],
+    "variants": [
+      {
+        "variant": 0,
+        "from": 0,
+        "to": 50,
+        "ranges": [
+          "0 - 50",
+          "100 - 300",
+          "500 - 750",
+          "1000 - 1750",
+          "2500 - 3750",
+          "5000 - 7500"
+        ]
+      },
+      {
+        "variant": 1,
+        "from": 0,
+        "to": 50,
+        "ranges": [
+          "50 - 100",
+          "300 - 500",
+          "750 - 1000",
+          "1750 - 2500",
+          "3750 - 5000",
+          "7500 - 10000"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-10-embedded-app-shim-v2",
+    "title": "Embedded app shim v2",
+    "hash_key": null,
+    "platforms": [
+      "android",
+      "desktop"
+    ],
+    "variants": [
+      {
+        "variant": 1,
+        "from": 0,
+        "to": 100,
+        "ranges": [
+          "0 - 10000"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-10-server-tag-upsell-on-profile",
+    "title": "Server tag upsell on profile",
+    "hash_key": null,
+    "platforms": [
+      "android",
+      "desktop"
+    ],
+    "variants": [
+      {
+        "variant": 0,
+        "from": 37.54,
+        "to": 0,
+        "ranges": []
+      },
+      {
+        "variant": 1,
+        "from": 53.1,
+        "to": 100,
+        "ranges": [
+          "0 - 10000"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-10-clips-drag-and-drop",
+    "title": "Clips drag and drop",
+    "hash_key": null,
+    "platforms": [
+      "android",
+      "desktop"
+    ],
+    "variants": [
+      {
+        "variant": 1,
+        "from": 0,
+        "to": 30,
+        "ranges": [
+          "0 - 3000"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-11-badge-social-comparison",
+    "title": "Badge social comparison",
+    "hash_key": null,
+    "platforms": [
+      "desktop"
+    ],
+    "variants": [
+      {
+        "variant": 0,
+        "from": 0,
+        "to": 1,
+        "ranges": [
+          "0 - 100"
+        ]
+      },
+      {
+        "variant": 1,
+        "from": 0,
+        "to": 1,
+        "ranges": [
+          "100 - 200"
         ]
       }
     ]
