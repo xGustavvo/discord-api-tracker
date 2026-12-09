@@ -4921,11 +4921,9 @@
       },
       {
         "variant": 2,
-        "from": 0,
-        "to": 1,
-        "ranges": [
-          "100 - 200"
-        ]
+        "from": 1,
+        "to": 0,
+        "ranges": []
       },
       {
         "variant": 0,
@@ -6400,7 +6398,8 @@
     "title": "Phoenix app access",
     "hash_key": null,
     "platforms": [
-      "android or ios"
+      "android",
+      "desktop"
     ],
     "variants": [
       {
@@ -6410,6 +6409,12 @@
         "ranges": [
           "0 - 200"
         ]
+      },
+      {
+        "variant": 1,
+        "from": 2,
+        "to": 0,
+        "ranges": []
       }
     ]
   },
@@ -6442,11 +6447,9 @@
     "variants": [
       {
         "variant": 1,
-        "from": 0,
-        "to": 20,
-        "ranges": [
-          "0 - 2000"
-        ]
+        "from": 20,
+        "to": 0,
+        "ranges": []
       }
     ]
   },
