@@ -40108,5 +40108,112 @@
       "link": "https://www.marvelrivals.com/ggldy3gs/?channel=brand",
       "button_label": "Play Now"
     }
+  },
+  {
+    "id": "1568389972074176643",
+    "config_version": 2,
+    "starts_at": "2026-12-09T18:00:00+00:00",
+    "expires_at": "2026-12-16T07:59:00+00:00",
+    "features": [
+      15
+    ],
+    "application": {
+      "link": "https://store.steampowered.com/app/230410/Warframe/l=koreana?utm_medium=paid-social&utm_source=discord",
+      "id": "1402418586244612216",
+      "name": "Warframe"
+    },
+    "assets": {
+      "hero": "quests/1568389972074176643/1577033340530327624.jpg",
+      "hero_video": "quests/1568389972074176643/1577033383488520283_720.mp4",
+      "quest_bar_hero_blurhash": "CvgFFIRPNlbvZ2OBeXF/qvumyQ==",
+      "quest_bar_hero": "quests/1568389972074176643/1577033134321438881.jpg",
+      "game_tile": "PLACEHOLDER",
+      "logotype": "PLACEHOLDER",
+      "game_tile_light": "quests/1568389972074176643/1577032960702546021.png",
+      "game_tile_dark": "quests/1568389972074176643/1577032960161484991.png",
+      "logotype_light": "quests/1568389972074176643/1577033037554778186.png",
+      "logotype_dark": "quests/1568389972074176643/1577033037412302939.png"
+    },
+    "colors": {
+      "primary": "#4752C4",
+      "secondary": "#000000"
+    },
+    "messages": {
+      "quest_name": "Warframe Tau Play",
+      "game_title": "Warframe",
+      "game_publisher": "Digital Extremes"
+    },
+    "task_config_v2": {
+      "tasks": {
+        "PLAY_ON_DESKTOP": {
+          "type": "PLAY_ON_DESKTOP",
+          "target": 900,
+          "applications": [
+            {
+              "id": "1402418586244612216"
+            }
+          ]
+        },
+        "PLAY_ON_XBOX": {
+          "type": "PLAY_ON_XBOX",
+          "target": 900,
+          "applications": [
+            {
+              "id": "1402418586244612216"
+            }
+          ],
+          "external_ids": [
+            "1482870140"
+          ]
+        },
+        "PLAY_ON_PLAYSTATION": {
+          "type": "PLAY_ON_PLAYSTATION",
+          "target": 900,
+          "applications": [
+            {
+              "id": "1402418586244612216"
+            }
+          ],
+          "external_ids": [
+            "PPSA02323_00",
+            "PPSA01980_00",
+            "CUSA00106_00",
+            "CUSA00080_00",
+            "PPSA01737_00"
+          ]
+        }
+      },
+      "join_operator": "or"
+    },
+    "rewards_config": {
+      "assignment_method": 1,
+      "rewards": [
+        {
+          "type": 3,
+          "sku_id": "1578172190619205722",
+          "asset": "quests/1568389972074176643/1578172507859722373.mp4",
+          "asset_video": null,
+          "messages": {
+            "name": "Brysko Avatar Decoration",
+            "name_with_article": "a Brysko Avatar Decoration",
+            "redemption_instructions_by_platform": {
+              "0": "PLACEHOLDER"
+            }
+          },
+          "expires_at": "2027-02-15T01:00:00+00:00",
+          "expires_at_premium": null,
+          "expiration_mode": 3
+        }
+      ],
+      "rewards_expire_at": "2027-01-15T07:59:00+00:00",
+      "platforms": [
+        0
+      ]
+    },
+    "share_policy": "shareable_everywhere",
+    "cta_config": {
+      "link": "https://store.steampowered.com/app/230410/Warframe/l=koreana?utm_medium=paid-social&utm_source=discord",
+      "button_label": "Play Now"
+    }
   }
 ]
