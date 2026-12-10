@@ -4921,9 +4921,11 @@
       },
       {
         "variant": 2,
-        "from": 1,
-        "to": 0,
-        "ranges": []
+        "from": 0,
+        "to": 1,
+        "ranges": [
+          "100 - 200"
+        ]
       },
       {
         "variant": 0,
@@ -4998,18 +5000,25 @@
       {
         "variant": 0,
         "from": 2,
-        "to": 2,
+        "to": 5,
         "ranges": [
+          "0 - 10",
+          "100 - 140",
           "1000 - 1100",
-          "3000 - 3100"
+          "3000 - 3100",
+          "5000 - 5250"
         ]
       },
       {
         "variant": 2,
-        "from": 28,
-        "to": 48,
+        "from": 48,
+        "to": 95,
         "ranges": [
-          "3100 - 5000"
+          "10 - 100",
+          "140 - 1000",
+          "1100 - 3000",
+          "3100 - 5000",
+          "5250 - 10000"
         ]
       }
     ]
@@ -6404,17 +6413,11 @@
     "variants": [
       {
         "variant": 1,
-        "from": 0,
+        "from": 1,
         "to": 2,
         "ranges": [
           "0 - 200"
         ]
-      },
-      {
-        "variant": 1,
-        "from": 2,
-        "to": 0,
-        "ranges": []
       }
     ]
   },
@@ -6562,18 +6565,79 @@
     "variants": [
       {
         "variant": 0,
-        "from": 0,
-        "to": 1,
+        "from": 1,
+        "to": 4,
         "ranges": [
-          "0 - 100"
+          "0 - 100",
+          "200 - 500"
         ]
       },
       {
         "variant": 1,
-        "from": 0,
-        "to": 1,
+        "from": 1,
+        "to": 6,
         "ranges": [
-          "100 - 200"
+          "100 - 200",
+          "500 - 1000"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-06-nitro-gdm-cap-increase",
+    "title": "Nitro gdm cap increase",
+    "hash_key": null,
+    "platforms": [
+      "android",
+      "desktop"
+    ],
+    "variants": [
+      {
+        "variant": 0,
+        "from": 5,
+        "to": 15,
+        "ranges": [
+          "0 - 50",
+          "100 - 550",
+          "1000 - 2000"
+        ]
+      },
+      {
+        "variant": 1,
+        "from": 5,
+        "to": 15,
+        "ranges": [
+          "50 - 100",
+          "550 - 1000",
+          "2000 - 3000"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-11-badge-social-comparison-mobile",
+    "title": "Badge social comparison mobile",
+    "hash_key": null,
+    "platforms": [
+      "android"
+    ],
+    "variants": [
+      {
+        "variant": 0,
+        "from": 1,
+        "to": 5,
+        "ranges": [
+          "0 - 100",
+          "200 - 600"
+        ]
+      },
+      {
+        "variant": 1,
+        "from": 1,
+        "to": 5,
+        "ranges": [
+          "100 - 200",
+          "600 - 1000"
         ]
       }
     ]
