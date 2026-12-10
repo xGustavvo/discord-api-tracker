@@ -5298,10 +5298,10 @@
     "variants": [
       {
         "variant": 1,
-        "from": 30,
-        "to": 50,
+        "from": 50,
+        "to": 75,
         "ranges": [
-          "0 - 5000"
+          "0 - 7500"
         ]
       }
     ]
@@ -6470,9 +6470,11 @@
     "variants": [
       {
         "variant": 1,
-        "from": 20,
-        "to": 0,
-        "ranges": []
+        "from": 0,
+        "to": 1,
+        "ranges": [
+          "0 - 100"
+        ]
       }
     ]
   },
