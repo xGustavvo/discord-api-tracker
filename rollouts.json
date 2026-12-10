@@ -4948,6 +4948,14 @@
     ],
     "variants": [
       {
+        "variant": 2,
+        "from": 0,
+        "to": 100,
+        "ranges": [
+          "0 - 10000"
+        ]
+      },
+      {
         "variant": 0,
         "from": 0.01,
         "to": 0,
