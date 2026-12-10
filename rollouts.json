@@ -6183,25 +6183,15 @@
     "variants": [
       {
         "variant": 0,
-        "from": 25,
-        "to": 50,
-        "ranges": [
-          "0 - 250",
-          "500 - 1250",
-          "2000 - 3500",
-          "5000 - 7500"
-        ]
+        "from": 50,
+        "to": 0,
+        "ranges": []
       },
       {
         "variant": 1,
-        "from": 25,
-        "to": 50,
-        "ranges": [
-          "250 - 500",
-          "1250 - 2000",
-          "3500 - 5000",
-          "7500 - 10000"
-        ]
+        "from": 50,
+        "to": 0,
+        "ranges": []
       }
     ]
   },
@@ -6626,22 +6616,18 @@
     "variants": [
       {
         "variant": 0,
-        "from": 5,
-        "to": 15,
-        "ranges": [
-          "0 - 50",
-          "100 - 550",
-          "1000 - 2000"
-        ]
+        "from": 15,
+        "to": 0,
+        "ranges": []
       },
       {
         "variant": 1,
-        "from": 5,
-        "to": 15,
+        "from": 15,
+        "to": 50.5,
         "ranges": [
-          "50 - 100",
+          "0 - 100",
           "550 - 1000",
-          "2000 - 3000"
+          "2000 - 6500"
         ]
       }
     ]
@@ -6720,6 +6706,51 @@
         "from": 10,
         "to": 0,
         "ranges": []
+      }
+    ]
+  },
+  {
+    "id": "2026-06-otp-orders-phase-1",
+    "title": "Otp orders phase 1",
+    "hash_key": null,
+    "platforms": [
+      "desktop"
+    ],
+    "variants": [
+      {
+        "variant": 0,
+        "from": 0,
+        "to": 1,
+        "ranges": [
+          "100 - 200"
+        ]
+      },
+      {
+        "variant": 1,
+        "from": 0,
+        "to": 1,
+        "ranges": [
+          "0 - 100"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-10-embedded-app-frame-policy",
+    "title": "Embedded app frame policy",
+    "hash_key": null,
+    "platforms": [
+      "android",
+      "desktop"
+    ],
+    "variants": [
+      {
+        "variant": 1,
+        "from": 0,
+        "to": 100,
+        "ranges": [
+          "0 - 10000"
+        ]
       }
     ]
   }
