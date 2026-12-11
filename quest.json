@@ -41825,5 +41825,109 @@
       "link": "https://www.aniimo.com/",
       "button_label": "Play Now"
     }
+  },
+  {
+    "id": "1578511629128179742",
+    "config_version": 2,
+    "starts_at": "2026-12-11T18:00:00+00:00",
+    "expires_at": "2026-12-21T01:00:00+00:00",
+    "features": [
+      15
+    ],
+    "application": {
+      "link": "https://store.steampowered.com/app/2399830/ARK_Survival_Ascended/",
+      "id": "1166979555806949406",
+      "name": "ARK: Survival Ascended"
+    },
+    "assets": {
+      "hero": "quests/1578511629128179742/1579999618131820594.jpg",
+      "hero_video": "quests/1578511629128179742/1578512146244042934_720.mp4",
+      "quest_bar_hero_blurhash": "nxgSDIKAeYiKiIiIdokbsMQgXA==",
+      "quest_bar_hero": "quests/1578511629128179742/1578512116258971849.jpg",
+      "quest_bar_hero_video": "quests/1578511629128179742/1578512146244042934_720.mp4",
+      "game_tile": "PLACEHOLDER",
+      "logotype": "PLACEHOLDER",
+      "game_tile_light": "quests/1578511629128179742/1578512071757406290.png",
+      "game_tile_dark": "quests/1578511629128179742/1578512071757406290.png",
+      "logotype_light": "quests/1578511629128179742/1578511920317726823.png",
+      "logotype_dark": "quests/1578511629128179742/1578511920317726823.png"
+    },
+    "colors": {
+      "primary": "#4752C4",
+      "secondary": "#000000"
+    },
+    "messages": {
+      "quest_name": "ARK: Survival Ascended",
+      "game_title": "ARK: Survival Ascended",
+      "game_publisher": "Studio Wildcard"
+    },
+    "task_config_v2": {
+      "tasks": {
+        "PLAY_ON_DESKTOP": {
+          "type": "PLAY_ON_DESKTOP",
+          "target": 900,
+          "applications": [
+            {
+              "id": "1166979555806949406"
+            }
+          ]
+        },
+        "PLAY_ON_XBOX": {
+          "type": "PLAY_ON_XBOX",
+          "target": 900,
+          "applications": [
+            {
+              "id": "1166979555806949406"
+            }
+          ],
+          "external_ids": [
+            "111111111111111111"
+          ]
+        },
+        "PLAY_ON_PLAYSTATION": {
+          "type": "PLAY_ON_PLAYSTATION",
+          "target": 900,
+          "applications": [
+            {
+              "id": "1166979555806949406"
+            }
+          ],
+          "external_ids": [
+            "111111111111111111"
+          ]
+        }
+      },
+      "join_operator": "or"
+    },
+    "rewards_config": {
+      "assignment_method": 1,
+      "rewards": [
+        {
+          "type": 3,
+          "sku_id": "1578552461927514253",
+          "asset": "quests/1578511629128179742/1578552823917056182.mp4",
+          "asset_video": null,
+          "messages": {
+            "name": "Noglin",
+            "name_with_article": "a Noglin",
+            "redemption_instructions_by_platform": {
+              "0": "PLACEHOLDER"
+            }
+          },
+          "expires_at": "2027-02-20T01:00:00+00:00",
+          "expires_at_premium": null,
+          "expiration_mode": 3
+        }
+      ],
+      "rewards_expire_at": "2027-01-20T01:00:00+00:00",
+      "platforms": [
+        0
+      ]
+    },
+    "share_policy": "shareable_everywhere",
+    "cta_config": {
+      "link": "https://store.steampowered.com/app/2399830/ARK_Survival_Ascended/",
+      "button_label": "Play Now"
+    }
   }
 ]
