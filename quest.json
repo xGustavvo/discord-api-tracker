@@ -41504,5 +41504,226 @@
       "link": "https://www.marvelrivals.com/ggldy3gs/?channel=brand",
       "button_label": "Play Game"
     }
+  },
+  {
+    "id": "1577077433197404161",
+    "config_version": 2,
+    "starts_at": "2026-12-11T16:05:00+00:00",
+    "expires_at": "2026-12-21T07:59:00+00:00",
+    "features": [
+      15
+    ],
+    "application": {
+      "link": "https://www.disneyplushuluhbomaxbundle.com/",
+      "id": "545364944258990091",
+      "name": "Discord"
+    },
+    "assets": {
+      "hero": "quests/1577077433197404161/1580365800370606132.jpg",
+      "quest_bar_hero_blurhash": "1WkKDILAmoiYaHd5donwmQufuQ==",
+      "quest_bar_hero": "quests/1577077433197404161/1580365740517621870.jpg",
+      "quest_bar_hero_video": "quests/1577077433197404161/1580629081374859474_720.mp4",
+      "game_tile": "PLACEHOLDER",
+      "logotype": "PLACEHOLDER",
+      "game_tile_light": "quests/1577077433197404161/1580365430135066847.png",
+      "game_tile_dark": "quests/1577077433197404161/1580365430239797258.png",
+      "logotype_light": "quests/1577077433197404161/1580365430135066847.png",
+      "logotype_dark": "quests/1577077433197404161/1580365430239797258.png"
+    },
+    "colors": {
+      "primary": "#4752C4",
+      "secondary": "#000000"
+    },
+    "messages": {
+      "quest_name": "Hulu, Disney+, HBO Max Bundle",
+      "game_title": "The best in entertainment in one bundle.",
+      "game_publisher": "Hulu"
+    },
+    "task_config_v2": {
+      "tasks": {
+        "WATCH_VIDEO": {
+          "type": "WATCH_VIDEO",
+          "target": 29,
+          "assets": {
+            "video": {
+              "url": "quests/1577077433197404161/1580364634748358848_1080.mp4",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1577077433197404161/1580365337352740924.png"
+            },
+            "video_low_res": {
+              "url": "quests/1577077433197404161/1580364634748358848_720.mp4",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1577077433197404161/1580365337352740924.png"
+            },
+            "video_hls": {
+              "url": "quests/1577077433197404161/1580364634748358848.m3u8",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1577077433197404161/1580365337352740924.png"
+            }
+          },
+          "messages": {
+            "video_title": "PLACEHOLDER"
+          }
+        },
+        "WATCH_VIDEO_ON_MOBILE": {
+          "type": "WATCH_VIDEO_ON_MOBILE",
+          "target": 29,
+          "assets": {
+            "video": {
+              "url": "quests/1577077433197404161/1580364634303631410_1080.mp4",
+              "width": 1080,
+              "height": 1920,
+              "thumbnail": "quests/1577077433197404161/1580365337352740924.png"
+            },
+            "video_low_res": {
+              "url": "quests/1577077433197404161/1580364634303631410_720.mp4",
+              "width": 1080,
+              "height": 1920,
+              "thumbnail": "quests/1577077433197404161/1580365337352740924.png"
+            },
+            "video_hls": {
+              "url": "quests/1577077433197404161/1580364634303631410.m3u8",
+              "width": 1080,
+              "height": 1920,
+              "thumbnail": "quests/1577077433197404161/1580365337352740924.png"
+            }
+          },
+          "messages": {
+            "video_title": "PLACEHOLDER"
+          }
+        }
+      },
+      "join_operator": "or"
+    },
+    "rewards_config": {
+      "assignment_method": 1,
+      "rewards": [
+        {
+          "type": 4,
+          "sku_id": "1287881739531976815",
+          "messages": {
+            "name": "200 Orbs",
+            "name_with_article": "200 Orbs",
+            "redemption_instructions_by_platform": {
+              "0": "PLACEHOLDER"
+            }
+          },
+          "orb_quantity": 200,
+          "premium_orb_quantity": null
+        }
+      ],
+      "rewards_expire_at": "2027-01-20T07:59:00+00:00",
+      "platforms": [
+        0
+      ]
+    },
+    "share_policy": "shareable_everywhere",
+    "cta_config": {
+      "link": "https://www.disneyplushuluhbomaxbundle.com/",
+      "button_label": "Watch Now",
+      "subtitle": "The best in entertainment in one bundle."
+    }
+  },
+  {
+    "id": "1572687341787553893",
+    "config_version": 2,
+    "starts_at": "2026-12-11T16:00:00+00:00",
+    "expires_at": "2026-12-18T01:00:00+00:00",
+    "features": [
+      15
+    ],
+    "application": {
+      "link": "https://store.steampowered.com/app/3230960/EXODUS/?utm_source=discord&utm_medium=paid&utm_campaign=wizards_exodus_videogames_all_prd_action_conversions_global_all_en_discord_exodus-tga_quest_play-quest&utm_term=pro_gamers_exodus-tga_play_discord&utm_content=exodus_demo_download_play-quest_a_demo_tga_cutdown_steam",
+      "id": "1579636392680751104",
+      "name": "EXODUS"
+    },
+    "assets": {
+      "hero": "quests/1572687341787553893/1579576880669925456.jpg",
+      "quest_bar_hero_blurhash": "CscFDIIWvHSHh3iAanoGkEom+Q==",
+      "quest_bar_hero": "quests/1572687341787553893/1579576853289631895.jpg",
+      "game_tile": "PLACEHOLDER",
+      "logotype": "PLACEHOLDER",
+      "game_tile_light": "quests/1572687341787553893/1579576052261589213.png",
+      "game_tile_dark": "quests/1572687341787553893/1579576052261589213.png",
+      "logotype_light": "quests/1572687341787553893/1579576058485674096.png",
+      "logotype_dark": "quests/1572687341787553893/1579576058485674096.png"
+    },
+    "colors": {
+      "primary": "#4752C4",
+      "secondary": "#000000"
+    },
+    "messages": {
+      "quest_name": "EXODUS Demo",
+      "game_title": "EXODUS",
+      "game_publisher": "Wizards of the Coast"
+    },
+    "task_config_v2": {
+      "tasks": {
+        "PLAY_ON_DESKTOP": {
+          "type": "PLAY_ON_DESKTOP",
+          "target": 900,
+          "applications": [
+            {
+              "id": "1579636392680751104"
+            }
+          ]
+        },
+        "PLAY_ON_XBOX": {
+          "type": "PLAY_ON_XBOX",
+          "target": 900,
+          "applications": [
+            {
+              "id": "1579636392680751104"
+            }
+          ],
+          "external_ids": [
+            "111111111111111111"
+          ]
+        },
+        "PLAY_ON_PLAYSTATION": {
+          "type": "PLAY_ON_PLAYSTATION",
+          "target": 900,
+          "applications": [
+            {
+              "id": "1579636392680751104"
+            }
+          ],
+          "external_ids": [
+            "111111111111111111"
+          ]
+        }
+      },
+      "join_operator": "or"
+    },
+    "rewards_config": {
+      "assignment_method": 1,
+      "rewards": [
+        {
+          "type": 4,
+          "sku_id": "1287881739531976815",
+          "messages": {
+            "name": "700 Orbs",
+            "name_with_article": "700 Orbs",
+            "redemption_instructions_by_platform": {
+              "0": "PLACEHOLDER"
+            }
+          },
+          "orb_quantity": 700,
+          "premium_orb_quantity": null
+        }
+      ],
+      "rewards_expire_at": "2027-01-17T01:00:00+00:00",
+      "platforms": [
+        0
+      ]
+    },
+    "share_policy": "shareable_everywhere",
+    "cta_config": {
+      "link": "https://store.steampowered.com/app/3230960/EXODUS/?utm_source=discord&utm_medium=paid&utm_campaign=wizards_exodus_videogames_all_prd_action_conversions_global_all_en_discord_exodus-tga_quest_play-quest&utm_term=pro_gamers_exodus-tga_play_discord&utm_content=exodus_demo_download_play-quest_a_demo_tga_cutdown_steam",
+      "button_label": "Play Free Now"
+    }
   }
 ]
