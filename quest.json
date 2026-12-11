@@ -41112,5 +41112,176 @@
       "button_label": "Watch Now",
       "subtitle": "Become a winner with up to 85% OFF"
     }
+  },
+  {
+    "id": "1573024454643294419",
+    "config_version": 2,
+    "starts_at": "2026-12-11T04:00:00+00:00",
+    "expires_at": "2027-01-05T01:00:00+00:00",
+    "features": [
+      15
+    ],
+    "application": {
+      "link": "https://store.steampowered.com/curator/33273264-Capcom/",
+      "id": "1456485028350656512",
+      "name": "Resident Evil Requiem"
+    },
+    "assets": {
+      "hero": "quests/1573024454643294419/1578526072197087352.jpg",
+      "quest_bar_hero_blurhash": "nbYFJIjUmLmPlnaHh2c3d3B0CA==",
+      "quest_bar_hero": "quests/1573024454643294419/1578525352060256266.jpg",
+      "game_tile": "PLACEHOLDER",
+      "logotype": "PLACEHOLDER",
+      "game_tile_light": "quests/1573024454643294419/1578524668103757904.png",
+      "game_tile_dark": "quests/1573024454643294419/1578524668103757904.png",
+      "logotype_light": "quests/1573024454643294419/1578524516777197578.png",
+      "logotype_dark": "quests/1573024454643294419/1578524516777197578.png"
+    },
+    "colors": {
+      "primary": "#4752C4",
+      "secondary": "#000000"
+    },
+    "messages": {
+      "quest_name": "Capcom Holiday",
+      "game_title": "Capcom Holiday",
+      "game_publisher": "Capcom"
+    },
+    "task_config_v2": {
+      "tasks": {
+        "PLAY_ON_DESKTOP": {
+          "type": "PLAY_ON_DESKTOP",
+          "target": 900,
+          "applications": [
+            {
+              "id": "1456485028350656512"
+            },
+            {
+              "id": "1448369915462549616"
+            },
+            {
+              "id": "1512292746889662576"
+            },
+            {
+              "id": "1469211090205544458"
+            },
+            {
+              "id": "1129504307851567196"
+            },
+            {
+              "id": "1344912009807794256"
+            },
+            {
+              "id": "1220537550809337856"
+            },
+            {
+              "id": "426526490042302464"
+            },
+            {
+              "id": "1129504324851089498"
+            },
+            {
+              "id": "1286190077340422164"
+            }
+          ]
+        },
+        "PLAY_ON_XBOX": {
+          "type": "PLAY_ON_XBOX",
+          "target": 900,
+          "applications": [
+            {
+              "id": "1456485028350656512"
+            }
+          ],
+          "external_ids": [
+            "1658810016",
+            "1699829016",
+            "1822577333",
+            "1621683201",
+            "1687588412",
+            "2143033449",
+            "2011061477",
+            "2131196662",
+            "838746653",
+            "849613404"
+          ]
+        },
+        "PLAY_ON_PLAYSTATION": {
+          "type": "PLAY_ON_PLAYSTATION",
+          "target": 900,
+          "applications": [
+            {
+              "id": "1456485028350656512"
+            }
+          ],
+          "external_ids": [
+            "CUSA11513_00",
+            "PPSA36563_00",
+            "PPSA09663_00",
+            "PPSA35673_00",
+            "PPSA30803_00",
+            "PPSA26873_00",
+            "PPSA02633_00",
+            "PPSA02530_00",
+            "PPSA18259_00",
+            "CUSA31499_00",
+            "PPSA18302_00",
+            "CUSA11512_00",
+            "PPSA19868_00",
+            "PPSA36562_00",
+            "PPSA07862_00",
+            "CUSA07316_00",
+            "PPSA02632_00",
+            "CUSA07385_00",
+            "NPUB31117_00",
+            "CUSA31497_00",
+            "CUSA09431_00",
+            "PPSA31246_00",
+            "PPSA27836_00",
+            "PPSA24306_00",
+            "CUSA31498_00",
+            "PPSA18301_00",
+            "PPSA36561_00",
+            "PPSA24191_00",
+            "PPSA31247_00",
+            "PPSA18727_00",
+            "PPSA02634_00",
+            "PPSA09664_00",
+            "PPSA09665_00",
+            "PPSA02635_00",
+            "CUSA31500_00",
+            "CUSA11520_00",
+            "CUSA07340_00"
+          ]
+        }
+      },
+      "join_operator": "or"
+    },
+    "rewards_config": {
+      "assignment_method": 1,
+      "rewards": [
+        {
+          "type": 4,
+          "sku_id": "1287881739531976815",
+          "messages": {
+            "name": "700 Orbs",
+            "name_with_article": "700 Orbs",
+            "redemption_instructions_by_platform": {
+              "0": "PLACEHOLDER"
+            }
+          },
+          "orb_quantity": 700,
+          "premium_orb_quantity": null
+        }
+      ],
+      "rewards_expire_at": "2027-02-04T01:00:00+00:00",
+      "platforms": [
+        0
+      ]
+    },
+    "share_policy": "shareable_everywhere",
+    "cta_config": {
+      "link": "https://store.steampowered.com/curator/33273264-Capcom/",
+      "button_label": "Learn More"
+    }
   }
 ]
