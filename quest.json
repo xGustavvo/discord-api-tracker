@@ -41283,5 +41283,126 @@
       "link": "https://store.steampowered.com/curator/33273264-Capcom/",
       "button_label": "Learn More"
     }
+  },
+  {
+    "id": "1580152409630441513",
+    "config_version": 2,
+    "starts_at": "2026-12-11T04:30:00+00:00",
+    "expires_at": "2026-12-26T07:59:00+00:00",
+    "features": [
+      15
+    ],
+    "application": {
+      "link": "https://store.steampowered.com/app/4687500/Crossfire/?utm_source=discord&utm_medium=video-quest&utm_campaign=tga-steam-ua-global&utm_term=core-pc-players",
+      "id": "545364944258990091",
+      "name": "Discord"
+    },
+    "assets": {
+      "hero": "quests/1580152409630441513/1580153064193531944.jpg",
+      "quest_bar_hero_blurhash": "DxgKDIQHmYeJmHd4h322dGBMBw==",
+      "quest_bar_hero": "quests/1580152409630441513/1580152993125236807.jpg",
+      "game_tile": "PLACEHOLDER",
+      "logotype": "PLACEHOLDER",
+      "game_tile_light": "quests/1580152409630441513/1580152835272613968.png",
+      "game_tile_dark": "quests/1580152409630441513/1580152835272613968.png",
+      "logotype_light": "quests/1580152409630441513/1580266001843486750.png",
+      "logotype_dark": "quests/1580152409630441513/1580152887915577384.png"
+    },
+    "colors": {
+      "primary": "#4752C4",
+      "secondary": "#000000"
+    },
+    "messages": {
+      "quest_name": "Crossfire",
+      "game_title": "Crossfire",
+      "game_publisher": "Tencent"
+    },
+    "task_config_v2": {
+      "tasks": {
+        "WATCH_VIDEO": {
+          "type": "WATCH_VIDEO",
+          "target": 121,
+          "assets": {
+            "video": {
+              "url": "quests/1580152409630441513/1580153251569868840_1080.mp4",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1580152409630441513/1580153252773634192.png"
+            },
+            "video_low_res": {
+              "url": "quests/1580152409630441513/1580153251569868840_720.mp4",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1580152409630441513/1580153252773634192.png"
+            },
+            "video_hls": {
+              "url": "quests/1580152409630441513/1580153251569868840.m3u8",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1580152409630441513/1580153252773634192.png"
+            }
+          },
+          "messages": {
+            "video_title": "PLACEHOLDER"
+          }
+        },
+        "WATCH_VIDEO_ON_MOBILE": {
+          "type": "WATCH_VIDEO_ON_MOBILE",
+          "target": 121,
+          "assets": {
+            "video": {
+              "url": "quests/1580152409630441513/1580153251569868840_1080.mp4",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1580152409630441513/1580153252773634192.png"
+            },
+            "video_low_res": {
+              "url": "quests/1580152409630441513/1580153251569868840_720.mp4",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1580152409630441513/1580153252773634192.png"
+            },
+            "video_hls": {
+              "url": "quests/1580152409630441513/1580153251569868840.m3u8",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1580152409630441513/1580153252773634192.png"
+            }
+          },
+          "messages": {
+            "video_title": "PLACEHOLDER"
+          }
+        }
+      },
+      "join_operator": "or"
+    },
+    "rewards_config": {
+      "assignment_method": 1,
+      "rewards": [
+        {
+          "type": 4,
+          "sku_id": "1287881739531976815",
+          "messages": {
+            "name": "200 Orbs",
+            "name_with_article": "200 Orbs",
+            "redemption_instructions_by_platform": {
+              "0": "PLACEHOLDER"
+            }
+          },
+          "orb_quantity": 200,
+          "premium_orb_quantity": null
+        }
+      ],
+      "rewards_expire_at": "2027-01-25T07:59:00+00:00",
+      "platforms": [
+        0
+      ]
+    },
+    "share_policy": "shareable_everywhere",
+    "cta_config": {
+      "link": "https://store.steampowered.com/app/4687500/Crossfire/?utm_source=discord&utm_medium=video-quest&utm_campaign=tga-steam-ua-global&utm_term=core-pc-players",
+      "button_label": "Wishlist Now",
+      "subtitle": "Wishlist Crossfire now on Steam"
+    }
   }
 ]
