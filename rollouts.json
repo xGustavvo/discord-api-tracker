@@ -318,22 +318,18 @@
     "variants": [
       {
         "variant": 0,
-        "from": 10,
-        "to": 20,
+        "from": 0,
+        "to": 5,
         "ranges": [
-          "0 - 500",
-          "1000 - 1750",
-          "2500 - 3250"
+          "0 - 500"
         ]
       },
       {
         "variant": 1,
-        "from": 9.5,
-        "to": 20,
+        "from": 0,
+        "to": 5,
         "ranges": [
-          "500 - 1000",
-          "1750 - 2500",
-          "3750 - 4500"
+          "500 - 1000"
         ]
       }
     ]
@@ -6180,15 +6176,25 @@
     "variants": [
       {
         "variant": 0,
-        "from": 50,
-        "to": 0,
-        "ranges": []
+        "from": 0,
+        "to": 50,
+        "ranges": [
+          "0 - 250",
+          "500 - 1250",
+          "2000 - 3500",
+          "5000 - 7500"
+        ]
       },
       {
         "variant": 1,
-        "from": 50,
-        "to": 0,
-        "ranges": []
+        "from": 0,
+        "to": 50,
+        "ranges": [
+          "250 - 500",
+          "1250 - 2000",
+          "3500 - 5000",
+          "7500 - 10000"
+        ]
       }
     ]
   },
@@ -6584,8 +6590,8 @@
     "variants": [
       {
         "variant": 0,
-        "from": 4,
-        "to": 5,
+        "from": 5,
+        "to": 50,
         "ranges": [
           "0 - 100",
           "200 - 600"
@@ -6593,8 +6599,8 @@
       },
       {
         "variant": 1,
-        "from": 6,
-        "to": 5,
+        "from": 5,
+        "to": 50,
         "ranges": [
           "100 - 200",
           "600 - 1000"
@@ -6639,8 +6645,8 @@
     "variants": [
       {
         "variant": 0,
-        "from": 1,
-        "to": 5,
+        "from": 5,
+        "to": 50,
         "ranges": [
           "0 - 100",
           "200 - 600"
@@ -6648,8 +6654,8 @@
       },
       {
         "variant": 1,
-        "from": 1,
-        "to": 5,
+        "from": 5,
+        "to": 50,
         "ranges": [
           "100 - 200",
           "600 - 1000"
@@ -6716,16 +6722,16 @@
     "variants": [
       {
         "variant": 0,
-        "from": 0,
-        "to": 1,
+        "from": 1,
+        "to": 0,
         "ranges": [
           "100 - 200"
         ]
       },
       {
         "variant": 1,
-        "from": 0,
-        "to": 1,
+        "from": 1,
+        "to": 0,
         "ranges": [
           "0 - 100"
         ]
@@ -6761,16 +6767,16 @@
     "variants": [
       {
         "variant": 0,
-        "from": 0,
-        "to": 1,
+        "from": 1,
+        "to": 25,
         "ranges": [
           "0 - 100"
         ]
       },
       {
         "variant": 1,
-        "from": 0,
-        "to": 1,
+        "from": 1,
+        "to": 25,
         "ranges": [
           "100 - 200"
         ]
@@ -6877,6 +6883,25 @@
         "to": 1.5,
         "ranges": [
           "100 - 250"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-08-forward-age-restricted-destinations",
+    "title": "Forward age restricted destinations",
+    "hash_key": null,
+    "platforms": [
+      "android",
+      "desktop"
+    ],
+    "variants": [
+      {
+        "variant": 1,
+        "from": 30,
+        "to": 100,
+        "ranges": [
+          "0 - 3000"
         ]
       }
     ]
