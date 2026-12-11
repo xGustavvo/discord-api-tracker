@@ -6777,5 +6777,31 @@
         ]
       }
     ]
+  },
+  {
+    "id": "2026-11-copy-refresh-v2",
+    "title": "Copy refresh v2",
+    "hash_key": null,
+    "platforms": [
+      "desktop"
+    ],
+    "variants": [
+      {
+        "variant": 0,
+        "from": 1,
+        "to": 1,
+        "ranges": [
+          "0 - 100"
+        ]
+      },
+      {
+        "variant": 3,
+        "from": 1,
+        "to": 1,
+        "ranges": [
+          "100 - 200"
+        ]
+      }
+    ]
   }
 ]
