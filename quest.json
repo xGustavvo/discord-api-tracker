@@ -41929,5 +41929,110 @@
       "link": "https://store.steampowered.com/app/2399830/ARK_Survival_Ascended/",
       "button_label": "Play Now"
     }
+  },
+  {
+    "id": "1572164075528388738",
+    "config_version": 2,
+    "starts_at": "2026-12-11T19:00:00+00:00",
+    "expires_at": "2026-12-26T01:00:00+00:00",
+    "features": [
+      15
+    ],
+    "application": {
+      "link": "https://pathofexile2.com/fullrelease?utm_source=discord&utm_type=ad&utm_placement=quest&utm_market=global&utm_content=quest&utm_campaign=release",
+      "id": "1328876348361412619",
+      "name": "Path of Exile 2"
+    },
+    "assets": {
+      "hero": "quests/1572164075528388738/1580475628556394516.jpg",
+      "quest_bar_hero_blurhash": "yfcFDIA3ZXp9dndwmYQIcIwEpw==",
+      "quest_bar_hero": "quests/1572164075528388738/1580475584046174260.jpg",
+      "game_tile": "PLACEHOLDER",
+      "logotype": "PLACEHOLDER",
+      "game_tile_light": "quests/1572164075528388738/1580475503008022648.png",
+      "game_tile_dark": "quests/1572164075528388738/1580475503008022648.png",
+      "logotype_light": "quests/1572164075528388738/1580475546461151332.png",
+      "logotype_dark": "quests/1572164075528388738/1580475546461151332.png"
+    },
+    "colors": {
+      "primary": "#4752C4",
+      "secondary": "#000000"
+    },
+    "messages": {
+      "quest_name": "Path of Exile 2",
+      "game_title": "Path of Exile 2",
+      "game_publisher": "Grinding Gear Games"
+    },
+    "task_config_v2": {
+      "tasks": {
+        "PLAY_ON_DESKTOP": {
+          "type": "PLAY_ON_DESKTOP",
+          "target": 900,
+          "applications": [
+            {
+              "id": "1328876348361412619"
+            }
+          ]
+        },
+        "PLAY_ON_XBOX": {
+          "type": "PLAY_ON_XBOX",
+          "target": 900,
+          "applications": [
+            {
+              "id": "1328876348361412619"
+            }
+          ],
+          "external_ids": [
+            "1651188120"
+          ]
+        },
+        "PLAY_ON_PLAYSTATION": {
+          "type": "PLAY_ON_PLAYSTATION",
+          "target": 900,
+          "applications": [
+            {
+              "id": "1328876348361412619"
+            }
+          ],
+          "external_ids": [
+            "PPSA22040_00",
+            "PPSA23975_00",
+            "PPSA23974_00",
+            "PPSA22041_00"
+          ]
+        }
+      },
+      "join_operator": "or"
+    },
+    "rewards_config": {
+      "assignment_method": 1,
+      "rewards": [
+        {
+          "type": 3,
+          "sku_id": "1580373552589185094",
+          "asset": "quests/1572164075528388738/1580375770302521464.mp4",
+          "asset_video": null,
+          "messages": {
+            "name": "Exclusive Saviour Avatar",
+            "name_with_article": "an Exclusive Saviour Avatar",
+            "redemption_instructions_by_platform": {
+              "0": "PLACEHOLDER"
+            }
+          },
+          "expires_at": "2027-02-25T01:00:00+00:00",
+          "expires_at_premium": null,
+          "expiration_mode": 3
+        }
+      ],
+      "rewards_expire_at": "2027-01-25T01:00:00+00:00",
+      "platforms": [
+        0
+      ]
+    },
+    "share_policy": "shareable_everywhere",
+    "cta_config": {
+      "link": "https://pathofexile2.com/fullrelease?utm_source=discord&utm_type=ad&utm_placement=quest&utm_market=global&utm_content=quest&utm_campaign=release",
+      "button_label": "Play Now"
+    }
   }
 ]
