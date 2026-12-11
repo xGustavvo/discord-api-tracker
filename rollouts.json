@@ -6295,16 +6295,16 @@
     "variants": [
       {
         "variant": 0,
-        "from": 0,
-        "to": 2.5,
+        "from": 2.5,
+        "to": 15,
         "ranges": [
           "0 - 250"
         ]
       },
       {
         "variant": 1,
-        "from": 0,
-        "to": 2.5,
+        "from": 2.5,
+        "to": 15,
         "ranges": [
           "250 - 500"
         ]
@@ -6825,6 +6825,58 @@
         "to": 5,
         "ranges": [
           "500 - 1000"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-12-krisp-bf16-sgemv",
+    "title": "Krisp bf16 sgemv",
+    "hash_key": null,
+    "platforms": [
+      "desktop"
+    ],
+    "variants": [
+      {
+        "variant": 0,
+        "from": 0,
+        "to": 15,
+        "ranges": [
+          "0 - 1500"
+        ]
+      },
+      {
+        "variant": 1,
+        "from": 0,
+        "to": 15,
+        "ranges": [
+          "1500 - 3000"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-11-mobile-quest-bar-closed-state",
+    "title": "Mobile quest bar closed state",
+    "hash_key": null,
+    "platforms": [
+      "android"
+    ],
+    "variants": [
+      {
+        "variant": 0,
+        "from": 0,
+        "to": 1,
+        "ranges": [
+          "0 - 100"
+        ]
+      },
+      {
+        "variant": 1,
+        "from": 0,
+        "to": 1.5,
+        "ranges": [
+          "100 - 250"
         ]
       }
     ]
