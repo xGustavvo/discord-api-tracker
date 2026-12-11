@@ -1774,14 +1774,13 @@
     "title": "Mobile nlp search user flag",
     "hash_key": null,
     "platforms": [
-      "android",
-      "desktop"
+      "android"
     ],
     "variants": [
       {
         "variant": 1,
-        "from": 0,
-        "to": 100,
+        "from": 100,
+        "to": 0,
         "ranges": [
           "0 - 10000"
         ]
@@ -6800,6 +6799,32 @@
         "to": 1,
         "ranges": [
           "100 - 200"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-12-steam-streaming-audio-device-warning",
+    "title": "Steam streaming audio device warning",
+    "hash_key": null,
+    "platforms": [
+      "desktop"
+    ],
+    "variants": [
+      {
+        "variant": 0,
+        "from": 0,
+        "to": 5,
+        "ranges": [
+          "0 - 500"
+        ]
+      },
+      {
+        "variant": 1,
+        "from": 0,
+        "to": 5,
+        "ranges": [
+          "500 - 1000"
         ]
       }
     ]
