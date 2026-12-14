@@ -6924,5 +6924,29 @@
         ]
       }
     ]
+  },
+  {
+    "id": "2026-11-clips-live-ranking",
+    "title": "Clips live ranking",
+    "hash_key": null,
+    "platforms": [],
+    "variants": [
+      {
+        "variant": 0,
+        "from": 0,
+        "to": 1,
+        "ranges": [
+          "0 - 100"
+        ]
+      },
+      {
+        "variant": 1,
+        "from": 0,
+        "to": 9,
+        "ranges": [
+          "100 - 1000"
+        ]
+      }
+    ]
   }
 ]
