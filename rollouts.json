@@ -4472,25 +4472,20 @@
     "id": "2026-10-media-viewer-improvements",
     "title": "Media viewer improvements",
     "hash_key": null,
-    "platforms": [
-      "android",
-      "desktop"
-    ],
+    "platforms": [],
     "variants": [
       {
         "variant": 0,
-        "from": 50,
-        "to": 25,
-        "ranges": [
-          "0 - 2500"
-        ]
+        "from": 25,
+        "to": 0,
+        "ranges": []
       },
       {
         "variant": 1,
-        "from": 0,
-        "to": 25,
+        "from": 25,
+        "to": 100,
         "ranges": [
-          "2500 - 5000"
+          "0 - 10000"
         ]
       }
     ]
@@ -6908,6 +6903,24 @@
         "to": 100,
         "ranges": [
           "0 - 3000"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-11-holiday-ringtone",
+    "title": "Holiday ringtone",
+    "hash_key": null,
+    "platforms": [
+      "desktop"
+    ],
+    "variants": [
+      {
+        "variant": 1,
+        "from": 0,
+        "to": 100,
+        "ranges": [
+          "0 - 10000"
         ]
       }
     ]
