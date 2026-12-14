@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "blog",
-  "generated_at": "2026-12-08T17:50:00.743Z",
-  "total": 111,
+  "generated_at": "2026-12-14T18:01:51.057Z",
+  "total": 112,
   "articles": [
     {
       "id": "a-cornucopia-of-updates-make-discord-on-desktop-fresher-than-a-crisp-fall-breeze",
@@ -363,6 +363,19 @@
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/683a385e31ae16bd173ee8d9_image2.png",
       "article_hash": "6f62e3874c17c10438749ad97f8a2ce8963ef2fea6b5eb0fcdb84bcf339e404b",
       "notification_hash": "e74d33dc67f40f5f0fd638e9f72980e67dfac71b3c539bb770c6372d930c1261"
+    },
+    {
+      "id": "discord-patch-notes-december-14-2026",
+      "title": "Discord Patch Notes: December 14, 2026",
+      "url": "https://discord.com/blog/discord-patch-notes-december-14-2026",
+      "locale": "en-us",
+      "created_at": "2026-12-14T00:00:00.000Z",
+      "updated_at": "2026-12-14T00:00:00.000Z",
+      "published_at": "2026-12-14T00:00:00.000Z",
+      "body_hash": "80e4eb72ba7f381bceae2ab62e984e8e8e07218c89b2ca72d222b62294a18730",
+      "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/683a385e31ae16bd173ee8d9_image2.png",
+      "article_hash": "4cdc87416c8cd5049265cb69b2ce285b11f8475da909b90a8de08b226a0f2138",
+      "notification_hash": "deba728a21b9c042cbdddff7f4b969bff73ce0c5f3a972e1c1aeff84340bcd2d"
     },
     {
       "id": "discord-patch-notes-december-8-2025",
