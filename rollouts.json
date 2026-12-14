@@ -3785,26 +3785,19 @@
     "id": "2026-11-screen-share-dtx",
     "title": "Screen share dtx",
     "hash_key": null,
-    "platforms": [
-      "android",
-      "desktop"
-    ],
+    "platforms": [],
     "variants": [
       {
         "variant": 0,
-        "from": 0,
-        "to": 10,
-        "ranges": [
-          "0 - 1000"
-        ]
+        "from": 10,
+        "to": 0,
+        "ranges": []
       },
       {
         "variant": 1,
-        "from": 0,
-        "to": 10,
-        "ranges": [
-          "1000 - 2000"
-        ]
+        "from": 10,
+        "to": 0,
+        "ranges": []
       }
     ]
   },
@@ -4167,28 +4160,19 @@
     "id": "2026-10-game-profiles-server-preview",
     "title": "Game profiles server preview",
     "hash_key": null,
-    "platforms": [
-      "android",
-      "desktop"
-    ],
+    "platforms": [],
     "variants": [
       {
         "variant": 0,
-        "from": 10,
-        "to": 50,
-        "ranges": [
-          "0 - 1000",
-          "2000 - 6000"
-        ]
+        "from": 50,
+        "to": 0,
+        "ranges": []
       },
       {
         "variant": 1,
-        "from": 10,
-        "to": 50,
-        "ranges": [
-          "1000 - 2000",
-          "6000 - 10000"
-        ]
+        "from": 50,
+        "to": 0,
+        "ranges": []
       }
     ]
   },
@@ -6711,19 +6695,19 @@
     ],
     "variants": [
       {
+        "variant": 1,
+        "from": 0,
+        "to": 0.25,
+        "ranges": [
+          "0 - 25"
+        ]
+      },
+      {
         "variant": 0,
         "from": 1,
         "to": 0,
         "ranges": [
           "100 - 200"
-        ]
-      },
-      {
-        "variant": 1,
-        "from": 1,
-        "to": 0,
-        "ranges": [
-          "0 - 100"
         ]
       }
     ]
@@ -6954,10 +6938,10 @@
     "variants": [
       {
         "variant": 1,
-        "from": 0,
-        "to": 1,
+        "from": 3,
+        "to": 5,
         "ranges": [
-          "0 - 100"
+          "0 - 500"
         ]
       }
     ]
@@ -6986,6 +6970,100 @@
           "1500 - 3000",
           "4000 - 5000",
           "7500 - 10000"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-11-shop-pdp-similar-items",
+    "title": "Shop pdp similar items",
+    "hash_key": null,
+    "platforms": [
+      "desktop"
+    ],
+    "variants": [
+      {
+        "variant": 0,
+        "from": 5,
+        "to": 10,
+        "ranges": [
+          "0 - 500",
+          "1000 - 1500"
+        ]
+      },
+      {
+        "variant": 1,
+        "from": 5,
+        "to": 10,
+        "ranges": [
+          "500 - 1000",
+          "1500 - 2000"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-12-screen-share-dtx-av-sync",
+    "title": "Screen share dtx av sync",
+    "hash_key": null,
+    "platforms": [],
+    "variants": [
+      {
+        "variant": 0,
+        "from": 0,
+        "to": 5,
+        "ranges": [
+          "0 - 500"
+        ]
+      },
+      {
+        "variant": 1,
+        "from": 0,
+        "to": 5,
+        "ranges": [
+          "500 - 1000"
+        ]
+      },
+      {
+        "variant": 2,
+        "from": 0,
+        "to": 5,
+        "ranges": [
+          "1000 - 1500"
+        ]
+      },
+      {
+        "variant": 3,
+        "from": 0,
+        "to": 5,
+        "ranges": [
+          "1500 - 2000"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-10-dm-gift-back-button",
+    "title": "Dm gift back button",
+    "hash_key": null,
+    "platforms": [
+      "desktop"
+    ],
+    "variants": [
+      {
+        "variant": 0,
+        "from": 0,
+        "to": 50,
+        "ranges": [
+          "0 - 5000"
+        ]
+      },
+      {
+        "variant": 1,
+        "from": 0,
+        "to": 50,
+        "ranges": [
+          "5000 - 10000"
         ]
       }
     ]
