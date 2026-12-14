@@ -5,31 +5,43 @@
     "2b4f947c43gg": {
       "message_id": "1581982786276032543",
       "name": "Tax Calculation Service",
-      "status": "degraded_performance",
+      "status": "operational",
       "history": [
         {
           "status": "degraded_performance",
           "label": "Degraded Performance",
           "at": "2026-12-14T02:34:08.598-08:00",
           "description": ""
+        },
+        {
+          "status": "operational",
+          "label": "Operational",
+          "at": "2026-12-14T03:02:02.150-08:00",
+          "description": ""
         }
       ],
-      "updated_at": "2026-12-14T10:34:48.225Z"
+      "updated_at": "2026-12-14T11:03:16.550Z"
     },
     "ghlgk5p8wyt7": {
       "message_id": "1581982787425013801",
       "name": "Third-party",
-      "status": "degraded_performance",
+      "status": "operational",
       "history": [
         {
           "status": "degraded_performance",
           "label": "Degraded Performance",
           "at": "2023-12-13T14:43:56.878-08:00",
           "description": ""
+        },
+        {
+          "status": "operational",
+          "label": "Operational",
+          "at": "2023-12-13T14:43:56.878-08:00",
+          "description": ""
         }
       ],
-      "updated_at": "2026-12-14T10:34:48.440Z"
+      "updated_at": "2026-12-14T11:03:16.817Z"
     }
   },
-  "updated_at": "2026-12-14T10:34:49.253Z"
+  "updated_at": "2026-12-14T11:03:17.847Z"
 }
