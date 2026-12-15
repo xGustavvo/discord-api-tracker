@@ -6526,17 +6526,14 @@
     "id": "2026-10-clips-drag-and-drop",
     "title": "Clips drag and drop",
     "hash_key": null,
-    "platforms": [
-      "android",
-      "desktop"
-    ],
+    "platforms": [],
     "variants": [
       {
         "variant": 1,
-        "from": 0,
-        "to": 30,
+        "from": 30,
+        "to": 50,
         "ranges": [
-          "0 - 3000"
+          "0 - 5000"
         ]
       }
     ]
@@ -6682,19 +6679,20 @@
     ],
     "variants": [
       {
-        "variant": 1,
+        "variant": 0,
         "from": 0,
-        "to": 0.25,
+        "to": 1,
         "ranges": [
-          "0 - 25"
+          "0 - 50",
+          "100 - 150"
         ]
       },
       {
-        "variant": 0,
-        "from": 1,
-        "to": 0,
+        "variant": 1,
+        "from": 0.25,
+        "to": 0.5,
         "ranges": [
-          "100 - 200"
+          "50 - 100"
         ]
       }
     ]
