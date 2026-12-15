@@ -5361,27 +5361,22 @@
     "id": "2026-10-badges-unread-state",
     "title": "Badges unread state",
     "hash_key": null,
-    "platforms": [
-      "android",
-      "desktop"
-    ],
+    "platforms": [],
     "variants": [
       {
         "variant": 0,
-        "from": 5,
-        "to": 50,
+        "from": 0,
+        "to": 5,
         "ranges": [
-          "0 - 500",
-          "1000 - 5500"
+          "0 - 500"
         ]
       },
       {
         "variant": 1,
-        "from": 5,
-        "to": 50,
+        "from": 0,
+        "to": 5,
         "ranges": [
-          "500 - 1000",
-          "5500 - 10000"
+          "500 - 1000"
         ]
       }
     ]
@@ -7237,18 +7232,46 @@
     "variants": [
       {
         "variant": 0,
-        "from": 0,
-        "to": 0.25,
+        "from": 0.25,
+        "to": 0.5,
         "ranges": [
-          "0 - 25"
+          "0 - 25",
+          "500 - 525"
+        ]
+      },
+      {
+        "variant": 1,
+        "from": 4.75,
+        "to": 9.5,
+        "ranges": [
+          "25 - 500",
+          "525 - 1000"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-11-mobile-voice-message-playback-speed",
+    "title": "Mobile voice message playback speed",
+    "hash_key": null,
+    "platforms": [],
+    "variants": [
+      {
+        "variant": 0,
+        "from": 0,
+        "to": 50,
+        "ranges": [
+          "0 - 500",
+          "1000 - 5500"
         ]
       },
       {
         "variant": 1,
         "from": 0,
-        "to": 4.75,
+        "to": 50,
         "ranges": [
-          "25 - 500"
+          "500 - 1000",
+          "5500 - 10000"
         ]
       }
     ]
