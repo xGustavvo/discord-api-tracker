@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "supportAds",
-  "generated_at": "2026-12-12T23:04:07.695Z",
-  "total": 9,
+  "generated_at": "2026-12-15T21:04:47.132Z",
+  "total": 10,
   "articles": [
     {
       "id": "45248922458007",
@@ -55,6 +55,19 @@
       "thumbnail_url": null,
       "article_hash": "d14c33bcbfa4862a58d7f2869846cb6455cb88359b865f8aacb8e3a43e4cbc67",
       "notification_hash": "dfe8d94adf0ac00988295be4bb07113c42b1cc638c8062d9f77d9d4351519905"
+    },
+    {
+      "id": "45249713981719",
+      "title": "Targeting",
+      "url": "https://support-ads.discord.com/hc/en-us/articles/45249713981719-Targeting",
+      "locale": "en-us",
+      "created_at": "2026-11-23T18:55:23Z",
+      "updated_at": "2026-12-15T20:56:42Z",
+      "published_at": null,
+      "body_hash": "4d9fe5af66a5459420cc58c13d1f5ca5dce45b0946d4c8b32d8e90d938ba30ef",
+      "thumbnail_url": null,
+      "article_hash": "3728a499383e7f92a713e086443af22d48f5aa659fbe57abb7a6e287b0a76abe",
+      "notification_hash": "0e99da59aeca133f34c39805aeabe93d86dff1178ad93ed063e53778f7cf9c04"
     },
     {
       "id": "45251750822807",
