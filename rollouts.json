@@ -6892,20 +6892,22 @@
     "variants": [
       {
         "variant": 0,
-        "from": 1,
-        "to": 3,
+        "from": 3,
+        "to": 5,
         "ranges": [
           "0 - 100",
-          "1000 - 1200"
+          "1000 - 1200",
+          "3000 - 3200"
         ]
       },
       {
         "variant": 1,
-        "from": 9,
-        "to": 27,
+        "from": 27,
+        "to": 45,
         "ranges": [
           "100 - 1000",
-          "1200 - 3000"
+          "1200 - 3000",
+          "3200 - 5000"
         ]
       }
     ]
@@ -7277,6 +7279,30 @@
         "ranges": [
           "500 - 1000",
           "5500 - 10000"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-12-eea-uk-immediate-delivery-checkbox",
+    "title": "Eea uk immediate delivery checkbox",
+    "hash_key": null,
+    "platforms": [],
+    "variants": [
+      {
+        "variant": 0,
+        "from": 0,
+        "to": 25,
+        "ranges": [
+          "0 - 2500"
+        ]
+      },
+      {
+        "variant": 1,
+        "from": 0,
+        "to": 25,
+        "ranges": [
+          "2500 - 5000"
         ]
       }
     ]
