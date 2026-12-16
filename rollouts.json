@@ -4347,27 +4347,20 @@
     "id": "2026-10-profile-read-state",
     "title": "Profile read state",
     "hash_key": null,
-    "platforms": [
-      "android",
-      "desktop"
-    ],
+    "platforms": [],
     "variants": [
       {
         "variant": 0,
-        "from": 5,
-        "to": 50,
-        "ranges": [
-          "0 - 500",
-          "1000 - 5500"
-        ]
+        "from": 50,
+        "to": 0,
+        "ranges": []
       },
       {
         "variant": 1,
-        "from": 5,
-        "to": 50,
+        "from": 50,
+        "to": 100,
         "ranges": [
-          "500 - 1000",
-          "5500 - 10000"
+          "0 - 10000"
         ]
       }
     ]
@@ -7109,20 +7102,18 @@
     "variants": [
       {
         "variant": 0,
-        "from": 5,
-        "to": 50,
+        "from": 50,
+        "to": 5,
         "ranges": [
-          "0 - 500",
-          "1000 - 5500"
+          "0 - 500"
         ]
       },
       {
         "variant": 1,
-        "from": 5,
-        "to": 50,
+        "from": 50,
+        "to": 5,
         "ranges": [
-          "500 - 1000",
-          "5500 - 10000"
+          "500 - 1000"
         ]
       }
     ]
@@ -7236,26 +7227,28 @@
     "variants": [
       {
         "variant": 0,
-        "from": 2.5,
-        "to": 3.75,
+        "from": 3.75,
+        "to": 5,
         "ranges": [
           "0 - 25",
           "500 - 525",
           "1000 - 1100",
           "2500 - 2600",
-          "5000 - 5125"
+          "5000 - 5125",
+          "7500 - 7625"
         ]
       },
       {
         "variant": 1,
-        "from": 47.5,
-        "to": 71.25,
+        "from": 71.25,
+        "to": 95,
         "ranges": [
           "25 - 500",
           "525 - 1000",
           "1100 - 2500",
           "2600 - 5000",
-          "5125 - 7500"
+          "5125 - 7500",
+          "7625 - 10000"
         ]
       }
     ]
@@ -7302,6 +7295,30 @@
         "to": 25,
         "ranges": [
           "2500 - 5000"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-12-amp-up-your-profile-negative-test",
+    "title": "Amp up your profile negative test",
+    "hash_key": null,
+    "platforms": [],
+    "variants": [
+      {
+        "variant": 0,
+        "from": 0,
+        "to": 1,
+        "ranges": [
+          "0 - 100"
+        ]
+      },
+      {
+        "variant": 1,
+        "from": 0,
+        "to": 1,
+        "ranges": [
+          "100 - 200"
         ]
       }
     ]
