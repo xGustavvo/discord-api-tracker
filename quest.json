@@ -43966,5 +43966,230 @@
       "link": "https://store.steampowered.com/developer/capcom",
       "button_label": "Buy Now"
     }
+  },
+  {
+    "id": "1580333474475409611",
+    "config_version": 2,
+    "starts_at": "2026-12-17T19:00:00+00:00",
+    "expires_at": "2027-01-01T01:00:00+00:00",
+    "features": [
+      15
+    ],
+    "application": {
+      "link": "https://ad.doubleclick.net/ddm/trackclk/N880306.3866164DISCORD.COM/B37448383.464624913;dc_trk_aid=659286058;dc_trk_cid=271800084;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1",
+      "id": "1515195453799665706",
+      "name": "Stranger Than Heaven"
+    },
+    "assets": {
+      "hero": "quests/1580333474475409611/1580438191373295720.jpg",
+      "hero_video": "quests/1580333474475409611/1580336282679124181_720.mp4",
+      "quest_bar_hero_blurhash": "EmkGPI53Nbo/xoZrp22/nPe7eA==",
+      "quest_bar_hero": "quests/1580333474475409611/1580438098930696203.jpg",
+      "quest_bar_hero_video": "quests/1580333474475409611/1580715703345094686_720.mp4",
+      "game_tile": "PLACEHOLDER",
+      "logotype": "PLACEHOLDER",
+      "game_tile_light": "quests/1580333474475409611/1580715606733492294.png",
+      "game_tile_dark": "quests/1580333474475409611/1580715606733492294.png",
+      "logotype_light": "quests/1580333474475409611/1580715657698480209.png",
+      "logotype_dark": "quests/1580333474475409611/1580333624681824398.png"
+    },
+    "colors": {
+      "primary": "#4752C4",
+      "secondary": "#000000"
+    },
+    "messages": {
+      "quest_name": "STRANGER THAN HEAVEN Prologue Demo",
+      "game_title": "STRANGER THAN HEAVEN",
+      "game_publisher": "SEGA"
+    },
+    "task_config_v2": {
+      "tasks": {
+        "PLAY_ON_DESKTOP": {
+          "type": "PLAY_ON_DESKTOP",
+          "target": 900,
+          "applications": [
+            {
+              "id": "1515195453799665706"
+            }
+          ]
+        },
+        "PLAY_ON_XBOX": {
+          "type": "PLAY_ON_XBOX",
+          "target": 900,
+          "applications": [
+            {
+              "id": "1515195453799665706"
+            }
+          ],
+          "external_ids": [
+            "2136353927",
+            "2083038530"
+          ]
+        },
+        "PLAY_ON_PLAYSTATION": {
+          "type": "PLAY_ON_PLAYSTATION",
+          "target": 900,
+          "applications": [
+            {
+              "id": "1515195453799665706"
+            }
+          ],
+          "external_ids": [
+            "PPSA34972_00"
+          ]
+        }
+      },
+      "join_operator": "or"
+    },
+    "rewards_config": {
+      "assignment_method": 1,
+      "rewards": [
+        {
+          "type": 4,
+          "sku_id": "1287881739531976815",
+          "messages": {
+            "name": "700 Orbs",
+            "name_with_article": "700 Orbs",
+            "redemption_instructions_by_platform": {
+              "0": "PLACEHOLDER"
+            }
+          },
+          "orb_quantity": 700,
+          "premium_orb_quantity": null
+        }
+      ],
+      "rewards_expire_at": "2027-01-31T01:00:00+00:00",
+      "platforms": [
+        0
+      ]
+    },
+    "share_policy": "shareable_everywhere",
+    "cta_config": {
+      "link": "https://ad.doubleclick.net/ddm/trackclk/N880306.3866164DISCORD.COM/B37448383.464624913;dc_trk_aid=659286058;dc_trk_cid=271800084;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1",
+      "button_label": "Play Free Now"
+    }
+  },
+  {
+    "id": "1582462618285645884",
+    "config_version": 2,
+    "starts_at": "2026-12-17T19:00:00+00:00",
+    "expires_at": "2027-01-01T01:00:00+00:00",
+    "features": [
+      15
+    ],
+    "application": {
+      "link": "https://ad.doubleclick.net/ddm/trackclk/N880306.3866164DISCORD.COM/B37448383.464008363;dc_trk_aid=658941065;dc_trk_cid=271800084;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=$%7BGDPR%7D;gdpr_consent=$%7BGDPR_CONSENT_755%7D;ltd=;dc_tdv=1",
+      "id": "545364944258990091",
+      "name": "Discord"
+    },
+    "assets": {
+      "hero": "quests/1582462618285645884/1582463790803320964.jpg",
+      "hero_video": "quests/1582462618285645884/1582463871657058374_720.mp4",
+      "quest_bar_hero_blurhash": "EmkGPI53Nbo/xoZrp22/nPe7eA==",
+      "quest_bar_hero": "quests/1582462618285645884/1582463526088216596.jpg",
+      "quest_bar_hero_video": "quests/1582462618285645884/1582463654530654310_720.mp4",
+      "game_tile": "PLACEHOLDER",
+      "logotype": "PLACEHOLDER",
+      "game_tile_light": "quests/1582462618285645884/1582463296093561044.png",
+      "game_tile_dark": "quests/1582462618285645884/1582463296093561044.png",
+      "logotype_light": "quests/1582462618285645884/1582463415698333807.png",
+      "logotype_dark": "quests/1582462618285645884/1582463415698333807.png"
+    },
+    "colors": {
+      "primary": "#4752C4",
+      "secondary": "#000000"
+    },
+    "messages": {
+      "quest_name": "STRANGER THAN HEAVEN Prologue Demo Trailer",
+      "game_title": "STRANGER THAN HEAVEN",
+      "game_publisher": "SEGA"
+    },
+    "task_config_v2": {
+      "tasks": {
+        "WATCH_VIDEO": {
+          "type": "WATCH_VIDEO",
+          "target": 55,
+          "assets": {
+            "video": {
+              "url": "quests/1582462618285645884/1582464417436668084_1080.mp4",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1582462618285645884/1582992773710217266.png"
+            },
+            "video_low_res": {
+              "url": "quests/1582462618285645884/1582464417436668084_720.mp4",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1582462618285645884/1582992773710217266.png"
+            },
+            "video_hls": {
+              "url": "quests/1582462618285645884/1582464417436668084.m3u8",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1582462618285645884/1582992773710217266.png"
+            }
+          },
+          "messages": {
+            "video_title": "PLACEHOLDER"
+          }
+        },
+        "WATCH_VIDEO_ON_MOBILE": {
+          "type": "WATCH_VIDEO_ON_MOBILE",
+          "target": 29,
+          "assets": {
+            "video": {
+              "url": "quests/1582462618285645884/1582886014945591386_1080.mp4",
+              "width": 1080,
+              "height": 1920,
+              "thumbnail": "quests/1582462618285645884/1583173766798909704.png"
+            },
+            "video_low_res": {
+              "url": "quests/1582462618285645884/1582886014945591386_720.mp4",
+              "width": 1080,
+              "height": 1920,
+              "thumbnail": "quests/1582462618285645884/1583173766798909704.png"
+            },
+            "video_hls": {
+              "url": "quests/1582462618285645884/1582886014945591386.m3u8",
+              "width": 1080,
+              "height": 1920,
+              "thumbnail": "quests/1582462618285645884/1583173766798909704.png"
+            }
+          },
+          "messages": {
+            "video_title": "PLACEHOLDER"
+          }
+        }
+      },
+      "join_operator": "or"
+    },
+    "rewards_config": {
+      "assignment_method": 1,
+      "rewards": [
+        {
+          "type": 4,
+          "sku_id": "1287881739531976815",
+          "messages": {
+            "name": "200 Orbs",
+            "name_with_article": "200 Orbs",
+            "redemption_instructions_by_platform": {
+              "0": "PLACEHOLDER"
+            }
+          },
+          "orb_quantity": 200,
+          "premium_orb_quantity": null
+        }
+      ],
+      "rewards_expire_at": "2027-01-31T01:00:00+00:00",
+      "platforms": [
+        0
+      ]
+    },
+    "share_policy": "shareable_everywhere",
+    "cta_config": {
+      "link": "https://ad.doubleclick.net/ddm/trackclk/N880306.3866164DISCORD.COM/B37448383.464008363;dc_trk_aid=658941065;dc_trk_cid=271800084;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=$%7BGDPR%7D;gdpr_consent=$%7BGDPR_CONSENT_755%7D;ltd=;dc_tdv=1",
+      "button_label": "Play Free Now",
+      "subtitle": "Play the STRANGER THAN HEAVEN Prologue Demo now"
+    }
   }
 ]
