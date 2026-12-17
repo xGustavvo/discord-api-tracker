@@ -2522,10 +2522,10 @@
     "variants": [
       {
         "variant": 1,
-        "from": 30,
-        "to": 50,
+        "from": 50,
+        "to": 100,
         "ranges": [
-          "0 - 5000"
+          "0 - 10000"
         ]
       }
     ]
@@ -7271,18 +7271,16 @@
     "variants": [
       {
         "variant": 0,
-        "from": 0,
-        "to": 25,
-        "ranges": [
-          "0 - 2500"
-        ]
+        "from": 25,
+        "to": 0,
+        "ranges": []
       },
       {
         "variant": 1,
-        "from": 0,
-        "to": 25,
+        "from": 25,
+        "to": 100,
         "ranges": [
-          "2500 - 5000"
+          "0 - 10000"
         ]
       }
     ]
@@ -7333,6 +7331,48 @@
         "to": 5,
         "ranges": [
           "500 - 1000"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-11-nitro-default-sounds",
+    "title": "Nitro default sounds",
+    "hash_key": null,
+    "platforms": [
+      "desktop"
+    ],
+    "variants": [
+      {
+        "variant": 0,
+        "from": 0,
+        "to": 1.25,
+        "ranges": [
+          "0 - 125"
+        ]
+      },
+      {
+        "variant": 1,
+        "from": 0,
+        "to": 1.25,
+        "ranges": [
+          "125 - 250"
+        ]
+      },
+      {
+        "variant": 2,
+        "from": 0,
+        "to": 1.25,
+        "ranges": [
+          "250 - 375"
+        ]
+      },
+      {
+        "variant": 3,
+        "from": 0,
+        "to": 1.25,
+        "ranges": [
+          "375 - 500"
         ]
       }
     ]
