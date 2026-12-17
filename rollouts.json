@@ -7010,18 +7010,18 @@
     "variants": [
       {
         "variant": 0,
-        "from": 5,
-        "to": 15,
+        "from": 15,
+        "to": 50,
         "ranges": [
-          "0 - 1500"
+          "0 - 5000"
         ]
       },
       {
         "variant": 1,
-        "from": 5,
-        "to": 15,
+        "from": 15,
+        "to": 50,
         "ranges": [
-          "5000 - 6500"
+          "5000 - 10000"
         ]
       }
     ]
@@ -7186,20 +7186,22 @@
     "variants": [
       {
         "variant": 0,
-        "from": 1,
-        "to": 10,
+        "from": 10,
+        "to": 25,
         "ranges": [
           "0 - 100",
-          "200 - 1100"
+          "200 - 1100",
+          "2000 - 3500"
         ]
       },
       {
         "variant": 1,
-        "from": 1,
-        "to": 10,
+        "from": 10,
+        "to": 25,
         "ranges": [
           "100 - 200",
-          "1100 - 2000"
+          "1100 - 2000",
+          "3500 - 5000"
         ]
       }
     ]
@@ -7373,6 +7375,38 @@
         "to": 1.25,
         "ranges": [
           "375 - 500"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-12-game-invites-channels-list-view",
+    "title": "Game invites channels list view",
+    "hash_key": null,
+    "platforms": [],
+    "variants": [
+      {
+        "variant": 1,
+        "from": 0,
+        "to": 100,
+        "ranges": [
+          "0 - 10000"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2026-12-call-live-reporting-v1",
+    "title": "Call live reporting v1",
+    "hash_key": null,
+    "platforms": [],
+    "variants": [
+      {
+        "variant": 1,
+        "from": 0,
+        "to": 10,
+        "ranges": [
+          "0 - 1000"
         ]
       }
     ]
