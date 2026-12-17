@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "source": "blog",
+  "id": "how-discord-sheds-the-right-traffic-when-things-go-wrong",
+  "title": "Shed the Load: How Discord Sheds the Right Traffic When Things Go Wrong",
+  "url": "https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong",
+  "locale": "en-us",
+  "created_at": "2026-12-17T00:00:00.000Z",
+  "updated_at": "2026-12-17T00:00:00.000Z",
+  "author": null,
+  "summary": "Not all traffic is equal. Here's how Discord tags every request with a tier and uses tier-aware circuit breakers to shed typing events before chat ever feels it.",
+  "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/68e6d6dab0f1962695135365_2024_10_DiscordBlog_DevandEngineers-1.png",
+  "body": "<p>Discord is down. You’ve been paged, it’s 2 am (bummer, it would be really nice to be asleep). It could be many things:</p><ul role=\"list\"><li>Continuous deployment rolled out a bad change, and the API pods are melting</li><li>A database operation was running, and now the databases are melting</li><li>Some game is <em>really</em> popping off, and a particular shard is melting</li><li>Maybe the datacenter had a power outage, and the servers are melting</li></ul><p>Either way, it’s your job to bring Discord back up.</p><p>You look at graphs (\"Yup, things seem unhappy.\") as your pager continuously beeps next to you.</p><p>Availability is at 80% and dropping. You’re starting to see a thundering herd as traffic gets retried. Most client requests respect backoff headers, but sometimes features are doing something custom that causes millions of Discord clients to retry continuously. Our bot callers (of which we have many) also don't necessarily respect backoffs. Together, this puts more pressure on the system.</p><p>You’ve enabled the fix, but traffic is so unexpectedly wonky (periodic retry storms or one endpoint’s request rate climbing without end) that recovery is taking a while. Services need time to scale up and get healthy, caches need to refill, clients need to start being happy again. But we just have so much traffic that the services keep falling over.</p>",
+  "body_hash": "81d5ca5a3609585e03283431446da1620f505bfed3d1b33489003789dac721b1",
+  "fetched_at": "2026-12-17T19:50:04.007Z",
+  "slug": "how-discord-sheds-the-right-traffic-when-things-go-wrong",
+  "published_at": "2026-12-17T00:00:00.000Z"
+}

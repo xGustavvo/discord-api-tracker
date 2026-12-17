@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "blog",
-  "generated_at": "2026-12-14T18:01:51.057Z",
-  "total": 112,
+  "generated_at": "2026-12-17T19:51:25.698Z",
+  "total": 113,
   "articles": [
     {
       "id": "a-cornucopia-of-updates-make-discord-on-desktop-fresher-than-a-crisp-fall-breeze",
@@ -864,6 +864,19 @@
       "published_at": "2025-04-24T00:00:00.000Z",
       "body_hash": "784908ab282da173770a934dd2e1c72d3e6c58da5bba0528668a93e6ee4bb9db",
       "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/6806ad72843df60c11e54f23_image4.png"
+    },
+    {
+      "id": "how-discord-sheds-the-right-traffic-when-things-go-wrong",
+      "title": "Shed the Load: How Discord Sheds the Right Traffic When Things Go Wrong",
+      "url": "https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong",
+      "locale": "en-us",
+      "created_at": "2026-12-17T00:00:00.000Z",
+      "updated_at": "2026-12-17T00:00:00.000Z",
+      "published_at": "2026-12-17T00:00:00.000Z",
+      "body_hash": "81d5ca5a3609585e03283431446da1620f505bfed3d1b33489003789dac721b1",
+      "thumbnail_url": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/68e6d6dab0f1962695135365_2024_10_DiscordBlog_DevandEngineers-1.png",
+      "article_hash": "5f5741a1e3541b283bbf1fcb9b3d8f2791b0837d5f69fef3bb556b71c44f3659",
+      "notification_hash": "7358fed8745e0639cd3c107ba093a31c216c7282e1c0a981318dd73f5690c589"
     },
     {
       "id": "how-roost-is-advancing-online-safety",
