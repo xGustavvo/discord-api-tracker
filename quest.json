@@ -44864,5 +44864,987 @@
       "link": "https://store.steampowered.com/app/3230960/EXODUS/?utm_source=discord&utm_medium=paid&utm_campaign=wizards_exodus_videogames_all_prd_action_conversions_global_all_en_discord_exodus-tga_quest_play-quest&utm_term=pro_gamers_exodus-tga_play_discord&utm_content=exodus_demo_download_play-quest_a_demo_tga_cutdown_steam",
       "button_label": "Play Free Now"
     }
+  },
+  {
+    "id": "1570910455390666793",
+    "config_version": 2,
+    "starts_at": "2026-12-18T18:00:00+00:00",
+    "expires_at": "2026-12-28T01:00:00+00:00",
+    "features": [
+      15
+    ],
+    "application": {
+      "link": "https://www.roblox.com/games/113450637321433/Build-A-Bakery-Testing?gsrbx=1&ad_name=ECXE4615",
+      "id": "363445589247131668",
+      "name": "Roblox"
+    },
+    "assets": {
+      "hero": "quests/1570910455390666793/1582446734804783216.jpg",
+      "hero_video": "quests/1570910455390666793/1582446832460636251_720.mp4",
+      "quest_bar_hero_blurhash": "GToKGohHpWl/aneHDIr3apc=",
+      "quest_bar_hero": "quests/1570910455390666793/1582446734804783216.jpg",
+      "quest_bar_hero_video": "quests/1570910455390666793/1582446832460636251_720.mp4",
+      "game_tile": "PLACEHOLDER",
+      "logotype": "PLACEHOLDER",
+      "game_tile_light": "quests/1562915304299044884/1562916601886670980.png",
+      "game_tile_dark": "quests/1562915304299044884/1562916601861243000.png",
+      "logotype_light": "quests/1570910455390666793/1582447182827753642.png",
+      "logotype_dark": "quests/1570910455390666793/1582447182827753642.png"
+    },
+    "colors": {
+      "primary": "#4752C4",
+      "secondary": "#000000"
+    },
+    "messages": {
+      "quest_name": "Build a Bakery",
+      "game_title": "Build a Bakery on Roblox",
+      "game_publisher": "ROBLOX"
+    },
+    "task_config_v2": {
+      "tasks": {
+        "PLAY_ON_DESKTOP": {
+          "type": "PLAY_ON_DESKTOP",
+          "target": 900,
+          "applications": [
+            {
+              "id": "363445589247131668"
+            }
+          ]
+        }
+      },
+      "join_operator": "or"
+    },
+    "rewards_config": {
+      "assignment_method": 1,
+      "rewards": [
+        {
+          "type": 4,
+          "sku_id": "1287881739531976815",
+          "messages": {
+            "name": "700 Orbs",
+            "name_with_article": "700 Orbs",
+            "redemption_instructions_by_platform": {
+              "0": "PLACEHOLDER"
+            }
+          },
+          "orb_quantity": 700,
+          "premium_orb_quantity": null
+        }
+      ],
+      "rewards_expire_at": "2027-01-27T01:00:00+00:00",
+      "platforms": [
+        0
+      ]
+    },
+    "share_policy": "shareable_everywhere",
+    "cta_config": {
+      "link": "https://www.roblox.com/games/113450637321433/Build-A-Bakery-Testing?gsrbx=1&ad_name=ECXE4615",
+      "button_label": "Play Now"
+    }
+  },
+  {
+    "id": "1582400868802756688",
+    "config_version": 2,
+    "starts_at": "2026-12-18T18:00:00+00:00",
+    "expires_at": "2027-01-01T01:00:00+00:00",
+    "features": [
+      15
+    ],
+    "application": {
+      "link": "https://invokers.onelink.me/zC3P/8hu3mkru",
+      "id": "1547021075949293579",
+      "name": "Invokers: Titan Legacy"
+    },
+    "assets": {
+      "hero": "quests/1582400868802756688/1582719494655320246.jpg",
+      "hero_video": "quests/1582400868802756688/1582719425629524070.mp4",
+      "quest_bar_hero_blurhash": "UCgKHIQHZ4iKeIeGeIgHdEKiBg==",
+      "quest_bar_hero": "quests/1582400868802756688/1582719361175523368.jpg",
+      "quest_bar_hero_video": "quests/1582400868802756688/1582719425629524070.mp4",
+      "game_tile": "PLACEHOLDER",
+      "logotype": "PLACEHOLDER",
+      "game_tile_light": "quests/1582400868802756688/1582719215557939280.png",
+      "game_tile_dark": "quests/1582400868802756688/1582719215557939280.png",
+      "logotype_light": "quests/1582400868802756688/1582719214500712448.png",
+      "logotype_dark": "quests/1582400868802756688/1582719216904175718.png"
+    },
+    "colors": {
+      "primary": "#4752C4",
+      "secondary": "#000000"
+    },
+    "messages": {
+      "quest_name": "Invokers: Titan Legacy",
+      "game_title": "Invokers: Titan Legacy",
+      "game_publisher": "HitZone"
+    },
+    "task_config_v2": {
+      "tasks": {
+        "PLAY_ON_DESKTOP": {
+          "type": "PLAY_ON_DESKTOP",
+          "target": 900,
+          "applications": [
+            {
+              "id": "1547021075949293579"
+            }
+          ]
+        }
+      },
+      "join_operator": "or"
+    },
+    "rewards_config": {
+      "assignment_method": 1,
+      "rewards": [
+        {
+          "type": 4,
+          "sku_id": "1287881739531976815",
+          "messages": {
+            "name": "700 Orbs",
+            "name_with_article": "700 Orbs",
+            "redemption_instructions_by_platform": {
+              "0": "PLACEHOLDER"
+            }
+          },
+          "orb_quantity": 700,
+          "premium_orb_quantity": null
+        }
+      ],
+      "rewards_expire_at": "2027-01-31T01:00:00+00:00",
+      "platforms": [
+        0
+      ]
+    },
+    "share_policy": "shareable_everywhere",
+    "cta_config": {
+      "link": "https://invokers.onelink.me/zC3P/8hu3mkru",
+      "button_label": "Play Now"
+    }
+  },
+  {
+    "id": "1580244351282585722",
+    "config_version": 2,
+    "starts_at": "2026-12-18T18:00:00+00:00",
+    "expires_at": "2026-12-31T01:00:00+00:00",
+    "features": [
+      15
+    ],
+    "application": {
+      "link": "https://disneydreamlightvalley.com/getnow",
+      "id": "545364944258990091",
+      "name": "Discord"
+    },
+    "assets": {
+      "hero": "quests/1580244351282585722/1580245067820441660.jpg",
+      "hero_video": "quests/1580244351282585722/1580922977304846479_720.mp4",
+      "quest_bar_hero_blurhash": "XxUGDIYHeIpypYeMmoAGgYUGuA==",
+      "quest_bar_hero": "quests/1580244351282585722/1580245149978468403.jpg",
+      "quest_bar_hero_video": "quests/1580244351282585722/1580922841451204690_720.mp4",
+      "game_tile": "PLACEHOLDER",
+      "logotype": "PLACEHOLDER",
+      "game_tile_light": "quests/1580244351282585722/1580244776245264445.png",
+      "game_tile_dark": "quests/1580244351282585722/1580244776245264445.png",
+      "logotype_light": "quests/1580244351282585722/1580244852443054191.png",
+      "logotype_dark": "quests/1580244351282585722/1580244852279476374.png"
+    },
+    "colors": {
+      "primary": "#4752C4",
+      "secondary": "#000000"
+    },
+    "messages": {
+      "quest_name": "Disney Dreamlight Valley",
+      "game_title": "Disney Dreamlight Valley",
+      "game_publisher": "Gameloft"
+    },
+    "task_config_v2": {
+      "tasks": {
+        "WATCH_VIDEO": {
+          "type": "WATCH_VIDEO",
+          "target": 29,
+          "assets": {
+            "video": {
+              "url": "quests/1580244351282585722/1580245573574070393_1080.mp4",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1580244351282585722/1580246082926018801.png"
+            },
+            "video_low_res": {
+              "url": "quests/1580244351282585722/1580245573574070393_720.mp4",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1580244351282585722/1580246082926018801.png"
+            },
+            "video_hls": {
+              "url": "quests/1580244351282585722/1580245573574070393.m3u8",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1580244351282585722/1580246082926018801.png"
+            }
+          },
+          "messages": {
+            "video_title": "PLACEHOLDER"
+          }
+        },
+        "WATCH_VIDEO_ON_MOBILE": {
+          "type": "WATCH_VIDEO_ON_MOBILE",
+          "target": 29,
+          "assets": {
+            "video": {
+              "url": "quests/1580244351282585722/1580245573574070393_1080.mp4",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1580244351282585722/1580246082926018801.png"
+            },
+            "video_low_res": {
+              "url": "quests/1580244351282585722/1580245573574070393_720.mp4",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1580244351282585722/1580246082926018801.png"
+            },
+            "video_hls": {
+              "url": "quests/1580244351282585722/1580245573574070393.m3u8",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1580244351282585722/1580246082926018801.png"
+            }
+          },
+          "messages": {
+            "video_title": "PLACEHOLDER"
+          }
+        }
+      },
+      "join_operator": "or"
+    },
+    "rewards_config": {
+      "assignment_method": 1,
+      "rewards": [
+        {
+          "type": 4,
+          "sku_id": "1287881739531976815",
+          "messages": {
+            "name": "200 Orbs",
+            "name_with_article": "200 Orbs",
+            "redemption_instructions_by_platform": {
+              "0": "PLACEHOLDER"
+            }
+          },
+          "orb_quantity": 200,
+          "premium_orb_quantity": null
+        }
+      ],
+      "rewards_expire_at": "2027-01-30T01:00:00+00:00",
+      "platforms": [
+        0
+      ]
+    },
+    "share_policy": "shareable_everywhere",
+    "cta_config": {
+      "link": "https://disneydreamlightvalley.com/getnow",
+      "button_label": "Buy Now"
+    }
+  },
+  {
+    "id": "1570873395866767361",
+    "config_version": 2,
+    "starts_at": "2026-12-18T18:00:00+00:00",
+    "expires_at": "2026-12-28T01:00:00+00:00",
+    "features": [
+      15
+    ],
+    "application": {
+      "link": "https://www.roblox.com/games/113450637321433/Build-A-Bakery-Testing?gsrbx=1&ad_name=ECXE4615",
+      "id": "363445589247131668",
+      "name": "Roblox"
+    },
+    "assets": {
+      "hero": "quests/1570873395866767361/1582529301092376727.jpg",
+      "hero_video": "quests/1570873395866767361/1582529356905848852_720.mp4",
+      "quest_bar_hero_blurhash": "GToKGohHpWl/aneHDIr3apc=",
+      "quest_bar_hero": "quests/1570873395866767361/1582529301092376727.jpg",
+      "quest_bar_hero_video": "quests/1570873395866767361/1582529363314737243_720.mp4",
+      "game_tile": "PLACEHOLDER",
+      "logotype": "PLACEHOLDER",
+      "game_tile_light": "quests/1555736600657395752/1562927942093381715.png",
+      "game_tile_dark": "quests/1555736600657395752/1562927942059688097.png",
+      "logotype_light": "quests/1570873395866767361/1582529301331583068.png",
+      "logotype_dark": "quests/1570873395866767361/1582529301331583068.png"
+    },
+    "colors": {
+      "primary": "#4752C4",
+      "secondary": "#000000"
+    },
+    "messages": {
+      "quest_name": "Build-A-Bakery",
+      "game_title": "Build-A-Bakery on Roblox",
+      "game_publisher": "ROBLOX"
+    },
+    "task_config_v2": {
+      "tasks": {
+        "PLAY_ON_DESKTOP": {
+          "type": "PLAY_ON_DESKTOP",
+          "target": 900,
+          "applications": [
+            {
+              "id": "363445589247131668"
+            }
+          ]
+        }
+      },
+      "join_operator": "or"
+    },
+    "rewards_config": {
+      "assignment_method": 1,
+      "rewards": [
+        {
+          "type": 4,
+          "sku_id": "1287881739531976815",
+          "messages": {
+            "name": "700 Orbs",
+            "name_with_article": "700 Orbs",
+            "redemption_instructions_by_platform": {
+              "0": "PLACEHOLDER"
+            }
+          },
+          "orb_quantity": 700,
+          "premium_orb_quantity": null
+        }
+      ],
+      "rewards_expire_at": "2027-01-27T01:00:00+00:00",
+      "platforms": [
+        0
+      ]
+    },
+    "share_policy": "shareable_everywhere",
+    "cta_config": {
+      "link": "https://www.roblox.com/games/113450637321433/Build-A-Bakery-Testing?gsrbx=1&ad_name=ECXE4615",
+      "button_label": "Play Now"
+    }
+  },
+  {
+    "id": "1552792451532587018",
+    "config_version": 2,
+    "starts_at": "2026-12-18T18:00:00+00:00",
+    "expires_at": "2027-01-02T07:59:00+00:00",
+    "features": [
+      15
+    ],
+    "application": {
+      "link": "https://www.focusfeatures.com/werwulf",
+      "id": "545364944258990091",
+      "name": "Discord"
+    },
+    "assets": {
+      "hero": "quests/1552792451532587018/1582535028137656490.jpg",
+      "quest_bar_hero_blurhash": "RRgGDIICTleyOHp5hmcDszlAig==",
+      "quest_bar_hero": "quests/1552792451532587018/1582534927486820484.jpg",
+      "quest_bar_hero_video": "quests/1552792451532587018/1582535143774756924_720.mp4",
+      "game_tile": "PLACEHOLDER",
+      "logotype": "PLACEHOLDER",
+      "game_tile_light": "quests/1552792451532587018/1582534973674496030.png",
+      "game_tile_dark": "quests/1552792451532587018/1582534973674496030.png",
+      "logotype_light": "quests/1552792451532587018/1582534914472026293.png",
+      "logotype_dark": "quests/1552792451532587018/1582534913884684338.png"
+    },
+    "colors": {
+      "primary": "#4752C4",
+      "secondary": "#000000"
+    },
+    "messages": {
+      "quest_name": "Werwulf",
+      "game_title": "Only In Theaters Christmas Day",
+      "game_publisher": "Focus Features"
+    },
+    "task_config_v2": {
+      "tasks": {
+        "WATCH_VIDEO": {
+          "type": "WATCH_VIDEO",
+          "target": 14,
+          "assets": {
+            "video": {
+              "url": "quests/1552792451532587018/1582535051999182889_1080.mp4",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1552792451532587018/1582535007942090924.jpg"
+            },
+            "video_low_res": {
+              "url": "quests/1552792451532587018/1582535051999182889_720.mp4",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1552792451532587018/1582535007942090924.jpg"
+            },
+            "video_hls": {
+              "url": "quests/1552792451532587018/1582535051999182889.m3u8",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1552792451532587018/1582535007942090924.jpg"
+            }
+          },
+          "messages": {
+            "video_title": "PLACEHOLDER"
+          }
+        },
+        "WATCH_VIDEO_ON_MOBILE": {
+          "type": "WATCH_VIDEO_ON_MOBILE",
+          "target": 14,
+          "assets": {
+            "video": {
+              "url": "quests/1552792451532587018/1582535063239917608_1080.mp4",
+              "width": 1080,
+              "height": 1920,
+              "thumbnail": "quests/1552792451532587018/1582535007942090924.jpg"
+            },
+            "video_low_res": {
+              "url": "quests/1552792451532587018/1582535063239917608_720.mp4",
+              "width": 1080,
+              "height": 1920,
+              "thumbnail": "quests/1552792451532587018/1582535007942090924.jpg"
+            },
+            "video_hls": {
+              "url": "quests/1552792451532587018/1582535063239917608.m3u8",
+              "width": 1080,
+              "height": 1920,
+              "thumbnail": "quests/1552792451532587018/1582535007942090924.jpg"
+            }
+          },
+          "messages": {
+            "video_title": "PLACEHOLDER"
+          }
+        }
+      },
+      "join_operator": "or"
+    },
+    "rewards_config": {
+      "assignment_method": 1,
+      "rewards": [
+        {
+          "type": 4,
+          "sku_id": "1287881739531976815",
+          "messages": {
+            "name": "200 Orbs",
+            "name_with_article": "200 Orbs",
+            "redemption_instructions_by_platform": {
+              "0": "PLACEHOLDER"
+            }
+          },
+          "orb_quantity": 200,
+          "premium_orb_quantity": null
+        }
+      ],
+      "rewards_expire_at": "2027-02-01T07:59:00+00:00",
+      "platforms": [
+        0
+      ]
+    },
+    "share_policy": "shareable_everywhere",
+    "cta_config": {
+      "link": "https://www.focusfeatures.com/werwulf",
+      "button_label": "Get Tickets",
+      "subtitle": "Only In Theaters Christmas Day"
+    }
+  },
+  {
+    "id": "1570873904874917960",
+    "config_version": 2,
+    "starts_at": "2026-12-18T18:00:00+00:00",
+    "expires_at": "2026-12-28T01:00:00+00:00",
+    "features": [
+      15
+    ],
+    "application": {
+      "link": "https://www.roblox.com/id/games/113450637321433/Build-A-Bakery?gsrbx=1&ad_name=ECXE4615",
+      "id": "363445589247131668",
+      "name": "Roblox"
+    },
+    "assets": {
+      "hero": "quests/1570873904874917960/1582520613375975626.jpg",
+      "hero_video": "quests/1570873904874917960/1582520678198804541_720.mp4",
+      "quest_bar_hero_blurhash": "GToKGohHpWl/aneHDIr3apc=",
+      "quest_bar_hero": "quests/1570873904874917960/1582520613375975626.jpg",
+      "quest_bar_hero_video": "quests/1570873904874917960/1582520685195169832_720.mp4",
+      "game_tile": "PLACEHOLDER",
+      "logotype": "PLACEHOLDER",
+      "game_tile_light": "quests/1555736600657395752/1562927942093381715.png",
+      "game_tile_dark": "quests/1555736600657395752/1562927942059688097.png",
+      "logotype_light": "quests/1570873904874917960/1582520613426298950.png",
+      "logotype_dark": "quests/1570873904874917960/1582520613426298950.png"
+    },
+    "colors": {
+      "primary": "#4752C4",
+      "secondary": "#000000"
+    },
+    "messages": {
+      "quest_name": "Build a Bakery",
+      "game_title": "Build a Bakery on Roblox",
+      "game_publisher": "ROBLOX"
+    },
+    "task_config_v2": {
+      "tasks": {
+        "PLAY_ON_DESKTOP": {
+          "type": "PLAY_ON_DESKTOP",
+          "target": 900,
+          "applications": [
+            {
+              "id": "363445589247131668"
+            }
+          ]
+        }
+      },
+      "join_operator": "or"
+    },
+    "rewards_config": {
+      "assignment_method": 1,
+      "rewards": [
+        {
+          "type": 4,
+          "sku_id": "1287881739531976815",
+          "messages": {
+            "name": "700 Orbs",
+            "name_with_article": "700 Orbs",
+            "redemption_instructions_by_platform": {
+              "0": "PLACEHOLDER"
+            }
+          },
+          "orb_quantity": 700,
+          "premium_orb_quantity": null
+        }
+      ],
+      "rewards_expire_at": "2027-01-27T01:00:00+00:00",
+      "platforms": [
+        0
+      ]
+    },
+    "share_policy": "shareable_everywhere",
+    "cta_config": {
+      "link": "https://www.roblox.com/id/games/113450637321433/Build-A-Bakery?gsrbx=1&ad_name=ECXE4615",
+      "button_label": "Play Now"
+    }
+  },
+  {
+    "id": "1570872939480350801",
+    "config_version": 2,
+    "starts_at": "2026-12-18T18:00:00+00:00",
+    "expires_at": "2026-12-28T01:00:00+00:00",
+    "features": [
+      15
+    ],
+    "application": {
+      "link": " https://www.roblox.com/de/games/113450637321433/Build-A-Bakery?gsrbx=1&ad_name=ECXE4615",
+      "id": "363445589247131668",
+      "name": "Roblox"
+    },
+    "assets": {
+      "hero": "quests/1570872939480350801/1582530139118370927.jpg",
+      "hero_video": "quests/1570872939480350801/1582530243640434969_720.mp4",
+      "quest_bar_hero_blurhash": "GToKGohHpWl/aneHDIr3apc=",
+      "quest_bar_hero": "quests/1570872939480350801/1582530139118370927.jpg",
+      "quest_bar_hero_video": "quests/1570872939480350801/1582530256479326309_720.mp4",
+      "game_tile": "PLACEHOLDER",
+      "logotype": "PLACEHOLDER",
+      "game_tile_light": "quests/1555718124269998120/1559975225859510362.png",
+      "game_tile_dark": "quests/1555718124269998120/1559975225825956042.png",
+      "logotype_light": "quests/1570872939480350801/1582530138342424767.png",
+      "logotype_dark": "quests/1570872939480350801/1582530138342424767.png"
+    },
+    "colors": {
+      "primary": "#4752C4",
+      "secondary": "#000000"
+    },
+    "messages": {
+      "quest_name": "Build a Bakery",
+      "game_title": "Build a Bakery on Roblox",
+      "game_publisher": "ROBLOX"
+    },
+    "task_config_v2": {
+      "tasks": {
+        "PLAY_ON_DESKTOP": {
+          "type": "PLAY_ON_DESKTOP",
+          "target": 900,
+          "applications": [
+            {
+              "id": "363445589247131668"
+            }
+          ]
+        }
+      },
+      "join_operator": "or"
+    },
+    "rewards_config": {
+      "assignment_method": 1,
+      "rewards": [
+        {
+          "type": 4,
+          "sku_id": "1287881739531976815",
+          "messages": {
+            "name": "700 Orbs",
+            "name_with_article": "700 Orbs",
+            "redemption_instructions_by_platform": {
+              "0": "PLACEHOLDER"
+            }
+          },
+          "orb_quantity": 700,
+          "premium_orb_quantity": null
+        }
+      ],
+      "rewards_expire_at": "2027-01-27T01:00:00+00:00",
+      "platforms": [
+        0
+      ]
+    },
+    "share_policy": "shareable_everywhere",
+    "cta_config": {
+      "link": " https://www.roblox.com/de/games/113450637321433/Build-A-Bakery?gsrbx=1&ad_name=ECXE4615",
+      "button_label": "Play Now"
+    }
+  },
+  {
+    "id": "1570873659835424850",
+    "config_version": 2,
+    "starts_at": "2026-12-18T18:00:00+00:00",
+    "expires_at": "2026-12-28T01:00:00+00:00",
+    "features": [
+      15
+    ],
+    "application": {
+      "link": "https://www.roblox.com/pl/games/113450637321433/Build-A-Bakery?gsrbx=1&ad_name=ECXE4615",
+      "id": "363445589247131668",
+      "name": "Roblox"
+    },
+    "assets": {
+      "hero": "quests/1570873659835424850/1582528613754863720.jpg",
+      "hero_video": "quests/1570873659835424850/1582528684273831956_720.mp4",
+      "quest_bar_hero_blurhash": "GToKGohHpWl/aneHDIr3apc=",
+      "quest_bar_hero": "quests/1570873659835424850/1582528613754863720.jpg",
+      "quest_bar_hero_video": "quests/1570873659835424850/1582528677483126915_720.mp4",
+      "game_tile": "PLACEHOLDER",
+      "logotype": "PLACEHOLDER",
+      "game_tile_light": "quests/1555736600657395752/1562927942093381715.png",
+      "game_tile_dark": "quests/1555736600657395752/1562927942059688097.png",
+      "logotype_light": "quests/1570873659835424850/1582528614107324527.png",
+      "logotype_dark": "quests/1570873659835424850/1582528614107324527.png"
+    },
+    "colors": {
+      "primary": "#4752C4",
+      "secondary": "#000000"
+    },
+    "messages": {
+      "quest_name": "Build a Bakery",
+      "game_title": "Build a Bakery on Roblox",
+      "game_publisher": "ROBLOX"
+    },
+    "task_config_v2": {
+      "tasks": {
+        "PLAY_ON_DESKTOP": {
+          "type": "PLAY_ON_DESKTOP",
+          "target": 900,
+          "applications": [
+            {
+              "id": "363445589247131668"
+            }
+          ]
+        }
+      },
+      "join_operator": "or"
+    },
+    "rewards_config": {
+      "assignment_method": 1,
+      "rewards": [
+        {
+          "type": 4,
+          "sku_id": "1287881739531976815",
+          "messages": {
+            "name": "700 Orbs",
+            "name_with_article": "700 Orbs",
+            "redemption_instructions_by_platform": {
+              "0": "PLACEHOLDER"
+            }
+          },
+          "orb_quantity": 700,
+          "premium_orb_quantity": null
+        }
+      ],
+      "rewards_expire_at": "2027-01-27T01:00:00+00:00",
+      "platforms": [
+        0
+      ]
+    },
+    "share_policy": "shareable_everywhere",
+    "cta_config": {
+      "link": "https://www.roblox.com/pl/games/113450637321433/Build-A-Bakery?gsrbx=1&ad_name=ECXE4615",
+      "button_label": "Play Now"
+    }
+  },
+  {
+    "id": "1570873788747354204",
+    "config_version": 2,
+    "starts_at": "2026-12-18T18:00:00+00:00",
+    "expires_at": "2026-12-28T01:00:00+00:00",
+    "features": [
+      15
+    ],
+    "application": {
+      "link": "https://www.roblox.com/es/games/113450637321433/Build-A-Bakery?gsrbx=1&ad_name=ECXE4615",
+      "id": "363445589247131668",
+      "name": "Roblox"
+    },
+    "assets": {
+      "hero": "quests/1570873788747354204/1582525270861021244.jpg",
+      "hero_video": "quests/1570873788747354204/1582525587065544947_720.mp4",
+      "quest_bar_hero_blurhash": "GToKGohHpWl/aneHDIr3apc=",
+      "quest_bar_hero": "quests/1570873788747354204/1582525270861021244.jpg",
+      "quest_bar_hero_video": "quests/1570873788747354204/1582525587065544947_720.mp4",
+      "game_tile": "PLACEHOLDER",
+      "logotype": "PLACEHOLDER",
+      "game_tile_light": "quests/1555736600657395752/1562927942093381715.png",
+      "game_tile_dark": "quests/1555736600657395752/1562927942059688097.png",
+      "logotype_light": "quests/1570873788747354204/1582525270848708689.png",
+      "logotype_dark": "quests/1570873788747354204/1582525270848708689.png"
+    },
+    "colors": {
+      "primary": "#4752C4",
+      "secondary": "#000000"
+    },
+    "messages": {
+      "quest_name": "Build a Bakery",
+      "game_title": "Build a Bakery on Roblox",
+      "game_publisher": "ROBLOX"
+    },
+    "task_config_v2": {
+      "tasks": {
+        "PLAY_ON_DESKTOP": {
+          "type": "PLAY_ON_DESKTOP",
+          "target": 900,
+          "applications": [
+            {
+              "id": "363445589247131668"
+            }
+          ]
+        }
+      },
+      "join_operator": "or"
+    },
+    "rewards_config": {
+      "assignment_method": 1,
+      "rewards": [
+        {
+          "type": 4,
+          "sku_id": "1287881739531976815",
+          "messages": {
+            "name": "700 Orbs",
+            "name_with_article": "700 Orbs",
+            "redemption_instructions_by_platform": {
+              "0": "PLACEHOLDER"
+            }
+          },
+          "orb_quantity": 700,
+          "premium_orb_quantity": null
+        }
+      ],
+      "rewards_expire_at": "2027-01-27T01:00:00+00:00",
+      "platforms": [
+        0
+      ]
+    },
+    "share_policy": "shareable_everywhere",
+    "cta_config": {
+      "link": "https://www.roblox.com/es/games/113450637321433/Build-A-Bakery?gsrbx=1&ad_name=ECXE4615",
+      "button_label": "Play Now"
+    }
+  },
+  {
+    "id": "1557484045179428934",
+    "config_version": 2,
+    "starts_at": "2026-12-18T18:00:00+00:00",
+    "expires_at": "2027-01-02T07:59:00+00:00",
+    "features": [
+      15
+    ],
+    "application": {
+      "link": "https://www.werwulfmovie.ca/",
+      "id": "545364944258990091",
+      "name": "Discord"
+    },
+    "assets": {
+      "hero": "quests/1557484045179428934/1582526116177117234.jpg",
+      "quest_bar_hero_blurhash": "RRgGDIICTleyOHp5hmcDszlAig==",
+      "quest_bar_hero": "quests/1557484045179428934/1582532043198173204.jpg",
+      "quest_bar_hero_video": "quests/1557484045179428934/1582532187687886939_720.mp4",
+      "game_tile": "PLACEHOLDER",
+      "logotype": "PLACEHOLDER",
+      "game_tile_light": "quests/1557484045179428934/1582526095826231509.png",
+      "game_tile_dark": "quests/1557484045179428934/1582526095826231509.png",
+      "logotype_light": "quests/1557484045179428934/1582526279222034472.png",
+      "logotype_dark": "quests/1557484045179428934/1582526279201063065.png"
+    },
+    "colors": {
+      "primary": "#4752C4",
+      "secondary": "#000000"
+    },
+    "messages": {
+      "quest_name": "Werwulf",
+      "game_title": "Only In Theatres Christmas Day",
+      "game_publisher": "Focus Features"
+    },
+    "task_config_v2": {
+      "tasks": {
+        "WATCH_VIDEO": {
+          "type": "WATCH_VIDEO",
+          "target": 14,
+          "assets": {
+            "video": {
+              "url": "quests/1557484045179428934/1582530845586235503_1080.mp4",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1557484045179428934/1582526142341193849.jpg"
+            },
+            "video_low_res": {
+              "url": "quests/1557484045179428934/1582530845586235503_720.mp4",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1557484045179428934/1582526142341193849.jpg"
+            },
+            "video_hls": {
+              "url": "quests/1557484045179428934/1582530845586235503.m3u8",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1557484045179428934/1582526142341193849.jpg"
+            }
+          },
+          "messages": {
+            "video_title": "PLACEHOLDER"
+          }
+        },
+        "WATCH_VIDEO_ON_MOBILE": {
+          "type": "WATCH_VIDEO_ON_MOBILE",
+          "target": 14,
+          "assets": {
+            "video": {
+              "url": "quests/1557484045179428934/1582530900485341244_1080.mp4",
+              "width": 1080,
+              "height": 1920,
+              "thumbnail": "quests/1557484045179428934/1582526142341193849.jpg"
+            },
+            "video_low_res": {
+              "url": "quests/1557484045179428934/1582530900485341244_720.mp4",
+              "width": 1080,
+              "height": 1920,
+              "thumbnail": "quests/1557484045179428934/1582526142341193849.jpg"
+            },
+            "video_hls": {
+              "url": "quests/1557484045179428934/1582530900485341244.m3u8",
+              "width": 1080,
+              "height": 1920,
+              "thumbnail": "quests/1557484045179428934/1582526142341193849.jpg"
+            }
+          },
+          "messages": {
+            "video_title": "PLACEHOLDER"
+          }
+        }
+      },
+      "join_operator": "or"
+    },
+    "rewards_config": {
+      "assignment_method": 1,
+      "rewards": [
+        {
+          "type": 4,
+          "sku_id": "1287881739531976815",
+          "messages": {
+            "name": "200 Orbs",
+            "name_with_article": "200 Orbs",
+            "redemption_instructions_by_platform": {
+              "0": "PLACEHOLDER"
+            }
+          },
+          "orb_quantity": 200,
+          "premium_orb_quantity": null
+        }
+      ],
+      "rewards_expire_at": "2027-02-01T07:59:00+00:00",
+      "platforms": [
+        0
+      ]
+    },
+    "share_policy": "shareable_everywhere",
+    "cta_config": {
+      "link": "https://www.werwulfmovie.ca/",
+      "button_label": "Get Tickets",
+      "subtitle": "Only In Theatres Christmas Day"
+    }
+  },
+  {
+    "id": "1570874015545819318",
+    "config_version": 2,
+    "starts_at": "2026-12-18T18:00:00+00:00",
+    "expires_at": "2026-12-28T01:00:00+00:00",
+    "features": [
+      15
+    ],
+    "application": {
+      "link": "https://www.roblox.com/th/games/113450637321433/Build-A-Bakery?gsrbx=1&ad_name=ECXE4615",
+      "id": "363445589247131668",
+      "name": "Roblox"
+    },
+    "assets": {
+      "hero": "quests/1570874015545819318/1582519771801321562.jpg",
+      "hero_video": "quests/1570874015545819318/1582519857549680700_720.mp4",
+      "quest_bar_hero_blurhash": "GToKGohHpWl/aneHDIr3apc=",
+      "quest_bar_hero": "quests/1570874015545819318/1582519771801321562.jpg",
+      "quest_bar_hero_video": "quests/1570874015545819318/1582519833499664534_720.mp4",
+      "game_tile": "PLACEHOLDER",
+      "logotype": "PLACEHOLDER",
+      "game_tile_light": "quests/1555736600657395752/1562927942093381715.png",
+      "game_tile_dark": "quests/1555736600657395752/1562927942059688097.png",
+      "logotype_light": "quests/1570874015545819318/1582519771633680444.png",
+      "logotype_dark": "quests/1570874015545819318/1582519771633680444.png"
+    },
+    "colors": {
+      "primary": "#4752C4",
+      "secondary": "#000000"
+    },
+    "messages": {
+      "quest_name": "Build a Bakery",
+      "game_title": "Build a Bakery on Roblox",
+      "game_publisher": "ROBLOX"
+    },
+    "task_config_v2": {
+      "tasks": {
+        "PLAY_ON_DESKTOP": {
+          "type": "PLAY_ON_DESKTOP",
+          "target": 900,
+          "applications": [
+            {
+              "id": "363445589247131668"
+            }
+          ]
+        }
+      },
+      "join_operator": "or"
+    },
+    "rewards_config": {
+      "assignment_method": 1,
+      "rewards": [
+        {
+          "type": 4,
+          "sku_id": "1287881739531976815",
+          "messages": {
+            "name": "700 Orbs",
+            "name_with_article": "700 Orbs",
+            "redemption_instructions_by_platform": {
+              "0": "PLACEHOLDER"
+            }
+          },
+          "orb_quantity": 700,
+          "premium_orb_quantity": null
+        }
+      ],
+      "rewards_expire_at": "2027-01-27T01:00:00+00:00",
+      "platforms": [
+        0
+      ]
+    },
+    "share_policy": "shareable_everywhere",
+    "cta_config": {
+      "link": "https://www.roblox.com/th/games/113450637321433/Build-A-Bakery?gsrbx=1&ad_name=ECXE4615",
+      "button_label": "Play Now"
+    }
   }
 ]
