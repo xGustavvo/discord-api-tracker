@@ -44292,5 +44292,126 @@
       "link": "https://twinharbourinteractive.com/games/",
       "button_label": "Install"
     }
+  },
+  {
+    "id": "1579454049328037958",
+    "config_version": 2,
+    "starts_at": "2026-12-18T01:00:00+00:00",
+    "expires_at": "2026-12-31T14:59:00+00:00",
+    "features": [
+      15
+    ],
+    "application": {
+      "link": "https://lostorder.global/?utm_source=discord.com&utm_medium=display&utm_campaign=discord_01",
+      "id": "545364944258990091",
+      "name": "Discord"
+    },
+    "assets": {
+      "hero": "quests/1579454049328037958/1581977248003526737.jpg",
+      "quest_bar_hero_blurhash": "kFgOIooJmFaJdkmIB3qHgGc=",
+      "quest_bar_hero": "quests/1579454049328037958/1581977248003526737.jpg",
+      "game_tile": "PLACEHOLDER",
+      "logotype": "PLACEHOLDER",
+      "game_tile_light": "quests/1579454049328037958/1582325216854413372.jpg",
+      "game_tile_dark": "quests/1579454049328037958/1582325216854413372.jpg",
+      "logotype_light": "quests/1579454049328037958/1581977281478271097.png",
+      "logotype_dark": "quests/1579454049328037958/1581977398507741294.png"
+    },
+    "colors": {
+      "primary": "#4752C4",
+      "secondary": "#000000"
+    },
+    "messages": {
+      "quest_name": "Lost Order",
+      "game_title": "Lost Order",
+      "game_publisher": "Cygames, Inc."
+    },
+    "task_config_v2": {
+      "tasks": {
+        "WATCH_VIDEO": {
+          "type": "WATCH_VIDEO",
+          "target": 148,
+          "assets": {
+            "video": {
+              "url": "quests/1579454049328037958/1581977688397189150_1080.mp4",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1579454049328037958/1581977248062509087.png"
+            },
+            "video_low_res": {
+              "url": "quests/1579454049328037958/1581977688397189150_720.mp4",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1579454049328037958/1581977248062509087.png"
+            },
+            "video_hls": {
+              "url": "quests/1579454049328037958/1581977688397189150.m3u8",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1579454049328037958/1581977248062509087.png"
+            }
+          },
+          "messages": {
+            "video_title": "PLACEHOLDER"
+          }
+        },
+        "WATCH_VIDEO_ON_MOBILE": {
+          "type": "WATCH_VIDEO_ON_MOBILE",
+          "target": 148,
+          "assets": {
+            "video": {
+              "url": "quests/1579454049328037958/1581977688397189150_1080.mp4",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1579454049328037958/1581977248062509087.png"
+            },
+            "video_low_res": {
+              "url": "quests/1579454049328037958/1581977688397189150_720.mp4",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1579454049328037958/1581977248062509087.png"
+            },
+            "video_hls": {
+              "url": "quests/1579454049328037958/1581977688397189150.m3u8",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1579454049328037958/1581977248062509087.png"
+            }
+          },
+          "messages": {
+            "video_title": "PLACEHOLDER"
+          }
+        }
+      },
+      "join_operator": "or"
+    },
+    "rewards_config": {
+      "assignment_method": 1,
+      "rewards": [
+        {
+          "type": 4,
+          "sku_id": "1287881739531976815",
+          "messages": {
+            "name": "200 Orbs",
+            "name_with_article": "200 Orbs",
+            "redemption_instructions_by_platform": {
+              "0": "PLACEHOLDER"
+            }
+          },
+          "orb_quantity": 200,
+          "premium_orb_quantity": null
+        }
+      ],
+      "rewards_expire_at": "2027-01-30T14:59:00+00:00",
+      "platforms": [
+        0
+      ]
+    },
+    "share_policy": "shareable_everywhere",
+    "cta_config": {
+      "link": "https://lostorder.global/?utm_source=discord.com&utm_medium=display&utm_campaign=discord_01",
+      "button_label": "Wishlist Now",
+      "subtitle": "Wishlist now on Steam"
+    }
   }
 ]
