@@ -44513,5 +44513,356 @@
       "link": "https://mhoutlanders.onelink.me/ZNdp/8x2ju3sx",
       "button_label": "Play Now"
     }
+  },
+  {
+    "id": "1557257703154262087",
+    "config_version": 2,
+    "starts_at": "2026-12-18T08:00:00+00:00",
+    "expires_at": "2027-01-01T07:59:00+00:00",
+    "features": [
+      15
+    ],
+    "application": {
+      "link": "https://ooc.onelink.me/Tufm/dec26-discord",
+      "id": "545364944258990091",
+      "name": "Discord"
+    },
+    "assets": {
+      "hero": "quests/1557257703154262087/1579319234360778772.jpg",
+      "hero_video": "quests/1557257703154262087/1579318991032287355_720.mp4",
+      "quest_bar_hero_blurhash": "HRgODIKIdJSPZndqh4k1gGQgOA==",
+      "quest_bar_hero": "quests/1557257703154262087/1579735320893722755.jpg",
+      "quest_bar_hero_video": "quests/1557257703154262087/1579618878441660546_720.mp4",
+      "game_tile": "PLACEHOLDER",
+      "logotype": "PLACEHOLDER",
+      "game_tile_light": "quests/1557257703154262087/1579318517612810441.png",
+      "game_tile_dark": "quests/1557257703154262087/1579318517612810441.png",
+      "logotype_light": "quests/1557257703154262087/1579318656465117297.png",
+      "logotype_dark": "quests/1557257703154262087/1579318609145102557.png"
+    },
+    "colors": {
+      "primary": "#4752C4",
+      "secondary": "#000000"
+    },
+    "messages": {
+      "quest_name": "Lumencia Academy",
+      "game_title": "Lumencia Academy",
+      "game_publisher": "OOC: Next-Gen AI Chat"
+    },
+    "task_config_v2": {
+      "tasks": {
+        "WATCH_VIDEO": {
+          "type": "WATCH_VIDEO",
+          "target": 29,
+          "assets": {
+            "video": {
+              "url": "quests/1557257703154262087/1580827460671643718_1080.mp4",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1557257703154262087/1580826843198656592.png"
+            },
+            "video_low_res": {
+              "url": "quests/1557257703154262087/1580827460671643718_720.mp4",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1557257703154262087/1580826843198656592.png"
+            },
+            "video_hls": {
+              "url": "quests/1557257703154262087/1580827460671643718.m3u8",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1557257703154262087/1580826843198656592.png"
+            }
+          },
+          "messages": {
+            "video_title": "PLACEHOLDER"
+          }
+        },
+        "WATCH_VIDEO_ON_MOBILE": {
+          "type": "WATCH_VIDEO_ON_MOBILE",
+          "target": 29,
+          "assets": {
+            "video": {
+              "url": "quests/1557257703154262087/1580826965018157116_1080.mp4",
+              "width": 1080,
+              "height": 1920,
+              "thumbnail": "quests/1557257703154262087/1580826884697104505.png"
+            },
+            "video_low_res": {
+              "url": "quests/1557257703154262087/1580826965018157116_720.mp4",
+              "width": 1080,
+              "height": 1920,
+              "thumbnail": "quests/1557257703154262087/1580826884697104505.png"
+            },
+            "video_hls": {
+              "url": "quests/1557257703154262087/1580826965018157116.m3u8",
+              "width": 1080,
+              "height": 1920,
+              "thumbnail": "quests/1557257703154262087/1580826884697104505.png"
+            }
+          },
+          "messages": {
+            "video_title": "PLACEHOLDER"
+          }
+        }
+      },
+      "join_operator": "or"
+    },
+    "rewards_config": {
+      "assignment_method": 1,
+      "rewards": [
+        {
+          "type": 4,
+          "sku_id": "1287881739531976815",
+          "messages": {
+            "name": "200 Orbs",
+            "name_with_article": "200 Orbs",
+            "redemption_instructions_by_platform": {
+              "0": "PLACEHOLDER"
+            }
+          },
+          "orb_quantity": 200,
+          "premium_orb_quantity": null
+        }
+      ],
+      "rewards_expire_at": "2027-01-31T07:59:00+00:00",
+      "platforms": [
+        0
+      ]
+    },
+    "share_policy": "shareable_everywhere",
+    "cta_config": {
+      "android": {
+        "android_app_id": "com.newai.ooc"
+      },
+      "ios": {
+        "ios_app_id": "6761247061"
+      },
+      "link": "https://ooc.onelink.me/Tufm/dec26-discord",
+      "button_label": "Play Now"
+    }
+  },
+  {
+    "id": "1577498535287333009",
+    "config_version": 2,
+    "starts_at": "2026-12-18T08:00:00+00:00",
+    "expires_at": "2026-12-26T07:59:00+00:00",
+    "features": [
+      15
+    ],
+    "application": {
+      "link": "https://www.netflix.com/games/",
+      "id": "545364944258990091",
+      "name": "Discord"
+    },
+    "assets": {
+      "hero": "quests/1577498535287333009/1582614214336581754.jpg",
+      "quest_bar_hero_blurhash": "yycGHIhox3i9lXZjb5lSUFcIeA==",
+      "quest_bar_hero": "quests/1577498535287333009/1582614214734905474.jpg",
+      "quest_bar_hero_video": "quests/1577498535287333009/1582616080139034694_720.mp4",
+      "game_tile": "PLACEHOLDER",
+      "logotype": "PLACEHOLDER",
+      "game_tile_light": "quests/1577498535287333009/1582614340375158874.png",
+      "game_tile_dark": "quests/1577498535287333009/1582614340375158874.png",
+      "logotype_light": "quests/1577498535287333009/1582614214734909482.png",
+      "logotype_dark": "quests/1577498535287333009/1582614214676193412.png"
+    },
+    "colors": {
+      "primary": "#4752C4",
+      "secondary": "#000000"
+    },
+    "messages": {
+      "quest_name": "Netflix Games | Party",
+      "game_title": "Holiday game night is on Netflix",
+      "game_publisher": "Netflix"
+    },
+    "task_config_v2": {
+      "tasks": {
+        "WATCH_VIDEO": {
+          "type": "WATCH_VIDEO",
+          "target": 29,
+          "assets": {
+            "video": {
+              "url": "quests/1577498535287333009/1582614214361489548_1080.mp4",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1577498535287333009/1583221382269898863.png"
+            },
+            "video_low_res": {
+              "url": "quests/1577498535287333009/1582614214361489548_720.mp4",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1577498535287333009/1583221382269898863.png"
+            },
+            "video_hls": {
+              "url": "quests/1577498535287333009/1582614214361489548.m3u8",
+              "width": 1920,
+              "height": 1080,
+              "thumbnail": "quests/1577498535287333009/1583221382269898863.png"
+            }
+          },
+          "messages": {
+            "video_title": "PLACEHOLDER"
+          }
+        },
+        "WATCH_VIDEO_ON_MOBILE": {
+          "type": "WATCH_VIDEO_ON_MOBILE",
+          "target": 29,
+          "assets": {
+            "video": {
+              "url": "quests/1577498535287333009/1582614214470533304_1080.mp4",
+              "width": 1080,
+              "height": 1920,
+              "thumbnail": "quests/1577498535287333009/1583221382269898863.png"
+            },
+            "video_low_res": {
+              "url": "quests/1577498535287333009/1582614214470533304_720.mp4",
+              "width": 1080,
+              "height": 1920,
+              "thumbnail": "quests/1577498535287333009/1583221382269898863.png"
+            },
+            "video_hls": {
+              "url": "quests/1577498535287333009/1582614214470533304.m3u8",
+              "width": 1080,
+              "height": 1920,
+              "thumbnail": "quests/1577498535287333009/1583221382269898863.png"
+            }
+          },
+          "messages": {
+            "video_title": "PLACEHOLDER"
+          }
+        }
+      },
+      "join_operator": "or"
+    },
+    "rewards_config": {
+      "assignment_method": 1,
+      "rewards": [
+        {
+          "type": 4,
+          "sku_id": "1287881739531976815",
+          "messages": {
+            "name": "200 Orbs",
+            "name_with_article": "200 Orbs",
+            "redemption_instructions_by_platform": {
+              "0": "PLACEHOLDER"
+            }
+          },
+          "orb_quantity": 200,
+          "premium_orb_quantity": null
+        }
+      ],
+      "rewards_expire_at": "2027-01-25T07:59:00+00:00",
+      "platforms": [
+        0
+      ]
+    },
+    "share_policy": "shareable_everywhere",
+    "cta_config": {
+      "link": "https://www.netflix.com/games/",
+      "button_label": "Play Now",
+      "subtitle": "Holiday game night is on Netflix"
+    }
+  },
+  {
+    "id": "1582454187948638369",
+    "config_version": 2,
+    "starts_at": "2026-12-18T08:00:00+00:00",
+    "expires_at": "2027-01-01T01:00:00+00:00",
+    "features": [
+      15
+    ],
+    "application": {
+      "link": "https://store.steampowered.com/app/3230960/EXODUS/?utm_source=discord&utm_medium=paid&utm_campaign=wizards_exodus_videogames_all_prd_action_conversions_global_all_en_discord_exodus-tga_quest_play-quest&utm_term=pro_gamers_exodus-tga_play_discord&utm_content=exodus_demo_download_play-quest_a_demo_tga_cutdown_steam",
+      "id": "1579636392680751104",
+      "name": "EXODUS"
+    },
+    "assets": {
+      "hero": "quests/1572687341787553893/1579576880669925456.jpg",
+      "hero_video": "quests/1582454187948638369/1583191180471177396_720.mp4",
+      "quest_bar_hero_blurhash": "CscFDIIWvHSHh3iAanoGkEom+Q==",
+      "quest_bar_hero": "quests/1572687341787553893/1579576853289631895.jpg",
+      "quest_bar_hero_video": "quests/1582454187948638369/1583191169696006214_720.mp4",
+      "game_tile": "PLACEHOLDER",
+      "logotype": "PLACEHOLDER",
+      "game_tile_light": "quests/1572687341787553893/1579576052261589213.png",
+      "game_tile_dark": "quests/1572687341787553893/1579576052261589213.png",
+      "logotype_light": "quests/1572687341787553893/1579576058485674096.png",
+      "logotype_dark": "quests/1572687341787553893/1579576058485674096.png"
+    },
+    "colors": {
+      "primary": "#4752C4",
+      "secondary": "#000000"
+    },
+    "messages": {
+      "quest_name": "EXODUS Demo",
+      "game_title": "EXODUS",
+      "game_publisher": "Wizards of the Coast"
+    },
+    "task_config_v2": {
+      "tasks": {
+        "PLAY_ON_DESKTOP": {
+          "type": "PLAY_ON_DESKTOP",
+          "target": 900,
+          "applications": [
+            {
+              "id": "1579636392680751104"
+            }
+          ]
+        },
+        "PLAY_ON_XBOX": {
+          "type": "PLAY_ON_XBOX",
+          "target": 900,
+          "applications": [
+            {
+              "id": "1579636392680751104"
+            }
+          ],
+          "external_ids": [
+            "111111111111111111"
+          ]
+        },
+        "PLAY_ON_PLAYSTATION": {
+          "type": "PLAY_ON_PLAYSTATION",
+          "target": 900,
+          "applications": [
+            {
+              "id": "1579636392680751104"
+            }
+          ],
+          "external_ids": [
+            "111111111111111111"
+          ]
+        }
+      },
+      "join_operator": "or"
+    },
+    "rewards_config": {
+      "assignment_method": 1,
+      "rewards": [
+        {
+          "type": 4,
+          "sku_id": "1287881739531976815",
+          "messages": {
+            "name": "700 Orbs",
+            "name_with_article": "700 Orbs",
+            "redemption_instructions_by_platform": {
+              "0": "PLACEHOLDER"
+            }
+          },
+          "orb_quantity": 700,
+          "premium_orb_quantity": null
+        }
+      ],
+      "rewards_expire_at": "2027-01-31T01:00:00+00:00",
+      "platforms": [
+        0
+      ]
+    },
+    "share_policy": "shareable_everywhere",
+    "cta_config": {
+      "link": "https://store.steampowered.com/app/3230960/EXODUS/?utm_source=discord&utm_medium=paid&utm_campaign=wizards_exodus_videogames_all_prd_action_conversions_global_all_en_discord_exodus-tga_quest_play-quest&utm_term=pro_gamers_exodus-tga_play_discord&utm_content=exodus_demo_download_play-quest_a_demo_tga_cutdown_steam",
+      "button_label": "Play Free Now"
+    }
   }
 ]
