@@ -45942,5 +45942,98 @@
       "button_label": "Learn More",
       "subtitle": "CFP on TNT Sports Begins 12/19. Live at 3:30PM ET on TNT, truTV & HBO Max"
     }
+  },
+  {
+    "id": "1560194167760494653",
+    "config_version": 2,
+    "starts_at": "2026-12-19T08:00:00+00:00",
+    "expires_at": "2027-01-01T07:59:00+00:00",
+    "features": [
+      44,
+      15
+    ],
+    "application": {
+      "link": "https://store.steampowered.com/app/3564740/480?utm_source=DiscordOrbs",
+      "id": "1437509662303059998",
+      "name": "Where Winds Meet"
+    },
+    "assets": {
+      "hero": "quests/1560194167760494653/1580144614608867370.jpg",
+      "hero_video": "quests/1560194167760494653/1580144673425727538_720.mp4",
+      "quest_bar_hero_blurhash": "2BcOFIQHiXiPd4h5dm94cIkGdw==",
+      "quest_bar_hero": "quests/1560194167760494653/1580144316670550206.jpg",
+      "quest_bar_hero_video": "quests/1560194167760494653/1580144469569839104_720.mp4",
+      "game_tile": "PLACEHOLDER",
+      "logotype": "PLACEHOLDER",
+      "game_tile_light": "quests/1527502945875263548/1527507273658667068.png",
+      "game_tile_dark": "quests/1527502945875263548/1527507273658667068.png",
+      "logotype_light": "quests/1527502945875263548/1527507273570848781.png",
+      "logotype_dark": "quests/1527502945875263548/1527507273570848781.png"
+    },
+    "colors": {
+      "primary": "#4752C4",
+      "secondary": "#000000"
+    },
+    "messages": {
+      "quest_name": "Anniversary | Claim over $150 in rewards",
+      "game_title": "Where Winds Meet",
+      "game_publisher": "NETEASE"
+    },
+    "task_config_v2": {
+      "tasks": {
+        "PLAY_ON_DESKTOP": {
+          "type": "PLAY_ON_DESKTOP",
+          "target": 900,
+          "applications": [
+            {
+              "id": "1437509662303059998"
+            }
+          ]
+        },
+        "PLAY_ON_PLAYSTATION": {
+          "type": "PLAY_ON_PLAYSTATION",
+          "target": 900,
+          "applications": [
+            {
+              "id": "1437509662303059998"
+            }
+          ],
+          "external_ids": [
+            "PPSA23355_00"
+          ]
+        }
+      },
+      "join_operator": "or"
+    },
+    "rewards_config": {
+      "assignment_method": 1,
+      "rewards": [
+        {
+          "type": 3,
+          "sku_id": "1583311128547557447",
+          "asset": "quests/1560194167760494653/1583312157452279858.mp4",
+          "asset_video": null,
+          "messages": {
+            "name": "Goose Thug",
+            "name_with_article": "a Goose Thug",
+            "redemption_instructions_by_platform": {
+              "0": "PLACEHOLDER"
+            }
+          },
+          "expires_at": "2027-03-02T08:00:00+00:00",
+          "expires_at_premium": null,
+          "expiration_mode": 3
+        }
+      ],
+      "rewards_expire_at": "2027-01-31T07:59:00+00:00",
+      "platforms": [
+        0
+      ]
+    },
+    "share_policy": "shareable_everywhere",
+    "cta_config": {
+      "link": "https://store.steampowered.com/app/3564740/480?utm_source=DiscordOrbs",
+      "button_label": "Play Now"
+    }
   }
 ]
